@@ -1,7 +1,48 @@
 {
  "schema": 2,
- "published_at": null,
+ "published_at": 1797981163,
  "pair_start": null,
- "bets": [],
+ "bets": [
+  {
+   "id": "1797981120_LIT_short",
+   "market": "LIT",
+   "side": "short",
+   "call": "skip",
+   "price": 2.3331,
+   "stop_pct": 3.3333,
+   "issued_at": 1797981120,
+   "expires_at": 1797984720
+  },
+  {
+   "id": "1797981120_PUMP_long",
+   "market": "PUMP",
+   "side": "long",
+   "call": "skip",
+   "price": 0.002655,
+   "stop_pct": 3,
+   "issued_at": 1797981120,
+   "expires_at": 1797984720
+  },
+  {
+   "id": "1797981120_xyz:BRENTOIL_long",
+   "market": "xyz:BRENTOIL",
+   "side": "long",
+   "call": "skip",
+   "price": 91.403,
+   "stop_pct": 2.4,
+   "issued_at": 1797981120,
+   "expires_at": 1797984720
+  },
+  {
+   "id": "1797981120_ADA_long",
+   "market": "ADA",
+   "side": "long",
+   "call": "skip",
+   "price": 0.13108,
+   "stop_pct": 3,
+   "issued_at": 1797981120,
+   "expires_at": 1797984720
+  }
+ ],
  "closes": []
 }
