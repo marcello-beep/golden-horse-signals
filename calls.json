@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798059354,
+ "published_at": 1798061318,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -352,6 +352,26 @@
    "stop_pct": 3.0,
    "issued_at": 1798057600,
    "expires_at": 1798061200
+  },
+  {
+   "id": "1798061280_MON_long",
+   "market": "MON",
+   "side": "long",
+   "call": "skip",
+   "price": 0.008369,
+   "stop_pct": 3,
+   "issued_at": 1798061280,
+   "expires_at": 1798064880
+  },
+  {
+   "id": "1798061280_xyz:CRWV_long",
+   "market": "xyz:CRWV",
+   "side": "long",
+   "call": "skip",
+   "price": 55.885,
+   "stop_pct": 2,
+   "issued_at": 1798061280,
+   "expires_at": 1798064880
   }
  ],
  "closes": [
@@ -479,6 +499,11 @@
    "bet_id": "1798050425_ENA_long",
    "by": "sim_exit",
    "issued_at": 1798051015
+  },
+  {
+   "bet_id": "1798039620_xyz:SPCX_long",
+   "by": "sim_exit",
+   "issued_at": 1798059319
   }
  ]
 }
