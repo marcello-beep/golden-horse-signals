@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798046840,
+ "published_at": 1798050498,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -312,6 +312,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798043190,
    "expires_at": 1798046790
+  },
+  {
+   "id": "1798050425_ENA_long",
+   "market": "ENA",
+   "side": "long",
+   "call": "skip",
+   "price": 0.13228,
+   "stop_pct": 1.4,
+   "issued_at": 1798050425,
+   "expires_at": 1798054025
   }
  ],
  "closes": [
@@ -424,6 +434,16 @@
    "bet_id": "1798032780_LINK_short",
    "by": "sim_exit",
    "issued_at": 1798044778
+  },
+  {
+   "bet_id": "1798032780_xyz:XYZ100_long",
+   "by": "sim_exit",
+   "issued_at": 1798047626
+  },
+  {
+   "bet_id": "1797989240_xyz:SNDK_short",
+   "by": "sim_exit",
+   "issued_at": 1798049746
   }
  ]
 }
