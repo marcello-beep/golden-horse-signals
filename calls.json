@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798054072,
+ "published_at": 1798057652,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -332,6 +332,26 @@
    "stop_pct": 2.3333,
    "issued_at": 1798054020,
    "expires_at": 1798057620
+  },
+  {
+   "id": "1798057600_STRK_short",
+   "market": "STRK",
+   "side": "short",
+   "call": "skip",
+   "price": 0.0552,
+   "stop_pct": 3.0,
+   "issued_at": 1798057600,
+   "expires_at": 1798061200
+  },
+  {
+   "id": "1798057600_WLFI_short",
+   "market": "WLFI",
+   "side": "short",
+   "call": "skip",
+   "price": 0.006547,
+   "stop_pct": 3.0,
+   "issued_at": 1798057600,
+   "expires_at": 1798061200
   }
  ],
  "closes": [
