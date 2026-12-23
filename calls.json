@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798010914,
+ "published_at": 1798032818,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -232,6 +232,56 @@
    "stop_pct": 3,
    "issued_at": 1798010850,
    "expires_at": 1798014450
+  },
+  {
+   "id": "1798032780_XMR_short",
+   "market": "XMR",
+   "side": "short",
+   "call": "skip",
+   "price": 352.69,
+   "stop_pct": 1.4,
+   "issued_at": 1798032780,
+   "expires_at": 1798036380
+  },
+  {
+   "id": "1798032780_LIT_long",
+   "market": "LIT",
+   "side": "long",
+   "call": "skip",
+   "price": 2.2539,
+   "stop_pct": 3,
+   "issued_at": 1798032780,
+   "expires_at": 1798036380
+  },
+  {
+   "id": "1798032780_xyz:GOOGL_long",
+   "market": "xyz:GOOGL",
+   "side": "long",
+   "call": "skip",
+   "price": 291.49,
+   "stop_pct": 2.4,
+   "issued_at": 1798032780,
+   "expires_at": 1798036380
+  },
+  {
+   "id": "1798032780_xyz:XYZ100_long",
+   "market": "xyz:XYZ100",
+   "side": "long",
+   "call": "half",
+   "price": 27519,
+   "stop_pct": 4,
+   "issued_at": 1798032780,
+   "expires_at": 1798036380
+  },
+  {
+   "id": "1798032780_LINK_short",
+   "market": "LINK",
+   "side": "short",
+   "call": "skip",
+   "price": 7.6566,
+   "stop_pct": 3,
+   "issued_at": 1798032780,
+   "expires_at": 1798036380
   }
  ],
  "closes": [
@@ -279,6 +329,46 @@
    "bet_id": "1797989240_xyz:NVDA_short",
    "by": "sim_exit",
    "issued_at": 1798010698
+  },
+  {
+   "bet_id": "1797989240_xyz:CL_short",
+   "by": "sim_exit",
+   "issued_at": 1798011148
+  },
+  {
+   "bet_id": "1797989240_xyz:BRENTOIL_short",
+   "by": "sim_exit",
+   "issued_at": 1798012807
+  },
+  {
+   "bet_id": "1798010850_WLD_short",
+   "by": "sim_exit",
+   "issued_at": 1798014733
+  },
+  {
+   "bet_id": "1797981120_xyz:BRENTOIL_long",
+   "by": "sim_exit",
+   "issued_at": 1798015864
+  },
+  {
+   "bet_id": "1798010850_kPEPE_short",
+   "by": "sim_exit",
+   "issued_at": 1798020508
+  },
+  {
+   "bet_id": "1798010850_TAO_short",
+   "by": "sim_exit",
+   "issued_at": 1798025794
+  },
+  {
+   "bet_id": "1797989240_xyz:SP500_short",
+   "by": "sim_exit",
+   "issued_at": 1798027519
+  },
+  {
+   "bet_id": "1797981120_LIT_short",
+   "by": "sim_exit",
+   "issued_at": 1798029754
   }
  ]
 }
