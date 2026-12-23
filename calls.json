@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798038803,
+ "published_at": 1798039656,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -282,6 +282,26 @@
    "stop_pct": 3,
    "issued_at": 1798032780,
    "expires_at": 1798036380
+  },
+  {
+   "id": "1798039620_xyz:SPCX_long",
+   "market": "xyz:SPCX",
+   "side": "long",
+   "call": "half",
+   "price": 157.43,
+   "stop_pct": 2.0,
+   "issued_at": 1798039620,
+   "expires_at": 1798043220
+  },
+  {
+   "id": "1798039620_SPX_short",
+   "market": "SPX",
+   "side": "short",
+   "call": "skip",
+   "price": 0.24485,
+   "stop_pct": 3.0,
+   "issued_at": 1798039620,
+   "expires_at": 1798043220
   }
  ],
  "closes": [
@@ -369,6 +389,11 @@
    "bet_id": "1797981120_LIT_short",
    "by": "sim_exit",
    "issued_at": 1798029754
+  },
+  {
+   "bet_id": "1798032780_LIT_long",
+   "by": "sim_exit",
+   "issued_at": 1798036510
   }
  ]
 }
