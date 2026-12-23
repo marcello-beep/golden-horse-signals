@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798050498,
+ "published_at": 1798054072,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -322,6 +322,16 @@
    "stop_pct": 1.4,
    "issued_at": 1798050425,
    "expires_at": 1798054025
+  },
+  {
+   "id": "1798054020_VVV_long",
+   "market": "VVV",
+   "side": "long",
+   "call": "skip",
+   "price": 30.695,
+   "stop_pct": 2.3333,
+   "issued_at": 1798054020,
+   "expires_at": 1798057620
   }
  ],
  "closes": [
@@ -444,6 +454,11 @@
    "bet_id": "1797989240_xyz:SNDK_short",
    "by": "sim_exit",
    "issued_at": 1798049746
+  },
+  {
+   "bet_id": "1798050425_ENA_long",
+   "by": "sim_exit",
+   "issued_at": 1798051015
   }
  ]
 }
