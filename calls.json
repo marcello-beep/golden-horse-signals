@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798040000,
+ "published_at": 1798043256,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -302,6 +302,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798039620,
    "expires_at": 1798043220
+  },
+  {
+   "id": "1798043190_ETHFI_short",
+   "market": "ETHFI",
+   "side": "short",
+   "call": "skip",
+   "price": 0.34097,
+   "stop_pct": 3.0,
+   "issued_at": 1798043190,
+   "expires_at": 1798046790
   }
  ],
  "closes": [
@@ -394,6 +404,16 @@
    "bet_id": "1798032780_LIT_long",
    "by": "sim_exit",
    "issued_at": 1798036510
+  },
+  {
+   "bet_id": "1798032780_XMR_short",
+   "by": "sim_exit",
+   "issued_at": 1798042378
+  },
+  {
+   "bet_id": "1798039620_SPX_short",
+   "by": "sim_exit",
+   "issued_at": 1798039705
   }
  ]
 }
