@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798043256,
+ "published_at": 1798046840,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -414,6 +414,16 @@
    "bet_id": "1798039620_SPX_short",
    "by": "sim_exit",
    "issued_at": 1798039705
+  },
+  {
+   "bet_id": "1798043190_ETHFI_short",
+   "by": "sim_exit",
+   "issued_at": 1798043523
+  },
+  {
+   "bet_id": "1798032780_LINK_short",
+   "by": "sim_exit",
+   "issued_at": 1798044778
   }
  ]
 }
