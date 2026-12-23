@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798061318,
+ "published_at": 1798064871,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -504,6 +504,11 @@
    "bet_id": "1798039620_xyz:SPCX_long",
    "by": "sim_exit",
    "issued_at": 1798059319
+  },
+  {
+   "bet_id": "1798057600_STRK_short",
+   "by": "sim_exit",
+   "issued_at": 1798063477
   }
  ]
 }
