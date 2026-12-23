@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1797984687,
+ "published_at": 1797989369,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -42,7 +42,178 @@
    "stop_pct": 3,
    "issued_at": 1797981120,
    "expires_at": 1797984720
+  },
+  {
+   "id": "1797989240_xyz:SNDK_short",
+   "market": "xyz:SNDK",
+   "side": "short",
+   "call": "skip",
+   "price": 86.8,
+   "stop_pct": 2.4,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_SOL_short",
+   "market": "SOL",
+   "side": "short",
+   "call": "skip",
+   "price": 59.201,
+   "stop_pct": 6,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:XYZ100_short",
+   "market": "xyz:XYZ100",
+   "side": "short",
+   "call": "skip",
+   "price": 27498,
+   "stop_pct": 2.6667,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:SMSN_long",
+   "market": "xyz:SMSN",
+   "side": "long",
+   "call": "skip",
+   "price": 136.31,
+   "stop_pct": 1.4,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:SPCX_short",
+   "market": "xyz:SPCX",
+   "side": "short",
+   "call": "skip",
+   "price": 151.33,
+   "stop_pct": 30,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:SP500_short",
+   "market": "xyz:SP500",
+   "side": "short",
+   "call": "skip",
+   "price": 7311.6,
+   "stop_pct": 2.6667,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:SKHX_long",
+   "market": "xyz:SKHX",
+   "side": "long",
+   "call": "skip",
+   "price": 890.32,
+   "stop_pct": 1.4,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:NVDA_short",
+   "market": "xyz:NVDA",
+   "side": "short",
+   "call": "skip",
+   "price": 134.91,
+   "stop_pct": 2.4,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:MU_short",
+   "market": "xyz:MU",
+   "side": "short",
+   "call": "skip",
+   "price": 778.42,
+   "stop_pct": 30,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:CL_short",
+   "market": "xyz:CL",
+   "side": "short",
+   "call": "skip",
+   "price": 84.166,
+   "stop_pct": 30,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:BRENTOIL_short",
+   "market": "xyz:BRENTOIL",
+   "side": "short",
+   "call": "skip",
+   "price": 91.052,
+   "stop_pct": 30,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:SOXL_long",
+   "market": "xyz:SOXL",
+   "side": "long",
+   "call": "skip",
+   "price": 38.382,
+   "stop_pct": 5,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:CRCL_short",
+   "market": "xyz:CRCL",
+   "side": "short",
+   "call": "skip",
+   "price": 46.936,
+   "stop_pct": 30,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:NVDA_long",
+   "market": "xyz:NVDA",
+   "side": "long",
+   "call": "skip",
+   "price": 134.91,
+   "stop_pct": 5,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_xyz:MU_long",
+   "market": "xyz:MU",
+   "side": "long",
+   "call": "half",
+   "price": 778.42,
+   "stop_pct": 5,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
+  },
+  {
+   "id": "1797989240_XRP_short",
+   "market": "XRP",
+   "side": "short",
+   "call": "skip",
+   "price": 0.770913,
+   "stop_pct": 3,
+   "issued_at": 1797989240,
+   "expires_at": 1797992840
   }
  ],
- "closes": []
+ "closes": [
+  {
+   "bet_id": "1797981120_PUMP_long",
+   "by": "sim_exit",
+   "issued_at": 1797983011
+  },
+  {
+   "bet_id": "1797981120_ADA_long",
+   "by": "sim_exit",
+   "issued_at": 1797986212
+  }
+ ]
 }
