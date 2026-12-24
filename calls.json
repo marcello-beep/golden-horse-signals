@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798140899,
+ "published_at": 1798144431,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -662,6 +662,16 @@
    "stop_pct": 2.67,
    "issued_at": 1798140780,
    "expires_at": 1798144380
+  },
+  {
+   "id": "1798144380_xyz:SOXL_long",
+   "market": "xyz:SOXL",
+   "side": "long",
+   "call": "skip",
+   "price": 38.211,
+   "stop_pct": 5,
+   "issued_at": 1798144380,
+   "expires_at": 1798147980
   }
  ],
  "closes": [
@@ -894,6 +904,16 @@
    "bet_id": "1798136880_WLD_long",
    "by": "sim_exit",
    "issued_at": 1798138033
+  },
+  {
+   "bet_id": "1797989240_xyz:MU_long",
+   "by": "judge",
+   "issued_at": 1798144380
+  },
+  {
+   "bet_id": "1798126080_GRAM_short",
+   "by": "sim_exit",
+   "issued_at": 1798141012
   }
  ]
 }
