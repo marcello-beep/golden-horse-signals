@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798136945,
+ "published_at": 1798140899,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -612,6 +612,56 @@
    "stop_pct": 2.67,
    "issued_at": 1798136880,
    "expires_at": 1798140480
+  },
+  {
+   "id": "1798140780_xyz:XYZ100_long",
+   "market": "xyz:XYZ100",
+   "side": "long",
+   "call": "skip",
+   "price": 27963,
+   "stop_pct": 1.4,
+   "issued_at": 1798140780,
+   "expires_at": 1798144380
+  },
+  {
+   "id": "1798140780_TAO_short",
+   "market": "TAO",
+   "side": "short",
+   "call": "skip",
+   "price": 166.31,
+   "stop_pct": 1.4,
+   "issued_at": 1798140780,
+   "expires_at": 1798144380
+  },
+  {
+   "id": "1798140780_NEAR_short",
+   "market": "NEAR",
+   "side": "short",
+   "call": "skip",
+   "price": 2.1795,
+   "stop_pct": 1.4,
+   "issued_at": 1798140780,
+   "expires_at": 1798144380
+  },
+  {
+   "id": "1798140780_xyz:GOOGL_long",
+   "market": "xyz:GOOGL",
+   "side": "long",
+   "call": "skip",
+   "price": 291.91,
+   "stop_pct": 2,
+   "issued_at": 1798140780,
+   "expires_at": 1798144380
+  },
+  {
+   "id": "1798140780_xyz:SOXL_short",
+   "market": "xyz:SOXL",
+   "side": "short",
+   "call": "skip",
+   "price": 38.387,
+   "stop_pct": 2.67,
+   "issued_at": 1798140780,
+   "expires_at": 1798144380
   }
  ],
  "closes": [
@@ -829,6 +879,21 @@
    "bet_id": "1798075680_AAVE_long",
    "by": "sim_exit",
    "issued_at": 1798136239
+  },
+  {
+   "bet_id": "1798097280_XRP_long",
+   "by": "sim_exit",
+   "issued_at": 1798138024
+  },
+  {
+   "bet_id": "1798126080_NEAR_long",
+   "by": "sim_exit",
+   "issued_at": 1798136878
+  },
+  {
+   "bet_id": "1798136880_WLD_long",
+   "by": "sim_exit",
+   "issued_at": 1798138033
   }
  ]
 }
