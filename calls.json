@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798147667,
+ "published_at": 1798151237,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -919,6 +919,21 @@
    "bet_id": "1798129680_CASHCAT_long",
    "by": "judge",
    "issued_at": 1798147680
+  },
+  {
+   "bet_id": "1798144380_xyz:SOXL_long",
+   "by": "sim_exit",
+   "issued_at": 1798150074
+  },
+  {
+   "bet_id": "1798140780_NEAR_short",
+   "by": "sim_exit",
+   "issued_at": 1798150441
+  },
+  {
+   "bet_id": "1798140780_TAO_short",
+   "by": "sim_exit",
+   "issued_at": 1798151155
   }
  ]
 }
