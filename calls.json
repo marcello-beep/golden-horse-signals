@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798075788,
+ "published_at": 1798097328,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -452,6 +452,66 @@
    "stop_pct": 1.4,
    "issued_at": 1798075680,
    "expires_at": 1798079280
+  },
+  {
+   "id": "1798097280_ASTER_short",
+   "market": "ASTER",
+   "side": "short",
+   "call": "skip",
+   "price": 0.402806,
+   "stop_pct": 3,
+   "issued_at": 1798097280,
+   "expires_at": 1798100880
+  },
+  {
+   "id": "1798097280_XRP_long",
+   "market": "XRP",
+   "side": "long",
+   "call": "half",
+   "price": 0.78662,
+   "stop_pct": 1.4,
+   "issued_at": 1798097280,
+   "expires_at": 1798100880
+  },
+  {
+   "id": "1798097280_ONDO_long",
+   "market": "ONDO",
+   "side": "long",
+   "call": "half",
+   "price": 0.16571,
+   "stop_pct": 6,
+   "issued_at": 1798097280,
+   "expires_at": 1798100880
+  },
+  {
+   "id": "1798097280_xyz:XYZ100_short",
+   "market": "xyz:XYZ100",
+   "side": "short",
+   "call": "skip",
+   "price": 27853,
+   "stop_pct": 4,
+   "issued_at": 1798097280,
+   "expires_at": 1798100880
+  },
+  {
+   "id": "1798097280_HYPE_long",
+   "market": "HYPE",
+   "side": "long",
+   "call": "skip",
+   "price": 69.365,
+   "stop_pct": 2.6667,
+   "issued_at": 1798097280,
+   "expires_at": 1798100880
+  },
+  {
+   "id": "1798097280_BTC_short",
+   "market": "BTC",
+   "side": "short",
+   "call": "skip",
+   "price": 47806,
+   "stop_pct": 3.3333,
+   "issued_at": 1798097280,
+   "expires_at": 1798100880
   }
  ],
  "closes": [
@@ -594,6 +654,16 @@
    "bet_id": "1798061280_MON_long",
    "by": "sim_exit",
    "issued_at": 1798071044
+  },
+  {
+   "bet_id": "1798075680_PUMP_short",
+   "by": "sim_exit",
+   "issued_at": 1798079947
+  },
+  {
+   "bet_id": "1798075680_XMR_long",
+   "by": "sim_exit",
+   "issued_at": 1798088170
   }
  ]
 }
