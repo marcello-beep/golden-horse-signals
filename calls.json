@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798134790,
+ "published_at": 1798136945,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -582,6 +582,36 @@
    "stop_pct": 5,
    "issued_at": 1798129680,
    "expires_at": 1798133280
+  },
+  {
+   "id": "1798136880_WLD_long",
+   "market": "WLD",
+   "side": "long",
+   "call": "skip",
+   "price": 0.26029,
+   "stop_pct": 3,
+   "issued_at": 1798136880,
+   "expires_at": 1798140480
+  },
+  {
+   "id": "1798136880_xyz:NVDA_long",
+   "market": "xyz:NVDA",
+   "side": "long",
+   "call": "skip",
+   "price": 140.66,
+   "stop_pct": 2.4,
+   "issued_at": 1798136880,
+   "expires_at": 1798140480
+  },
+  {
+   "id": "1798136880_xyz:SMSN_short",
+   "market": "xyz:SMSN",
+   "side": "short",
+   "call": "skip",
+   "price": 135.08,
+   "stop_pct": 2.67,
+   "issued_at": 1798136880,
+   "expires_at": 1798140480
   }
  ],
  "closes": [
@@ -784,6 +814,21 @@
    "bet_id": "1798126080_ETH_long",
    "by": "sim_exit",
    "issued_at": 1798132419
+  },
+  {
+   "bet_id": "1798118880_ASTER_long",
+   "by": "sim_exit",
+   "issued_at": 1798134609
+  },
+  {
+   "bet_id": "1798118880_WLD_short",
+   "by": "sim_exit",
+   "issued_at": 1798135448
+  },
+  {
+   "bet_id": "1798075680_AAVE_long",
+   "by": "sim_exit",
+   "issued_at": 1798136239
   }
  ]
 }
