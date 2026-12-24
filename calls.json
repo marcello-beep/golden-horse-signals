@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798126221,
+ "published_at": 1798129730,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -562,6 +562,26 @@
    "stop_pct": 3,
    "issued_at": 1798126080,
    "expires_at": 1798129680
+  },
+  {
+   "id": "1798129680_ETH_short",
+   "market": "ETH",
+   "side": "short",
+   "call": "skip",
+   "price": 1581.8,
+   "stop_pct": 6,
+   "issued_at": 1798129680,
+   "expires_at": 1798133280
+  },
+  {
+   "id": "1798129680_CASHCAT_long",
+   "market": "CASHCAT",
+   "side": "long",
+   "call": "skip",
+   "price": 0.049058,
+   "stop_pct": 5,
+   "issued_at": 1798129680,
+   "expires_at": 1798133280
   }
  ],
  "closes": [
