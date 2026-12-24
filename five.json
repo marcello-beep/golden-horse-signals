@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798138505,
+ "published_at": 1798142080,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -94,6 +94,11 @@
    "bet_id": "1798120500_ASTER_long",
    "by": "sim_exit",
    "issued_at": 1798134609
+  },
+  {
+   "bet_id": "1798124106_GRAM_short",
+   "by": "sim_exit",
+   "issued_at": 1798141012
   }
  ]
 }
