@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798120548,
+ "published_at": 1798124119,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -52,6 +52,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798120500,
    "expires_at": 1798124100
+  },
+  {
+   "id": "1798124106_GRAM_short",
+   "market": "GRAM",
+   "side": "short",
+   "call": "skip",
+   "price": 0.73545,
+   "stop_pct": 3.0,
+   "issued_at": 1798124106,
+   "expires_at": 1798127706
   }
  ],
  "closes": [
