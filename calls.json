@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798064871,
+ "published_at": 1798075788,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -372,6 +372,86 @@
    "stop_pct": 2,
    "issued_at": 1798061280,
    "expires_at": 1798064880
+  },
+  {
+   "id": "1798075680_ZEC_short",
+   "market": "ZEC",
+   "side": "short",
+   "call": "skip",
+   "price": 705.69,
+   "stop_pct": 3.3333,
+   "issued_at": 1798075680,
+   "expires_at": 1798079280
+  },
+  {
+   "id": "1798075680_xyz:ANT_long",
+   "market": "xyz:ANT",
+   "side": "long",
+   "call": "skip",
+   "price": 153.93,
+   "stop_pct": 2.4,
+   "issued_at": 1798075680,
+   "expires_at": 1798079280
+  },
+  {
+   "id": "1798075680_PUMP_short",
+   "market": "PUMP",
+   "side": "short",
+   "call": "skip",
+   "price": 0.002784,
+   "stop_pct": 30,
+   "issued_at": 1798075680,
+   "expires_at": 1798079280
+  },
+  {
+   "id": "1798075680_SOL_long",
+   "market": "SOL",
+   "side": "long",
+   "call": "skip",
+   "price": 59.1,
+   "stop_pct": 2,
+   "issued_at": 1798075680,
+   "expires_at": 1798079280
+  },
+  {
+   "id": "1798075680_xyz:PLATINUM_long",
+   "market": "xyz:PLATINUM",
+   "side": "long",
+   "call": "half",
+   "price": 1349.4,
+   "stop_pct": 2.6667,
+   "issued_at": 1798075680,
+   "expires_at": 1798079280
+  },
+  {
+   "id": "1798075680_xyz:COPPER_long",
+   "market": "xyz:COPPER",
+   "side": "long",
+   "call": "skip",
+   "price": 5.4803,
+   "stop_pct": 2.6667,
+   "issued_at": 1798075680,
+   "expires_at": 1798079280
+  },
+  {
+   "id": "1798075680_XMR_long",
+   "market": "XMR",
+   "side": "long",
+   "call": "skip",
+   "price": 376.08,
+   "stop_pct": 2.6667,
+   "issued_at": 1798075680,
+   "expires_at": 1798079280
+  },
+  {
+   "id": "1798075680_AAVE_long",
+   "market": "AAVE",
+   "side": "long",
+   "call": "skip",
+   "price": 92.475,
+   "stop_pct": 1.4,
+   "issued_at": 1798075680,
+   "expires_at": 1798079280
   }
  ],
  "closes": [
@@ -509,6 +589,11 @@
    "bet_id": "1798057600_STRK_short",
    "by": "sim_exit",
    "issued_at": 1798063477
+  },
+  {
+   "bet_id": "1798061280_MON_long",
+   "by": "sim_exit",
+   "issued_at": 1798071044
   }
  ]
 }
