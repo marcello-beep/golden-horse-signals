@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798077388,
+ "published_at": 1798099079,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -22,6 +22,26 @@
    "stop_pct": 10.0,
    "issued_at": 1798077338,
    "expires_at": 1798080938
+  },
+  {
+   "id": "1798099057_WLFI_short",
+   "market": "WLFI",
+   "side": "short",
+   "call": "skip",
+   "price": 0.006616,
+   "stop_pct": 3.0,
+   "issued_at": 1798099057,
+   "expires_at": 1798102657
+  },
+  {
+   "id": "1798099057_ASTER_short",
+   "market": "ASTER",
+   "side": "short",
+   "call": "skip",
+   "price": 0.4021,
+   "stop_pct": 3.0,
+   "issued_at": 1798099057,
+   "expires_at": 1798102657
   }
  ],
  "closes": []
