@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798097328,
+ "published_at": 1798118964,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -512,6 +512,26 @@
    "stop_pct": 3.3333,
    "issued_at": 1798097280,
    "expires_at": 1798100880
+  },
+  {
+   "id": "1798118880_ASTER_long",
+   "market": "ASTER",
+   "side": "long",
+   "call": "skip",
+   "price": 0.40604,
+   "stop_pct": 3.0,
+   "issued_at": 1798118880,
+   "expires_at": 1798122480
+  },
+  {
+   "id": "1798118880_WLD_short",
+   "market": "WLD",
+   "side": "short",
+   "call": "skip",
+   "price": 0.26842,
+   "stop_pct": 6.0,
+   "issued_at": 1798118880,
+   "expires_at": 1798122480
   }
  ],
  "closes": [
@@ -664,6 +684,41 @@
    "bet_id": "1798075680_XMR_long",
    "by": "sim_exit",
    "issued_at": 1798088170
+  },
+  {
+   "bet_id": "1797989240_SOL_short",
+   "by": "sim_exit",
+   "issued_at": 1798101163
+  },
+  {
+   "bet_id": "1798057600_WLFI_short",
+   "by": "sim_exit",
+   "issued_at": 1798101130
+  },
+  {
+   "bet_id": "1798075680_ZEC_short",
+   "by": "sim_exit",
+   "issued_at": 1798100569
+  },
+  {
+   "bet_id": "1798075680_xyz:ANT_long",
+   "by": "sim_exit",
+   "issued_at": 1798103574
+  },
+  {
+   "bet_id": "1798075680_SOL_long",
+   "by": "sim_exit",
+   "issued_at": 1798100022
+  },
+  {
+   "bet_id": "1798097280_xyz:XYZ100_short",
+   "by": "sim_exit",
+   "issued_at": 1798109015
+  },
+  {
+   "bet_id": "1798097280_BTC_short",
+   "by": "sim_exit",
+   "issued_at": 1798105261
   }
  ]
 }
