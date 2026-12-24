@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798127728,
+ "published_at": 1798131343,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -62,6 +62,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798124106,
    "expires_at": 1798127706
+  },
+  {
+   "id": "1798131308_CASHCAT_long",
+   "market": "CASHCAT",
+   "side": "long",
+   "call": "skip",
+   "price": 0.049529,
+   "stop_pct": 5.0,
+   "issued_at": 1798131308,
+   "expires_at": 1798134908
   }
  ],
  "closes": [
