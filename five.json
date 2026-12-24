@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798066472,
+ "published_at": 1798077388,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -12,6 +12,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798062882,
    "expires_at": 1798066482
+  },
+  {
+   "id": "1798077338_ZEC_short",
+   "market": "ZEC",
+   "side": "short",
+   "call": "skip",
+   "price": 707.81,
+   "stop_pct": 10.0,
+   "issued_at": 1798077338,
+   "expires_at": 1798080938
   }
  ],
  "closes": []
