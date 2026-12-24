@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798144431,
+ "published_at": 1798147667,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -914,6 +914,11 @@
    "bet_id": "1798126080_GRAM_short",
    "by": "sim_exit",
    "issued_at": 1798141012
+  },
+  {
+   "bet_id": "1798129680_CASHCAT_long",
+   "by": "judge",
+   "issued_at": 1798147680
   }
  ]
 }
