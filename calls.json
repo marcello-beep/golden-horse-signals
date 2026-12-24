@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798129730,
+ "published_at": 1798133250,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -774,6 +774,16 @@
    "bet_id": "1798097280_ASTER_short",
    "by": "sim_exit",
    "issued_at": 1798125043
+  },
+  {
+   "bet_id": "1798097280_HYPE_long",
+   "by": "sim_exit",
+   "issued_at": 1798132145
+  },
+  {
+   "bet_id": "1798126080_ETH_long",
+   "by": "sim_exit",
+   "issued_at": 1798132419
   }
  ]
 }
