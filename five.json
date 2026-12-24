@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798099079,
+ "published_at": 1798120548,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -42,7 +42,28 @@
    "stop_pct": 3.0,
    "issued_at": 1798099057,
    "expires_at": 1798102657
+  },
+  {
+   "id": "1798120500_ASTER_long",
+   "market": "ASTER",
+   "side": "long",
+   "call": "skip",
+   "price": 0.40668,
+   "stop_pct": 3.0,
+   "issued_at": 1798120500,
+   "expires_at": 1798124100
   }
  ],
- "closes": []
+ "closes": [
+  {
+   "bet_id": "1798062882_SOL_short",
+   "by": "sim_exit",
+   "issued_at": 1798101163
+  },
+  {
+   "bet_id": "1798099057_WLFI_short",
+   "by": "sim_exit",
+   "issued_at": 1798101130
+  }
+ ]
 }
