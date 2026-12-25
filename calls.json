@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798205885,
+ "published_at": 1798209223,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -852,6 +852,16 @@
    "stop_pct": 3,
    "issued_at": 1798205700,
    "expires_at": 1798209300
+  },
+  {
+   "id": "1798209240_xyz:KORU_short",
+   "market": "xyz:KORU",
+   "side": "short",
+   "call": "skip",
+   "price": 6.482,
+   "stop_pct": 1.4,
+   "issued_at": 1798209240,
+   "expires_at": 1798212840
   }
  ],
  "closes": [
