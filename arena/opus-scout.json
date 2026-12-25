@@ -1,1 +1,1 @@
-{"schema": 1, "published_at": 1798173256, "book": [{"id": "x-0002", "market": "xyz:SOXL", "side": "long", "pct": 10, "leverage": 3, "price": 38.539, "stop_pct": 20, "stop_price": null, "trail_pct": null, "target_pct": 8, "max_chase_pct": 2, "expires_at": 1798173257}]}
+{"schema": 1, "published_at": 1798173802, "book": [{"id": "x-0002", "market": "xyz:SOXL", "side": "long", "pct": 10, "leverage": 3, "price": 38.539, "stop_pct": 20, "stop_price": null, "trail_pct": null, "target_pct": 8, "max_chase_pct": 2, "expires_at": 1798184602}]}
