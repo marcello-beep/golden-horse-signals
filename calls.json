@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798216472,
+ "published_at": 1798219987,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -892,6 +892,16 @@
    "stop_pct": 3.3333,
    "issued_at": 1798216371,
    "expires_at": 1798219971
+  },
+  {
+   "id": "1798219939_AERO_short",
+   "market": "AERO",
+   "side": "short",
+   "call": "skip",
+   "price": 0.40448,
+   "stop_pct": 5,
+   "issued_at": 1798219939,
+   "expires_at": 1798223539
   }
  ],
  "closes": [
