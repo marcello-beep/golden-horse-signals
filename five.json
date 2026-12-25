@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798185321,
+ "published_at": 1798206960,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -102,6 +102,16 @@
    "stop_pct": 5.0,
    "issued_at": 1798185300,
    "expires_at": 1798188900
+  },
+  {
+   "id": "1798206960_SOL_short",
+   "market": "SOL",
+   "side": "short",
+   "call": "skip",
+   "price": 61.616,
+   "stop_pct": 3.0,
+   "issued_at": 1798206960,
+   "expires_at": 1798210560
   }
  ],
  "closes": [
