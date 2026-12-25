@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798224881,
+ "published_at": 1798228520,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -122,6 +122,16 @@
    "stop_pct": 5.0,
    "issued_at": 1798221300,
    "expires_at": 1798224900
+  },
+  {
+   "id": "1798228500_AAVE_long",
+   "market": "AAVE",
+   "side": "long",
+   "call": "skip",
+   "price": 94.338,
+   "stop_pct": 2.0,
+   "issued_at": 1798228500,
+   "expires_at": 1798232100
   }
  ],
  "closes": [
