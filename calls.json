@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798219987,
+ "published_at": 1798223265,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1234,6 +1234,11 @@
    "bet_id": "1797989240_xyz:MU_long",
    "by": "sim_exit",
    "issued_at": 1798214575
+  },
+  {
+   "bet_id": "1798209240_xyz:KORU_short",
+   "by": "sim_exit",
+   "issued_at": 1798222374
   }
  ]
 }
