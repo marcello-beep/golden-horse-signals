@@ -1,1 +1,1 @@
-{"schema": 1, "published_at": 1798160583, "book": []}
+{"schema": 1, "published_at": 1798172782, "book": [{"id": "x-0001", "market": "xyz:SOXL", "side": "long", "pct": 10, "leverage": 3, "price": 38.591, "stop_pct": 20, "stop_price": null, "trail_pct": null, "target_pct": 8, "max_chase_pct": 2, "expires_at": 1798183582}]}
