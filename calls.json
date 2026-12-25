@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798230547,
+ "published_at": 1798234550,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -922,6 +922,46 @@
    "stop_pct": 5.0,
    "issued_at": 1798230540,
    "expires_at": 1798234140
+  },
+  {
+   "id": "1798234440_SOL_long",
+   "market": "SOL",
+   "side": "long",
+   "call": "half",
+   "price": 61.235,
+   "stop_pct": 10,
+   "issued_at": 1798234440,
+   "expires_at": 1798238040
+  },
+  {
+   "id": "1798234440_HYPE_long",
+   "market": "HYPE",
+   "side": "long",
+   "call": "skip",
+   "price": 69.704,
+   "stop_pct": 10,
+   "issued_at": 1798234440,
+   "expires_at": 1798238040
+  },
+  {
+   "id": "1798234440_xyz:CBRS_long",
+   "market": "xyz:CBRS",
+   "side": "long",
+   "call": "skip",
+   "price": 129.3,
+   "stop_pct": 10,
+   "issued_at": 1798234440,
+   "expires_at": 1798238040
+  },
+  {
+   "id": "1798234440_xyz:CL_long",
+   "market": "xyz:CL",
+   "side": "long",
+   "call": "half",
+   "price": 81.04,
+   "stop_pct": 1.4,
+   "issued_at": 1798234440,
+   "expires_at": 1798238040
   }
  ],
  "closes": [
@@ -1274,6 +1314,16 @@
    "bet_id": "1798183980_xyz:SPCX_short",
    "by": "sim_exit",
    "issued_at": 1798226357
+  },
+  {
+   "bet_id": "1798212780_xyz:SP500_short",
+   "by": "sim_exit",
+   "issued_at": 1798232152
+  },
+  {
+   "bet_id": "1798230540_xyz:CL_short",
+   "by": "sim_exit",
+   "issued_at": 1798233474
   }
  ]
 }
