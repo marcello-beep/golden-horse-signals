@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798163791,
+ "published_at": 1798185321,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -82,6 +82,26 @@
    "stop_pct": 10.0,
    "issued_at": 1798163741,
    "expires_at": 1798167341
+  },
+  {
+   "id": "1798185300_TAO_short",
+   "market": "TAO",
+   "side": "short",
+   "call": "skip",
+   "price": 170.99,
+   "stop_pct": 3.0,
+   "issued_at": 1798185300,
+   "expires_at": 1798188900
+  },
+  {
+   "id": "1798185300_GRASS_short",
+   "market": "GRASS",
+   "side": "short",
+   "call": "skip",
+   "price": 0.31839,
+   "stop_pct": 5.0,
+   "issued_at": 1798185300,
+   "expires_at": 1798188900
   }
  ],
  "closes": [
