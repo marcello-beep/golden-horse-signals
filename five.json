@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798152913,
+ "published_at": 1798163791,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -72,6 +72,16 @@
    "stop_pct": 5.0,
    "issued_at": 1798131308,
    "expires_at": 1798134908
+  },
+  {
+   "id": "1798163741_BTC_short",
+   "market": "BTC",
+   "side": "short",
+   "call": "half",
+   "price": 49523,
+   "stop_pct": 10.0,
+   "issued_at": 1798163741,
+   "expires_at": 1798167341
   }
  ],
  "closes": [
