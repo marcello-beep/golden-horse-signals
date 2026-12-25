@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798151237,
+ "published_at": 1798162233,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -672,6 +672,46 @@
    "stop_pct": 5,
    "issued_at": 1798144380,
    "expires_at": 1798147980
+  },
+  {
+   "id": "1798162080_STRK_short",
+   "market": "STRK",
+   "side": "short",
+   "call": "skip",
+   "price": 0.06525,
+   "stop_pct": 6,
+   "issued_at": 1798162080,
+   "expires_at": 1798165680
+  },
+  {
+   "id": "1798162080_xyz:ANT_short",
+   "market": "xyz:ANT",
+   "side": "short",
+   "call": "skip",
+   "price": 157.35,
+   "stop_pct": 30,
+   "issued_at": 1798162080,
+   "expires_at": 1798165680
+  },
+  {
+   "id": "1798162080_HYPE_short",
+   "market": "HYPE",
+   "side": "short",
+   "call": "skip",
+   "price": 70.013,
+   "stop_pct": 30,
+   "issued_at": 1798162080,
+   "expires_at": 1798165680
+  },
+  {
+   "id": "1798162080_XMR_long",
+   "market": "XMR",
+   "side": "long",
+   "call": "skip",
+   "price": 384.12,
+   "stop_pct": 3,
+   "issued_at": 1798162080,
+   "expires_at": 1798165680
   }
  ],
  "closes": [
@@ -934,6 +974,16 @@
    "bet_id": "1798140780_TAO_short",
    "by": "sim_exit",
    "issued_at": 1798151155
+  },
+  {
+   "bet_id": "1798140780_xyz:GOOGL_long",
+   "by": "judge",
+   "issued_at": 1798162080
+  },
+  {
+   "bet_id": "1798140780_xyz:XYZ100_long",
+   "by": "sim_exit",
+   "issued_at": 1798159118
   }
  ]
 }
