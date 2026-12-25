@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798212855,
+ "published_at": 1798216472,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -882,6 +882,16 @@
    "stop_pct": 3.5,
    "issued_at": 1798212780,
    "expires_at": 1798216380
+  },
+  {
+   "id": "1798216371_ETH_short",
+   "market": "ETH",
+   "side": "short",
+   "call": "skip",
+   "price": 1577.5,
+   "stop_pct": 3.3333,
+   "issued_at": 1798216371,
+   "expires_at": 1798219971
   }
  ],
  "closes": [
@@ -1199,6 +1209,21 @@
    "bet_id": "1798205700_BTC_long",
    "by": "sim_exit",
    "issued_at": 1798209463
+  },
+  {
+   "bet_id": "1798162080_STRK_short",
+   "by": "sim_exit",
+   "issued_at": 1798215058
+  },
+  {
+   "bet_id": "1798205700_xyz:USAR_short",
+   "by": "sim_exit",
+   "issued_at": 1798214051
+  },
+  {
+   "bet_id": "1797989240_xyz:MU_long",
+   "by": "sim_exit",
+   "issued_at": 1798214575
   }
  ]
 }
