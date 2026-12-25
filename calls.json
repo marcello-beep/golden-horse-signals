@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798162233,
+ "published_at": 1798184114,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -712,6 +712,56 @@
    "stop_pct": 3,
    "issued_at": 1798162080,
    "expires_at": 1798165680
+  },
+  {
+   "id": "1798183980_DOGE_long",
+   "market": "DOGE",
+   "side": "long",
+   "call": "half",
+   "price": 0.050164,
+   "stop_pct": 3,
+   "issued_at": 1798183980,
+   "expires_at": 1798187580
+  },
+  {
+   "id": "1798183980_xyz:SKHX_long",
+   "market": "xyz:SKHX",
+   "side": "long",
+   "call": "skip",
+   "price": 872.65,
+   "stop_pct": 6,
+   "issued_at": 1798183980,
+   "expires_at": 1798187580
+  },
+  {
+   "id": "1798183980_GRASS_short",
+   "market": "GRASS",
+   "side": "short",
+   "call": "skip",
+   "price": 0.31389,
+   "stop_pct": 3,
+   "issued_at": 1798183980,
+   "expires_at": 1798187580
+  },
+  {
+   "id": "1798183980_ENA_long",
+   "market": "ENA",
+   "side": "long",
+   "call": "skip",
+   "price": 0.132345,
+   "stop_pct": 3.5,
+   "issued_at": 1798183980,
+   "expires_at": 1798187580
+  },
+  {
+   "id": "1798183980_xyz:SPCX_short",
+   "market": "xyz:SPCX",
+   "side": "short",
+   "call": "skip",
+   "price": 154.09,
+   "stop_pct": 2.6667,
+   "issued_at": 1798183980,
+   "expires_at": 1798187580
   }
  ],
  "closes": [
@@ -984,6 +1034,21 @@
    "bet_id": "1798140780_xyz:XYZ100_long",
    "by": "sim_exit",
    "issued_at": 1798159118
+  },
+  {
+   "bet_id": "1798162080_XMR_long",
+   "by": "sim_exit",
+   "issued_at": 1798174447
+  },
+  {
+   "bet_id": "1798136880_xyz:SMSN_short",
+   "by": "sim_exit",
+   "issued_at": 1798178954
+  },
+  {
+   "bet_id": "1798054020_VVV_long",
+   "by": "sim_exit",
+   "issued_at": 1798179483
   }
  ]
 }
