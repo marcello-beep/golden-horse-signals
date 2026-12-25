@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798223265,
+ "published_at": 1798226978,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1239,6 +1239,21 @@
    "bet_id": "1798209240_xyz:KORU_short",
    "by": "sim_exit",
    "issued_at": 1798222374
+  },
+  {
+   "bet_id": "1798205700_XRP_long",
+   "by": "sim_exit",
+   "issued_at": 1798224124
+  },
+  {
+   "bet_id": "1798129680_CASHCAT_long",
+   "by": "sim_exit",
+   "issued_at": 1798224288
+  },
+  {
+   "bet_id": "1798183980_xyz:SPCX_short",
+   "by": "sim_exit",
+   "issued_at": 1798226357
   }
  ]
 }
