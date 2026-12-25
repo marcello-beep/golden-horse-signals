@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798235713,
+ "published_at": 1798239297,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -164,6 +164,16 @@
    "bet_id": "1798131308_CASHCAT_long",
    "by": "sim_exit",
    "issued_at": 1798224288
+  },
+  {
+   "bet_id": "1798206960_SOL_short",
+   "by": "sim_exit",
+   "issued_at": 1798236205
+  },
+  {
+   "bet_id": "1798228500_AAVE_long",
+   "by": "sim_exit",
+   "issued_at": 1798238970
   }
  ]
 }
