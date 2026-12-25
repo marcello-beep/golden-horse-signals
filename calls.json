@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798226978,
+ "published_at": 1798230547,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -902,6 +902,26 @@
    "stop_pct": 5,
    "issued_at": 1798219939,
    "expires_at": 1798223539
+  },
+  {
+   "id": "1798230540_AAVE_long",
+   "market": "AAVE",
+   "side": "long",
+   "call": "half",
+   "price": 94.273,
+   "stop_pct": 2.0,
+   "issued_at": 1798230540,
+   "expires_at": 1798234140
+  },
+  {
+   "id": "1798230540_xyz:CL_short",
+   "market": "xyz:CL",
+   "side": "short",
+   "call": "skip",
+   "price": 81.025,
+   "stop_pct": 5.0,
+   "issued_at": 1798230540,
+   "expires_at": 1798234140
   }
  ],
  "closes": [
