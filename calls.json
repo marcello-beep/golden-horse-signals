@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798184114,
+ "published_at": 1798205885,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -762,6 +762,96 @@
    "stop_pct": 2.6667,
    "issued_at": 1798183980,
    "expires_at": 1798187580
+  },
+  {
+   "id": "1798205700_xyz:SNDK_long",
+   "market": "xyz:SNDK",
+   "side": "long",
+   "call": "skip",
+   "price": 87.558,
+   "stop_pct": 2,
+   "issued_at": 1798205700,
+   "expires_at": 1798209300
+  },
+  {
+   "id": "1798205700_BTC_long",
+   "market": "BTC",
+   "side": "long",
+   "call": "skip",
+   "price": 49617,
+   "stop_pct": 1.4,
+   "issued_at": 1798205700,
+   "expires_at": 1798209300
+  },
+  {
+   "id": "1798205700_xyz:SKHX_short",
+   "market": "xyz:SKHX",
+   "side": "short",
+   "call": "skip",
+   "price": 872.6,
+   "stop_pct": 3,
+   "issued_at": 1798205700,
+   "expires_at": 1798209300
+  },
+  {
+   "id": "1798205700_BTC_short",
+   "market": "BTC",
+   "side": "short",
+   "call": "skip",
+   "price": 49617,
+   "stop_pct": 16.67,
+   "issued_at": 1798205700,
+   "expires_at": 1798209300
+  },
+  {
+   "id": "1798205700_xyz:USAR_short",
+   "market": "xyz:USAR",
+   "side": "short",
+   "call": "skip",
+   "price": 6.4948,
+   "stop_pct": 6,
+   "issued_at": 1798205700,
+   "expires_at": 1798209300
+  },
+  {
+   "id": "1798205700_XRP_long",
+   "market": "XRP",
+   "side": "long",
+   "call": "half",
+   "price": 0.81661,
+   "stop_pct": 3.5,
+   "issued_at": 1798205700,
+   "expires_at": 1798209300
+  },
+  {
+   "id": "1798205700_xyz:SILVER_long",
+   "market": "xyz:SILVER",
+   "side": "long",
+   "call": "skip",
+   "price": 42.675,
+   "stop_pct": 1.4,
+   "issued_at": 1798205700,
+   "expires_at": 1798209300
+  },
+  {
+   "id": "1798205700_xyz:IREN_long",
+   "market": "xyz:IREN",
+   "side": "long",
+   "call": "skip",
+   "price": 13.634,
+   "stop_pct": 2.14,
+   "issued_at": 1798205700,
+   "expires_at": 1798209300
+  },
+  {
+   "id": "1798205700_SOL_short",
+   "market": "SOL",
+   "side": "short",
+   "call": "skip",
+   "price": 61.364,
+   "stop_pct": 3,
+   "issued_at": 1798205700,
+   "expires_at": 1798209300
   }
  ],
  "closes": [
@@ -1049,6 +1139,31 @@
    "bet_id": "1798054020_VVV_long",
    "by": "sim_exit",
    "issued_at": 1798179483
+  },
+  {
+   "bet_id": "1798129680_ETH_short",
+   "by": "sim_exit",
+   "issued_at": 1798185088
+  },
+  {
+   "bet_id": "1798183980_xyz:SKHX_long",
+   "by": "sim_exit",
+   "issued_at": 1798192144
+  },
+  {
+   "bet_id": "1798183980_ENA_long",
+   "by": "sim_exit",
+   "issued_at": 1798197679
+  },
+  {
+   "bet_id": "1798183980_DOGE_long",
+   "by": "sim_exit",
+   "issued_at": 1798203682
+  },
+  {
+   "bet_id": "1798162080_HYPE_short",
+   "by": "sim_exit",
+   "issued_at": 1798204827
   }
  ]
 }
