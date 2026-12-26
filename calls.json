@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798237688,
+ "published_at": 1798249020,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -962,6 +962,96 @@
    "stop_pct": 1.4,
    "issued_at": 1798234440,
    "expires_at": 1798238040
+  },
+  {
+   "id": "1798248900_xyz:SPCX_long",
+   "market": "xyz:SPCX",
+   "side": "long",
+   "call": "half",
+   "price": 155.22,
+   "stop_pct": 10,
+   "issued_at": 1798248900,
+   "expires_at": 1798252500
+  },
+  {
+   "id": "1798248900_xyz:SMSN_short",
+   "market": "xyz:SMSN",
+   "side": "short",
+   "call": "skip",
+   "price": 135.46,
+   "stop_pct": 2.6667,
+   "issued_at": 1798248900,
+   "expires_at": 1798252500
+  },
+  {
+   "id": "1798248900_ZEC_short",
+   "market": "ZEC",
+   "side": "short",
+   "call": "skip",
+   "price": 817.22,
+   "stop_pct": 3.3333,
+   "issued_at": 1798248900,
+   "expires_at": 1798252500
+  },
+  {
+   "id": "1798248900_NEAR_long",
+   "market": "NEAR",
+   "side": "long",
+   "call": "skip",
+   "price": 2.283,
+   "stop_pct": 3.3333,
+   "issued_at": 1798248900,
+   "expires_at": 1798252500
+  },
+  {
+   "id": "1798248900_PUMP_short",
+   "market": "PUMP",
+   "side": "short",
+   "call": "skip",
+   "price": 0.00318,
+   "stop_pct": 30,
+   "issued_at": 1798248900,
+   "expires_at": 1798252500
+  },
+  {
+   "id": "1798248900_LIT_short",
+   "market": "LIT",
+   "side": "short",
+   "call": "skip",
+   "price": 2.6497,
+   "stop_pct": 30,
+   "issued_at": 1798248900,
+   "expires_at": 1798252500
+  },
+  {
+   "id": "1798248900_xyz:PLTR_long",
+   "market": "xyz:PLTR",
+   "side": "long",
+   "call": "skip",
+   "price": 207.24,
+   "stop_pct": 10,
+   "issued_at": 1798248900,
+   "expires_at": 1798252500
+  },
+  {
+   "id": "1798248900_ETH_long",
+   "market": "ETH",
+   "side": "long",
+   "call": "half",
+   "price": 1591.3,
+   "stop_pct": 5,
+   "issued_at": 1798248900,
+   "expires_at": 1798252500
+  },
+  {
+   "id": "1798248900_TAO_long",
+   "market": "TAO",
+   "side": "long",
+   "call": "skip",
+   "price": 179.82,
+   "stop_pct": 1.4,
+   "issued_at": 1798248900,
+   "expires_at": 1798252500
   }
  ],
  "closes": [
@@ -1334,6 +1424,16 @@
    "bet_id": "1798205700_SOL_short",
    "by": "sim_exit",
    "issued_at": 1798236205
+  },
+  {
+   "bet_id": "1798230540_AAVE_long",
+   "by": "sim_exit",
+   "issued_at": 1798238970
+  },
+  {
+   "bet_id": "1798212780_ONDO_short",
+   "by": "sim_exit",
+   "issued_at": 1798242965
   }
  ]
 }
