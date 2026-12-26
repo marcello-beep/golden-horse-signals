@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798309781,
+ "published_at": 1798313638,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1212,6 +1212,26 @@
    "stop_pct": 2.3333,
    "issued_at": 1798309760,
    "expires_at": 1798313360
+  },
+  {
+   "id": "1798313580_XMR_short",
+   "market": "XMR",
+   "side": "short",
+   "call": "skip",
+   "price": 388.87,
+   "stop_pct": 1.4,
+   "issued_at": 1798313580,
+   "expires_at": 1798317180
+  },
+  {
+   "id": "1798313580_APT_short",
+   "market": "APT",
+   "side": "short",
+   "call": "skip",
+   "price": 0.3449,
+   "stop_pct": 3,
+   "issued_at": 1798313580,
+   "expires_at": 1798317180
   }
  ],
  "closes": [
@@ -1659,6 +1679,16 @@
    "bet_id": "1798270140_AAVE_short",
    "by": "sim_exit",
    "issued_at": 1798308328
+  },
+  {
+   "bet_id": "1798291860_XPL_short",
+   "by": "sim_exit",
+   "issued_at": 1798311786
+  },
+  {
+   "bet_id": "1798306380_MOVE_short",
+   "by": "sim_exit",
+   "issued_at": 1798312084
   }
  ]
 }
