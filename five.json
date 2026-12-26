@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798239297,
+ "published_at": 1798250122,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -174,6 +174,11 @@
    "bet_id": "1798228500_AAVE_long",
    "by": "sim_exit",
    "issued_at": 1798238970
+  },
+  {
+   "bet_id": "1798185300_TAO_short",
+   "by": "sim_exit",
+   "issued_at": 1798240366
   }
  ]
 }
