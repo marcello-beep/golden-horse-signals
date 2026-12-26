@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798271719,
+ "published_at": 1798293353,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -132,6 +132,36 @@
    "stop_pct": 2.0,
    "issued_at": 1798228500,
    "expires_at": 1798232100
+  },
+  {
+   "id": "1798293314_kPEPE_long",
+   "market": "kPEPE",
+   "side": "long",
+   "call": "skip",
+   "price": 0.003891,
+   "stop_pct": 2.0,
+   "issued_at": 1798293314,
+   "expires_at": 1798296914
+  },
+  {
+   "id": "1798293314_AERO_long",
+   "market": "AERO",
+   "side": "long",
+   "call": "skip",
+   "price": 0.41275,
+   "stop_pct": 5.0,
+   "issued_at": 1798293314,
+   "expires_at": 1798296914
+  },
+  {
+   "id": "1798293314_USELESS_short",
+   "market": "USELESS",
+   "side": "short",
+   "call": "skip",
+   "price": 0.1262,
+   "stop_pct": 5.0,
+   "issued_at": 1798293314,
+   "expires_at": 1798296914
   }
  ],
  "closes": [
