@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798302793,
+ "published_at": 1798306427,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1182,6 +1182,26 @@
    "stop_pct": 1.4,
    "issued_at": 1798302780,
    "expires_at": 1798306380
+  },
+  {
+   "id": "1798306380_VVV_short",
+   "market": "VVV",
+   "side": "short",
+   "call": "skip",
+   "price": 33.423,
+   "stop_pct": 30,
+   "issued_at": 1798306380,
+   "expires_at": 1798309980
+  },
+  {
+   "id": "1798306380_MOVE_short",
+   "market": "MOVE",
+   "side": "short",
+   "call": "skip",
+   "price": 0.004693,
+   "stop_pct": 5,
+   "issued_at": 1798306380,
+   "expires_at": 1798309980
   }
  ],
  "closes": [
