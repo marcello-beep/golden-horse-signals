@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798311294,
+ "published_at": 1798314918,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -172,6 +172,16 @@
    "stop_pct": 5.0,
    "issued_at": 1798307726,
    "expires_at": 1798311326
+  },
+  {
+   "id": "1798314900_APT_short",
+   "market": "APT",
+   "side": "short",
+   "call": "skip",
+   "price": 0.3452,
+   "stop_pct": 3.0,
+   "issued_at": 1798314900,
+   "expires_at": 1798318500
   }
  ],
  "closes": [
@@ -219,6 +229,11 @@
    "bet_id": "1798185300_TAO_short",
    "by": "sim_exit",
    "issued_at": 1798240366
+  },
+  {
+   "bet_id": "1798307726_MOVE_short",
+   "by": "sim_exit",
+   "issued_at": 1798312084
   }
  ]
 }
