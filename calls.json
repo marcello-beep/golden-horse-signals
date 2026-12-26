@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798249020,
+ "published_at": 1798270197,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1052,6 +1052,16 @@
    "stop_pct": 1.4,
    "issued_at": 1798248900,
    "expires_at": 1798252500
+  },
+  {
+   "id": "1798270140_AAVE_short",
+   "market": "AAVE",
+   "side": "short",
+   "call": "skip",
+   "price": 93.393,
+   "stop_pct": 1.4,
+   "issued_at": 1798270140,
+   "expires_at": 1798273740
   }
  ],
  "closes": [
@@ -1434,6 +1444,41 @@
    "bet_id": "1798212780_ONDO_short",
    "by": "sim_exit",
    "issued_at": 1798242965
+  },
+  {
+   "bet_id": "1798234440_xyz:CL_long",
+   "by": "judge",
+   "issued_at": 1798270140
+  },
+  {
+   "bet_id": "1798248900_xyz:SPCX_long",
+   "by": "judge",
+   "issued_at": 1798270140
+  },
+  {
+   "bet_id": "1798248900_TAO_long",
+   "by": "sim_exit",
+   "issued_at": 1798250698
+  },
+  {
+   "bet_id": "1798248900_LIT_short",
+   "by": "sim_exit",
+   "issued_at": 1798253770
+  },
+  {
+   "bet_id": "1798248900_ZEC_short",
+   "by": "sim_exit",
+   "issued_at": 1798254778
+  },
+  {
+   "bet_id": "1798248900_PUMP_short",
+   "by": "sim_exit",
+   "issued_at": 1798254994
+  },
+  {
+   "bet_id": "1798097280_ONDO_long",
+   "by": "sim_exit",
+   "issued_at": 1798258930
   }
  ]
 }
