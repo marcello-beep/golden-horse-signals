@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798270197,
+ "published_at": 1798291826,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1062,6 +1062,116 @@
    "stop_pct": 1.4,
    "issued_at": 1798270140,
    "expires_at": 1798273740
+  },
+  {
+   "id": "1798291860_xyz:NVDA_long",
+   "market": "xyz:NVDA",
+   "side": "long",
+   "call": "half",
+   "price": 140.86,
+   "stop_pct": 1.4,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
+  },
+  {
+   "id": "1798291860_XPL_short",
+   "market": "XPL",
+   "side": "short",
+   "call": "half",
+   "price": 0.024087,
+   "stop_pct": 3,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
+  },
+  {
+   "id": "1798291860_kPEPE_long",
+   "market": "kPEPE",
+   "side": "long",
+   "call": "skip",
+   "price": 0.003879,
+   "stop_pct": 2,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
+  },
+  {
+   "id": "1798291860_xyz:AVGO_long",
+   "market": "xyz:AVGO",
+   "side": "long",
+   "call": "skip",
+   "price": 397.07,
+   "stop_pct": 10,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
+  },
+  {
+   "id": "1798291860_xyz:DELL_long",
+   "market": "xyz:DELL",
+   "side": "long",
+   "call": "skip",
+   "price": 366.58,
+   "stop_pct": 10,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
+  },
+  {
+   "id": "1798291860_xyz:CRWV_long",
+   "market": "xyz:CRWV",
+   "side": "long",
+   "call": "skip",
+   "price": 56.41,
+   "stop_pct": 10,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
+  },
+  {
+   "id": "1798291860_ADA_short",
+   "market": "ADA",
+   "side": "short",
+   "call": "skip",
+   "price": 0.12692,
+   "stop_pct": 4,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
+  },
+  {
+   "id": "1798291860_MON_short",
+   "market": "MON",
+   "side": "short",
+   "call": "skip",
+   "price": 0.008723,
+   "stop_pct": 4,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
+  },
+  {
+   "id": "1798291860_STRK_short",
+   "market": "STRK",
+   "side": "short",
+   "call": "skip",
+   "price": 0.05983,
+   "stop_pct": 1.4,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
+  },
+  {
+   "id": "1798291860_USELESS_short",
+   "market": "USELESS",
+   "side": "short",
+   "call": "skip",
+   "price": 0.125967,
+   "stop_pct": 5,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
+  },
+  {
+   "id": "1798291860_ENA_short",
+   "market": "ENA",
+   "side": "short",
+   "call": "skip",
+   "price": 0.12853,
+   "stop_pct": 5,
+   "issued_at": 1798291860,
+   "expires_at": 1798295460
   }
  ],
  "closes": [
@@ -1479,6 +1589,21 @@
    "bet_id": "1798097280_ONDO_long",
    "by": "sim_exit",
    "issued_at": 1798258930
+  },
+  {
+   "bet_id": "1798234440_xyz:CL_long",
+   "by": "sim_exit",
+   "issued_at": 1798270880
+  },
+  {
+   "bet_id": "1798205700_xyz:SILVER_long",
+   "by": "sim_exit",
+   "issued_at": 1798273699
+  },
+  {
+   "bet_id": "1798248900_xyz:SMSN_short",
+   "by": "sim_exit",
+   "issued_at": 1798284260
   }
  ]
 }
