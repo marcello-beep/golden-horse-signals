@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798313638,
+ "published_at": 1798316938,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1232,6 +1232,16 @@
    "stop_pct": 3,
    "issued_at": 1798313580,
    "expires_at": 1798317180
+  },
+  {
+   "id": "1798316880_INJ_long",
+   "market": "INJ",
+   "side": "long",
+   "call": "skip",
+   "price": 5.1647,
+   "stop_pct": 3,
+   "issued_at": 1798316880,
+   "expires_at": 1798320480
   }
  ],
  "closes": [
@@ -1689,6 +1699,26 @@
    "bet_id": "1798306380_MOVE_short",
    "by": "sim_exit",
    "issued_at": 1798312084
+  },
+  {
+   "bet_id": "1798309760_VVV_long",
+   "by": "sim_exit",
+   "issued_at": 1798313157
+  },
+  {
+   "bet_id": "1798306380_VVV_short",
+   "by": "sim_exit",
+   "issued_at": 1798313235
+  },
+  {
+   "bet_id": "1798313580_XMR_short",
+   "by": "sim_exit",
+   "issued_at": 1798313805
+  },
+  {
+   "bet_id": "1798291860_STRK_short",
+   "by": "sim_exit",
+   "issued_at": 1798314553
   }
  ]
 }
