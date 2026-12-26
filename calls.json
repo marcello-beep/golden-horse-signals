@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798306427,
+ "published_at": 1798309781,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1202,6 +1202,16 @@
    "stop_pct": 5,
    "issued_at": 1798306380,
    "expires_at": 1798309980
+  },
+  {
+   "id": "1798309760_VVV_long",
+   "market": "VVV",
+   "side": "long",
+   "call": "skip",
+   "price": 33.479,
+   "stop_pct": 2.3333,
+   "issued_at": 1798309760,
+   "expires_at": 1798313360
   }
  ],
  "closes": [
@@ -1639,6 +1649,16 @@
    "bet_id": "1798291860_MON_short",
    "by": "sim_exit",
    "issued_at": 1798297236
+  },
+  {
+   "bet_id": "1798205700_BTC_short",
+   "by": "sim_exit",
+   "issued_at": 1798302519
+  },
+  {
+   "bet_id": "1798270140_AAVE_short",
+   "by": "sim_exit",
+   "issued_at": 1798308328
   }
  ]
 }
