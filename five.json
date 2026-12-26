@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798314918,
+ "published_at": 1798318540,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -182,6 +182,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798314900,
    "expires_at": 1798318500
+  },
+  {
+   "id": "1798318526_INJ_long",
+   "market": "INJ",
+   "side": "long",
+   "call": "skip",
+   "price": 5.1655,
+   "stop_pct": 3.0,
+   "issued_at": 1798318526,
+   "expires_at": 1798322126
   }
  ],
  "closes": [
