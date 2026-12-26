@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798322103,
+ "published_at": 1798325713,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -244,6 +244,11 @@
    "bet_id": "1798307726_MOVE_short",
    "by": "sim_exit",
    "issued_at": 1798312084
+  },
+  {
+   "bet_id": "1798293314_kPEPE_long",
+   "by": "sim_exit",
+   "issued_at": 1798323997
   }
  ]
 }
