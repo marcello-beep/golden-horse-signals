@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798295245,
+ "published_at": 1798298857,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1604,6 +1604,11 @@
    "bet_id": "1798248900_xyz:SMSN_short",
    "by": "sim_exit",
    "issued_at": 1798284260
+  },
+  {
+   "bet_id": "1798291860_MON_short",
+   "by": "sim_exit",
+   "issued_at": 1798297236
   }
  ]
 }
