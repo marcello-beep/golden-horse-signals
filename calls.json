@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798298857,
+ "published_at": 1798302793,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1172,6 +1172,16 @@
    "stop_pct": 5,
    "issued_at": 1798291860,
    "expires_at": 1798295460
+  },
+  {
+   "id": "1798302780_xyz:ANT_short",
+   "market": "xyz:ANT",
+   "side": "short",
+   "call": "skip",
+   "price": 157.2,
+   "stop_pct": 1.4,
+   "issued_at": 1798302780,
+   "expires_at": 1798306380
   }
  ],
  "closes": [
