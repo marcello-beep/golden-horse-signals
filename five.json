@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798386968,
+ "published_at": 1798390574,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -252,6 +252,36 @@
    "stop_pct": 3.0,
    "issued_at": 1798386960,
    "expires_at": 1798390560
+  },
+  {
+   "id": "1798390516_kPEPE_short",
+   "market": "kPEPE",
+   "side": "short",
+   "call": "skip",
+   "price": 0.0038,
+   "stop_pct": 3.0,
+   "issued_at": 1798390516,
+   "expires_at": 1798394116
+  },
+  {
+   "id": "1798390516_ASTER_short",
+   "market": "ASTER",
+   "side": "short",
+   "call": "skip",
+   "price": 0.39766,
+   "stop_pct": 3.0,
+   "issued_at": 1798390516,
+   "expires_at": 1798394116
+  },
+  {
+   "id": "1798390516_SEI_short",
+   "market": "SEI",
+   "side": "short",
+   "call": "skip",
+   "price": 0.030186,
+   "stop_pct": 3.0,
+   "issued_at": 1798390516,
+   "expires_at": 1798394116
   }
  ],
  "closes": [
@@ -334,6 +364,11 @@
    "bet_id": "1798379730_GRASS_short",
    "by": "sim_exit",
    "issued_at": 1798385051
+  },
+  {
+   "bet_id": "1798293314_AERO_long",
+   "by": "sim_exit",
+   "issued_at": 1798388824
   }
  ]
 }
