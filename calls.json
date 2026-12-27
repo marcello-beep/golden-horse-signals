@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798396077,
+ "published_at": 1798399722,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1422,6 +1422,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798392780,
    "expires_at": 1798396380
+  },
+  {
+   "id": "1798399620_xyz:COIN_long",
+   "market": "xyz:COIN",
+   "side": "long",
+   "call": "skip",
+   "price": 101.25,
+   "stop_pct": 2.4,
+   "issued_at": 1798399620,
+   "expires_at": 1798403220
   }
  ],
  "closes": [
@@ -1969,6 +1979,16 @@
    "bet_id": "1798381980_WLD_short",
    "by": "sim_exit",
    "issued_at": 1798395189
+  },
+  {
+   "bet_id": "1798389000_WLD_long",
+   "by": "sim_exit",
+   "issued_at": 1798396126
+  },
+  {
+   "bet_id": "1798378140_ONDO_long",
+   "by": "sim_exit",
+   "issued_at": 1798396267
   }
  ]
 }
