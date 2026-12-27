@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798356540,
+ "published_at": 1798378185,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1272,6 +1272,66 @@
    "stop_pct": 3.3333,
    "issued_at": 1798356480,
    "expires_at": 1798360080
+  },
+  {
+   "id": "1798378140_ETH_long",
+   "market": "ETH",
+   "side": "long",
+   "call": "skip",
+   "price": 1594.6,
+   "stop_pct": 1.4,
+   "issued_at": 1798378140,
+   "expires_at": 1798381740
+  },
+  {
+   "id": "1798378140_UNI_long",
+   "market": "UNI",
+   "side": "long",
+   "call": "skip",
+   "price": 4.6151,
+   "stop_pct": 3.0,
+   "issued_at": 1798378140,
+   "expires_at": 1798381740
+  },
+  {
+   "id": "1798378140_ENA_long",
+   "market": "ENA",
+   "side": "long",
+   "call": "skip",
+   "price": 0.13029,
+   "stop_pct": 1.4,
+   "issued_at": 1798378140,
+   "expires_at": 1798381740
+  },
+  {
+   "id": "1798378140_ONDO_long",
+   "market": "ONDO",
+   "side": "long",
+   "call": "skip",
+   "price": 0.15501,
+   "stop_pct": 5.0,
+   "issued_at": 1798378140,
+   "expires_at": 1798381740
+  },
+  {
+   "id": "1798378140_GRASS_short",
+   "market": "GRASS",
+   "side": "short",
+   "call": "skip",
+   "price": 0.30821,
+   "stop_pct": 5.0,
+   "issued_at": 1798378140,
+   "expires_at": 1798381740
+  },
+  {
+   "id": "1798378140_UNI_short",
+   "market": "UNI",
+   "side": "short",
+   "call": "skip",
+   "price": 4.6151,
+   "stop_pct": 3.0,
+   "issued_at": 1798378140,
+   "expires_at": 1798381740
   }
  ],
  "closes": [
@@ -1759,6 +1819,26 @@
    "bet_id": "1798335240_SOL_long",
    "by": "sim_exit",
    "issued_at": 1798346956
+  },
+  {
+   "bet_id": "1798291860_USELESS_short",
+   "by": "sim_exit",
+   "issued_at": 1798359886
+  },
+  {
+   "bet_id": "1798356480_DOGE_short",
+   "by": "sim_exit",
+   "issued_at": 1798360051
+  },
+  {
+   "bet_id": "1798316880_INJ_long",
+   "by": "sim_exit",
+   "issued_at": 1798362133
+  },
+  {
+   "bet_id": "1798356480_PONS_long",
+   "by": "sim_exit",
+   "issued_at": 1798377822
   }
  ]
 }
