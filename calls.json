@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798407263,
+ "published_at": 1798410620,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1442,6 +1442,56 @@
    "stop_pct": 5,
    "issued_at": 1798403220,
    "expires_at": 1798406820
+  },
+  {
+   "id": "1798410600_ZRO_short",
+   "market": "ZRO",
+   "side": "short",
+   "call": "skip",
+   "price": 0.60473,
+   "stop_pct": 3.0,
+   "issued_at": 1798410600,
+   "expires_at": 1798414200
+  },
+  {
+   "id": "1798410600_xyz:XYZ100_short",
+   "market": "xyz:XYZ100",
+   "side": "short",
+   "call": "skip",
+   "price": 27934,
+   "stop_pct": 4.0,
+   "issued_at": 1798410600,
+   "expires_at": 1798414200
+  },
+  {
+   "id": "1798410600_LIT_short",
+   "market": "LIT",
+   "side": "short",
+   "call": "skip",
+   "price": 2.6259,
+   "stop_pct": 3.0,
+   "issued_at": 1798410600,
+   "expires_at": 1798414200
+  },
+  {
+   "id": "1798410600_HYPE_long",
+   "market": "HYPE",
+   "side": "long",
+   "call": "skip",
+   "price": 69.698,
+   "stop_pct": 6.0,
+   "issued_at": 1798410600,
+   "expires_at": 1798414200
+  },
+  {
+   "id": "1798410600_xyz:KORU_long",
+   "market": "xyz:KORU",
+   "side": "long",
+   "call": "skip",
+   "price": 6.5728,
+   "stop_pct": 2.4,
+   "issued_at": 1798410600,
+   "expires_at": 1798414200
   }
  ],
  "closes": [
@@ -2004,6 +2054,11 @@
    "bet_id": "1798234440_HYPE_long",
    "by": "sim_exit",
    "issued_at": 1798404064
+  },
+  {
+   "bet_id": "1798385580_TAO_short",
+   "by": "sim_exit",
+   "issued_at": 1798407081
   }
  ]
 }
