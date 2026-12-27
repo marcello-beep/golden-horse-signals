@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798378185,
+ "published_at": 1798382035,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1332,6 +1332,26 @@
    "stop_pct": 3.0,
    "issued_at": 1798378140,
    "expires_at": 1798381740
+  },
+  {
+   "id": "1798381980_WLD_short",
+   "market": "WLD",
+   "side": "short",
+   "call": "skip",
+   "price": 0.25364,
+   "stop_pct": 2.0,
+   "issued_at": 1798381980,
+   "expires_at": 1798385580
+  },
+  {
+   "id": "1798381980_XPL_long",
+   "market": "XPL",
+   "side": "long",
+   "call": "skip",
+   "price": 0.024153,
+   "stop_pct": 3.33,
+   "issued_at": 1798381980,
+   "expires_at": 1798385580
   }
  ],
  "closes": [
@@ -1839,6 +1859,21 @@
    "bet_id": "1798356480_PONS_long",
    "by": "sim_exit",
    "issued_at": 1798377822
+  },
+  {
+   "bet_id": "1798248900_NEAR_long",
+   "by": "sim_exit",
+   "issued_at": 1798378417
+  },
+  {
+   "bet_id": "1798378140_ENA_long",
+   "by": "sim_exit",
+   "issued_at": 1798378408
+  },
+  {
+   "bet_id": "1798378140_UNI_long",
+   "by": "sim_exit",
+   "issued_at": 1798378417
   }
  ]
 }
