@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798335269,
+ "published_at": 1798356540,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1252,6 +1252,26 @@
    "stop_pct": 3.0,
    "issued_at": 1798335240,
    "expires_at": 1798338840
+  },
+  {
+   "id": "1798356480_DOGE_short",
+   "market": "DOGE",
+   "side": "short",
+   "call": "skip",
+   "price": 0.048715,
+   "stop_pct": 1.4,
+   "issued_at": 1798356480,
+   "expires_at": 1798360080
+  },
+  {
+   "id": "1798356480_PONS_long",
+   "market": "PONS",
+   "side": "long",
+   "call": "skip",
+   "price": 0.12208,
+   "stop_pct": 3.3333,
+   "issued_at": 1798356480,
+   "expires_at": 1798360080
   }
  ],
  "closes": [
@@ -1734,6 +1754,11 @@
    "bet_id": "1798291860_kPEPE_long",
    "by": "sim_exit",
    "issued_at": 1798323997
+  },
+  {
+   "bet_id": "1798335240_SOL_long",
+   "by": "sim_exit",
+   "issued_at": 1798346956
   }
  ]
 }
