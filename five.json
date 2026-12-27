@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798358129,
+ "published_at": 1798379781,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -202,6 +202,36 @@
    "stop_pct": 5.0,
    "issued_at": 1798358116,
    "expires_at": 1798361716
+  },
+  {
+   "id": "1798379730_GRASS_short",
+   "market": "GRASS",
+   "side": "short",
+   "call": "skip",
+   "price": 0.30548,
+   "stop_pct": 5.0,
+   "issued_at": 1798379730,
+   "expires_at": 1798383330
+  },
+  {
+   "id": "1798379730_UNI_short",
+   "market": "UNI",
+   "side": "short",
+   "call": "skip",
+   "price": 4.5742,
+   "stop_pct": 3.0,
+   "issued_at": 1798379730,
+   "expires_at": 1798383330
+  },
+  {
+   "id": "1798379730_WLD_short",
+   "market": "WLD",
+   "side": "short",
+   "call": "skip",
+   "price": 0.2516,
+   "stop_pct": 3.0,
+   "issued_at": 1798379730,
+   "expires_at": 1798383330
   }
  ],
  "closes": [
@@ -259,6 +289,21 @@
    "bet_id": "1798293314_kPEPE_long",
    "by": "sim_exit",
    "issued_at": 1798323997
+  },
+  {
+   "bet_id": "1798293314_USELESS_short",
+   "by": "sim_exit",
+   "issued_at": 1798359886
+  },
+  {
+   "bet_id": "1798318526_INJ_long",
+   "by": "sim_exit",
+   "issued_at": 1798362133
+  },
+  {
+   "bet_id": "1798358116_PONS_long",
+   "by": "sim_exit",
+   "issued_at": 1798378408
   }
  ]
 }
