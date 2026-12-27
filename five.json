@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798404933,
+ "published_at": 1798408541,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -292,6 +292,26 @@
    "stop_pct": 5.0,
    "issued_at": 1798404915,
    "expires_at": 1798408515
+  },
+  {
+   "id": "1798408513_ZRO_short",
+   "market": "ZRO",
+   "side": "short",
+   "call": "skip",
+   "price": 0.60498,
+   "stop_pct": 3.0,
+   "issued_at": 1798408513,
+   "expires_at": 1798412113
+  },
+  {
+   "id": "1798408513_PUMP_short",
+   "market": "PUMP",
+   "side": "short",
+   "call": "skip",
+   "price": 0.003364,
+   "stop_pct": 3.0,
+   "issued_at": 1798408513,
+   "expires_at": 1798412113
   }
  ],
  "closes": [
@@ -384,6 +404,11 @@
    "bet_id": "1798386960_WLD_long",
    "by": "sim_exit",
    "issued_at": 1798396126
+  },
+  {
+   "bet_id": "1798383300_TAO_short",
+   "by": "sim_exit",
+   "issued_at": 1798407081
   }
  ]
 }
