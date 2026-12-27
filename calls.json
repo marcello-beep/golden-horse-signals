@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798385672,
+ "published_at": 1798389037,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1382,6 +1382,36 @@
    "stop_pct": 3.0,
    "issued_at": 1798385580,
    "expires_at": 1798389180
+  },
+  {
+   "id": "1798389000_WLD_long",
+   "market": "WLD",
+   "side": "long",
+   "call": "half",
+   "price": 0.25263,
+   "stop_pct": 3.0,
+   "issued_at": 1798389000,
+   "expires_at": 1798392600
+  },
+  {
+   "id": "1798389000_TAO_long",
+   "market": "TAO",
+   "side": "long",
+   "call": "skip",
+   "price": 186.17,
+   "stop_pct": 3.0,
+   "issued_at": 1798389000,
+   "expires_at": 1798392600
+  },
+  {
+   "id": "1798389000_ASTER_short",
+   "market": "ASTER",
+   "side": "short",
+   "call": "skip",
+   "price": 0.3966,
+   "stop_pct": 3.0,
+   "issued_at": 1798389000,
+   "expires_at": 1798392600
   }
  ],
  "closes": [
