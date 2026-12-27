@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798336500,
+ "published_at": 1798358129,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -192,6 +192,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798318526,
    "expires_at": 1798322126
+  },
+  {
+   "id": "1798358116_PONS_long",
+   "market": "PONS",
+   "side": "long",
+   "call": "skip",
+   "price": 0.12232,
+   "stop_pct": 5.0,
+   "issued_at": 1798358116,
+   "expires_at": 1798361716
   }
  ],
  "closes": [
