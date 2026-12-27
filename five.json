@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798379781,
+ "published_at": 1798383326,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -232,6 +232,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798379730,
    "expires_at": 1798383330
+  },
+  {
+   "id": "1798383300_TAO_short",
+   "market": "TAO",
+   "side": "short",
+   "call": "skip",
+   "price": 185.17,
+   "stop_pct": 3.0,
+   "issued_at": 1798383300,
+   "expires_at": 1798386900
   }
  ],
  "closes": [
@@ -304,6 +314,11 @@
    "bet_id": "1798358116_PONS_long",
    "by": "sim_exit",
    "issued_at": 1798378408
+  },
+  {
+   "bet_id": "1798379730_UNI_short",
+   "by": "sim_exit",
+   "issued_at": 1798382425
   }
  ]
 }
