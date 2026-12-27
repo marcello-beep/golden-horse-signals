@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798392833,
+ "published_at": 1798396077,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1959,6 +1959,16 @@
    "bet_id": "1798385580_PUMP_long",
    "by": "sim_exit",
    "issued_at": 1798389249
+  },
+  {
+   "bet_id": "1798216371_ETH_short",
+   "by": "sim_exit",
+   "issued_at": 1798394635
+  },
+  {
+   "bet_id": "1798381980_WLD_short",
+   "by": "sim_exit",
+   "issued_at": 1798395189
   }
  ]
 }
