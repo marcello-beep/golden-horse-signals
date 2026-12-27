@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798394122,
+ "published_at": 1798397696,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -369,6 +369,11 @@
    "bet_id": "1798293314_AERO_long",
    "by": "sim_exit",
    "issued_at": 1798388824
+  },
+  {
+   "bet_id": "1798386960_WLD_long",
+   "by": "sim_exit",
+   "issued_at": 1798396126
   }
  ]
 }
