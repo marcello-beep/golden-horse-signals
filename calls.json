@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798389037,
+ "published_at": 1798392833,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1412,6 +1412,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798389000,
    "expires_at": 1798392600
+  },
+  {
+   "id": "1798392780_SEI_short",
+   "market": "SEI",
+   "side": "short",
+   "call": "skip",
+   "price": 0.030179,
+   "stop_pct": 3.0,
+   "issued_at": 1798392780,
+   "expires_at": 1798396380
   }
  ],
  "closes": [
@@ -1944,6 +1954,11 @@
    "bet_id": "1798378140_GRASS_short",
    "by": "sim_exit",
    "issued_at": 1798385051
+  },
+  {
+   "bet_id": "1798385580_PUMP_long",
+   "by": "sim_exit",
+   "issued_at": 1798389249
   }
  ]
 }
