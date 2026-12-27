@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798403287,
+ "published_at": 1798407263,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1999,6 +1999,11 @@
    "bet_id": "1798378140_ONDO_long",
    "by": "sim_exit",
    "issued_at": 1798396267
+  },
+  {
+   "bet_id": "1798234440_HYPE_long",
+   "by": "sim_exit",
+   "issued_at": 1798404064
   }
  ]
 }
