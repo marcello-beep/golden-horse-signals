@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798324054,
+ "published_at": 1798335269,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1242,6 +1242,16 @@
    "stop_pct": 3,
    "issued_at": 1798316880,
    "expires_at": 1798320480
+  },
+  {
+   "id": "1798335240_SOL_long",
+   "market": "SOL",
+   "side": "long",
+   "call": "skip",
+   "price": 59.761,
+   "stop_pct": 3.0,
+   "issued_at": 1798335240,
+   "expires_at": 1798338840
   }
  ],
  "closes": [
@@ -1719,6 +1729,11 @@
    "bet_id": "1798291860_STRK_short",
    "by": "sim_exit",
    "issued_at": 1798314553
+  },
+  {
+   "bet_id": "1798291860_kPEPE_long",
+   "by": "sim_exit",
+   "issued_at": 1798323997
   }
  ]
 }
