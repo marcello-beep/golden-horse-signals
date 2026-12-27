@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798383326,
+ "published_at": 1798386968,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -242,6 +242,16 @@
    "stop_pct": 3.0,
    "issued_at": 1798383300,
    "expires_at": 1798386900
+  },
+  {
+   "id": "1798386960_WLD_long",
+   "market": "WLD",
+   "side": "long",
+   "call": "skip",
+   "price": 0.25331,
+   "stop_pct": 3.0,
+   "issued_at": 1798386960,
+   "expires_at": 1798390560
   }
  ],
  "closes": [
@@ -319,6 +329,11 @@
    "bet_id": "1798379730_UNI_short",
    "by": "sim_exit",
    "issued_at": 1798382425
+  },
+  {
+   "bet_id": "1798379730_GRASS_short",
+   "by": "sim_exit",
+   "issued_at": 1798385051
   }
  ]
 }
