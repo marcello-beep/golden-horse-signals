@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798382035,
+ "published_at": 1798385672,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1352,6 +1352,36 @@
    "stop_pct": 3.33,
    "issued_at": 1798381980,
    "expires_at": 1798385580
+  },
+  {
+   "id": "1798385580_xyz:SOXL_long",
+   "market": "xyz:SOXL",
+   "side": "long",
+   "call": "skip",
+   "price": 38.674,
+   "stop_pct": 1.4,
+   "issued_at": 1798385580,
+   "expires_at": 1798389180
+  },
+  {
+   "id": "1798385580_PUMP_long",
+   "market": "PUMP",
+   "side": "long",
+   "call": "skip",
+   "price": 0.00324,
+   "stop_pct": 1.4,
+   "issued_at": 1798385580,
+   "expires_at": 1798389180
+  },
+  {
+   "id": "1798385580_TAO_short",
+   "market": "TAO",
+   "side": "short",
+   "call": "skip",
+   "price": 184.81,
+   "stop_pct": 3.0,
+   "issued_at": 1798385580,
+   "expires_at": 1798389180
   }
  ],
  "closes": [
@@ -1874,6 +1904,16 @@
    "bet_id": "1798378140_UNI_long",
    "by": "sim_exit",
    "issued_at": 1798378417
+  },
+  {
+   "bet_id": "1798378140_UNI_short",
+   "by": "sim_exit",
+   "issued_at": 1798382425
+  },
+  {
+   "bet_id": "1798378140_GRASS_short",
+   "by": "sim_exit",
+   "issued_at": 1798385051
   }
  ]
 }
