@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798408541,
+ "published_at": 1798412131,
  "pair_start": 1798060466,
  "bets": [
   {
@@ -409,6 +409,11 @@
    "bet_id": "1798383300_TAO_short",
    "by": "sim_exit",
    "issued_at": 1798407081
+  },
+  {
+   "bet_id": "1798408513_PUMP_short",
+   "by": "sim_exit",
+   "issued_at": 1798409290
   }
  ]
 }
