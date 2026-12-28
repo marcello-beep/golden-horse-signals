@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798482507,
+ "published_at": 1798486117,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2012,6 +2012,26 @@
    "stop_pct": 2,
    "issued_at": 1798482480,
    "expires_at": 1798486080
+  },
+  {
+   "id": "1798486080_NEAR_long",
+   "market": "NEAR",
+   "side": "long",
+   "call": "skip",
+   "price": 2.1345,
+   "stop_pct": 3,
+   "issued_at": 1798486080,
+   "expires_at": 1798489680
+  },
+  {
+   "id": "1798486080_xyz:SOXL_long",
+   "market": "xyz:SOXL",
+   "side": "long",
+   "call": "skip",
+   "price": 38.52,
+   "stop_pct": 2.6667,
+   "issued_at": 1798486080,
+   "expires_at": 1798489680
   }
  ],
  "closes": [
@@ -2764,6 +2784,11 @@
    "bet_id": "1798464660_ENA_long",
    "by": "sim_exit",
    "issued_at": 1798480277
+  },
+  {
+   "bet_id": "1798464660_WLFI_short",
+   "by": "sim_exit",
+   "issued_at": 1798482355
   }
  ]
 }
