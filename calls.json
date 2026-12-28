@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798479002,
+ "published_at": 1798482507,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1992,6 +1992,26 @@
    "stop_pct": 2.0,
    "issued_at": 1798478904,
    "expires_at": 1798482504
+  },
+  {
+   "id": "1798482480_ETH_long",
+   "market": "ETH",
+   "side": "long",
+   "call": "skip",
+   "price": 1543.5,
+   "stop_pct": 3,
+   "issued_at": 1798482480,
+   "expires_at": 1798486080
+  },
+  {
+   "id": "1798482480_xyz:CRWV_long",
+   "market": "xyz:CRWV",
+   "side": "long",
+   "call": "skip",
+   "price": 56.642,
+   "stop_pct": 2,
+   "issued_at": 1798482480,
+   "expires_at": 1798486080
   }
  ],
  "closes": [
@@ -2739,6 +2759,11 @@
    "bet_id": "1798464660_xyz:CL_long",
    "by": "judge",
    "issued_at": 1798475460
+  },
+  {
+   "bet_id": "1798464660_ENA_long",
+   "by": "sim_exit",
+   "issued_at": 1798480277
   }
  ]
 }
