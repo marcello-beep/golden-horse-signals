@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798493478,
+ "published_at": 1798496928,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2072,6 +2072,26 @@
    "stop_pct": 3,
    "issued_at": 1798493400,
    "expires_at": 1798497000
+  },
+  {
+   "id": "1798496824_MORPHO_long",
+   "market": "MORPHO",
+   "side": "long",
+   "call": "skip",
+   "price": 1.503,
+   "stop_pct": 3,
+   "issued_at": 1798496824,
+   "expires_at": 1798500424
+  },
+  {
+   "id": "1798496824_JUP_long",
+   "market": "JUP",
+   "side": "long",
+   "call": "skip",
+   "price": 0.18736,
+   "stop_pct": 3,
+   "issued_at": 1798496824,
+   "expires_at": 1798500424
   }
  ],
  "closes": [
@@ -2859,6 +2879,11 @@
    "bet_id": "1798486080_xyz:SOXL_long",
    "by": "sim_exit",
    "issued_at": 1798492096
+  },
+  {
+   "bet_id": "1798464660_AAVE_long",
+   "by": "sim_exit",
+   "issued_at": 1798494372
   }
  ]
 }
