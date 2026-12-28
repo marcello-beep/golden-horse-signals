@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798471276,
+ "published_at": 1798472119,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1902,6 +1902,46 @@
    "stop_pct": 3.0,
    "issued_at": 1798468080,
    "expires_at": 1798471680
+  },
+  {
+   "id": "1798472100_LINK_long",
+   "market": "LINK",
+   "side": "long",
+   "call": "skip",
+   "price": 7.5145,
+   "stop_pct": 3.0,
+   "issued_at": 1798472100,
+   "expires_at": 1798475700
+  },
+  {
+   "id": "1798472100_xyz:SKHY_short",
+   "market": "xyz:SKHY",
+   "side": "short",
+   "call": "skip",
+   "price": 120.29,
+   "stop_pct": 6.0,
+   "issued_at": 1798472100,
+   "expires_at": 1798475700
+  },
+  {
+   "id": "1798472100_AVAX_long",
+   "market": "AVAX",
+   "side": "long",
+   "call": "skip",
+   "price": 5.5955,
+   "stop_pct": 3.0,
+   "issued_at": 1798472100,
+   "expires_at": 1798475700
+  },
+  {
+   "id": "1798472100_SOL_short",
+   "market": "SOL",
+   "side": "short",
+   "call": "skip",
+   "price": 59.204,
+   "stop_pct": 2.67,
+   "issued_at": 1798472100,
+   "expires_at": 1798475700
   }
  ],
  "closes": [
