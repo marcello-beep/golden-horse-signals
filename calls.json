@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798472908,
+ "published_at": 1798475445,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1942,6 +1942,36 @@
    "stop_pct": 2.67,
    "issued_at": 1798472100,
    "expires_at": 1798475700
+  },
+  {
+   "id": "1798475400_APT_short",
+   "market": "APT",
+   "side": "short",
+   "call": "skip",
+   "price": 0.3228,
+   "stop_pct": 3.0,
+   "issued_at": 1798475400,
+   "expires_at": 1798479000
+  },
+  {
+   "id": "1798475400_XPL_long",
+   "market": "XPL",
+   "side": "long",
+   "call": "skip",
+   "price": 0.023008,
+   "stop_pct": 3.0,
+   "issued_at": 1798475400,
+   "expires_at": 1798479000
+  },
+  {
+   "id": "1798475400_xyz:INTC_long",
+   "market": "xyz:INTC",
+   "side": "long",
+   "call": "skip",
+   "price": 56.796,
+   "stop_pct": 2.0,
+   "issued_at": 1798475400,
+   "expires_at": 1798479000
   }
  ],
  "closes": [
@@ -2664,6 +2694,31 @@
    "bet_id": "1798442981_LDO_short",
    "by": "sim_exit",
    "issued_at": 1798465407
+  },
+  {
+   "bet_id": "1798442981_CASHCAT_short",
+   "by": "sim_exit",
+   "issued_at": 1798471833
+  },
+  {
+   "bet_id": "1798442981_VVV_short",
+   "by": "sim_exit",
+   "issued_at": 1798471990
+  },
+  {
+   "bet_id": "1798468080_ONDO_long",
+   "by": "sim_exit",
+   "issued_at": 1798472478
+  },
+  {
+   "bet_id": "1798234440_xyz:CBRS_long",
+   "by": "judge",
+   "issued_at": 1798475460
+  },
+  {
+   "bet_id": "1798464660_xyz:CL_long",
+   "by": "judge",
+   "issued_at": 1798475460
   }
  ]
 }
