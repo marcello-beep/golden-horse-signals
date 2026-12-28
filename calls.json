@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798464774,
+ "published_at": 1798468149,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1872,6 +1872,36 @@
    "stop_pct": 3.0,
    "issued_at": 1798464660,
    "expires_at": 1798468260
+  },
+  {
+   "id": "1798468080_CRV_short",
+   "market": "CRV",
+   "side": "short",
+   "call": "skip",
+   "price": 0.12877,
+   "stop_pct": 4.0,
+   "issued_at": 1798468080,
+   "expires_at": 1798471680
+  },
+  {
+   "id": "1798468080_xyz:GOLD_short",
+   "market": "xyz:GOLD",
+   "side": "short",
+   "call": "skip",
+   "price": 3595.1,
+   "stop_pct": 1.4,
+   "issued_at": 1798468080,
+   "expires_at": 1798471680
+  },
+  {
+   "id": "1798468080_ONDO_long",
+   "market": "ONDO",
+   "side": "long",
+   "call": "skip",
+   "price": 0.14455,
+   "stop_pct": 3.0,
+   "issued_at": 1798468080,
+   "expires_at": 1798471680
   }
  ],
  "closes": [
@@ -2579,6 +2609,21 @@
    "bet_id": "1798442981_ENA_short",
    "by": "sim_exit",
    "issued_at": 1798464136
+  },
+  {
+   "bet_id": "1798464660_xyz:NVDA_short",
+   "by": "sim_exit",
+   "issued_at": 1798464729
+  },
+  {
+   "bet_id": "1798302780_xyz:ANT_short",
+   "by": "sim_exit",
+   "issued_at": 1798464739
+  },
+  {
+   "bet_id": "1798442981_LDO_short",
+   "by": "sim_exit",
+   "issued_at": 1798465407
   }
  ]
 }
