@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798486117,
+ "published_at": 1798489816,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2032,6 +2032,16 @@
    "stop_pct": 2.6667,
    "issued_at": 1798486080,
    "expires_at": 1798489680
+  },
+  {
+   "id": "1798489740_ARB_long",
+   "market": "ARB",
+   "side": "long",
+   "call": "skip",
+   "price": 0.09703,
+   "stop_pct": 5,
+   "issued_at": 1798489740,
+   "expires_at": 1798493340
   }
  ],
  "closes": [
@@ -2789,6 +2799,21 @@
    "bet_id": "1798464660_WLFI_short",
    "by": "sim_exit",
    "issued_at": 1798482355
+  },
+  {
+   "bet_id": "1798464660_XMR_short",
+   "by": "judge",
+   "issued_at": 1798489800
+  },
+  {
+   "bet_id": "1798464660_ZEC_short",
+   "by": "sim_exit",
+   "issued_at": 1798488151
+  },
+  {
+   "bet_id": "1798475400_APT_short",
+   "by": "sim_exit",
+   "issued_at": 1798489531
   }
  ]
 }
