@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798475445,
+ "published_at": 1798479002,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1972,6 +1972,26 @@
    "stop_pct": 2.0,
    "issued_at": 1798475400,
    "expires_at": 1798479000
+  },
+  {
+   "id": "1798478904_ZRO_long",
+   "market": "ZRO",
+   "side": "long",
+   "call": "half",
+   "price": 0.55783,
+   "stop_pct": 5.0,
+   "issued_at": 1798478904,
+   "expires_at": 1798482504
+  },
+  {
+   "id": "1798478904_xyz:MSFT_long",
+   "market": "xyz:MSFT",
+   "side": "long",
+   "call": "skip",
+   "price": 465.15,
+   "stop_pct": 2.0,
+   "issued_at": 1798478904,
+   "expires_at": 1798482504
   }
  ],
  "closes": [
