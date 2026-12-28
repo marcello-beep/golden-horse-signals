@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798489816,
+ "published_at": 1798493478,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2042,6 +2042,36 @@
    "stop_pct": 5,
    "issued_at": 1798489740,
    "expires_at": 1798493340
+  },
+  {
+   "id": "1798493400_xyz:MRVL_long",
+   "market": "xyz:MRVL",
+   "side": "long",
+   "call": "half",
+   "price": 161.27,
+   "stop_pct": 10,
+   "issued_at": 1798493400,
+   "expires_at": 1798497000
+  },
+  {
+   "id": "1798493400_xyz:LITE_long",
+   "market": "xyz:LITE",
+   "side": "long",
+   "call": "skip",
+   "price": 632.95,
+   "stop_pct": 10,
+   "issued_at": 1798493400,
+   "expires_at": 1798497000
+  },
+  {
+   "id": "1798493400_ONDO_short",
+   "market": "ONDO",
+   "side": "short",
+   "call": "skip",
+   "price": 0.14693,
+   "stop_pct": 3,
+   "issued_at": 1798493400,
+   "expires_at": 1798497000
   }
  ],
  "closes": [
@@ -2814,6 +2844,21 @@
    "bet_id": "1798475400_APT_short",
    "by": "sim_exit",
    "issued_at": 1798489531
+  },
+  {
+   "bet_id": "1798234440_xyz:CBRS_long",
+   "by": "sim_exit",
+   "issued_at": 1798489734
+  },
+  {
+   "bet_id": "1798472100_xyz:SKHY_short",
+   "by": "sim_exit",
+   "issued_at": 1798491376
+  },
+  {
+   "bet_id": "1798486080_xyz:SOXL_long",
+   "by": "sim_exit",
+   "issued_at": 1798492096
   }
  ]
 }
