@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798443117,
+ "published_at": 1798464774,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -1722,6 +1722,156 @@
    "stop_pct": 2.67,
    "issued_at": 1798442981,
    "expires_at": 1798446581
+  },
+  {
+   "id": "1798464660_xyz:NVDA_short",
+   "market": "xyz:NVDA",
+   "side": "short",
+   "call": "skip",
+   "price": 139.08,
+   "stop_pct": 1.4,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_ZEC_short",
+   "market": "ZEC",
+   "side": "short",
+   "call": "skip",
+   "price": 783.88,
+   "stop_pct": 3.33,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_xyz:CL_long",
+   "market": "xyz:CL",
+   "side": "long",
+   "call": "skip",
+   "price": 80.992,
+   "stop_pct": 2.4,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_ETH_short",
+   "market": "ETH",
+   "side": "short",
+   "call": "skip",
+   "price": 1539.4,
+   "stop_pct": 3.33,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_xyz:BRENTOIL_long",
+   "market": "xyz:BRENTOIL",
+   "side": "long",
+   "call": "skip",
+   "price": 88.574,
+   "stop_pct": 2.4,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_SOL_long",
+   "market": "SOL",
+   "side": "long",
+   "call": "skip",
+   "price": 58.98,
+   "stop_pct": 2.0,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_XMR_short",
+   "market": "XMR",
+   "side": "short",
+   "call": "skip",
+   "price": 385.42,
+   "stop_pct": 5.0,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_BNB_short",
+   "market": "BNB",
+   "side": "short",
+   "call": "skip",
+   "price": 457.74,
+   "stop_pct": 3.0,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_DOT_short",
+   "market": "DOT",
+   "side": "short",
+   "call": "skip",
+   "price": 0.51405,
+   "stop_pct": 3.0,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_WLFI_short",
+   "market": "WLFI",
+   "side": "short",
+   "call": "skip",
+   "price": 0.006231,
+   "stop_pct": 3.0,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_SUI_short",
+   "market": "SUI",
+   "side": "short",
+   "call": "skip",
+   "price": 0.54794,
+   "stop_pct": 3.0,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_ARB_short",
+   "market": "ARB",
+   "side": "short",
+   "call": "skip",
+   "price": 0.09572,
+   "stop_pct": 4.0,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_XRP_long",
+   "market": "XRP",
+   "side": "long",
+   "call": "skip",
+   "price": 0.76573,
+   "stop_pct": 3.0,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_ENA_long",
+   "market": "ENA",
+   "side": "long",
+   "call": "skip",
+   "price": 0.122,
+   "stop_pct": 3.0,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
+  },
+  {
+   "id": "1798464660_AAVE_long",
+   "market": "AAVE",
+   "side": "long",
+   "call": "skip",
+   "price": 92.317,
+   "stop_pct": 3.0,
+   "issued_at": 1798464660,
+   "expires_at": 1798468260
   }
  ],
  "closes": [
@@ -2389,6 +2539,46 @@
    "bet_id": "1798421346_xyz:KORU_short",
    "by": "sim_exit",
    "issued_at": 1798425121
+  },
+  {
+   "bet_id": "1798421346_xyz:CL_short",
+   "by": "sim_exit",
+   "issued_at": 1798443628
+  },
+  {
+   "bet_id": "1798442981_xyz:SOXS_long",
+   "by": "sim_exit",
+   "issued_at": 1798446391
+  },
+  {
+   "bet_id": "1798442981_xyz:SOXL_short",
+   "by": "sim_exit",
+   "issued_at": 1798447056
+  },
+  {
+   "bet_id": "1798442981_BTC_short",
+   "by": "sim_exit",
+   "issued_at": 1798450077
+  },
+  {
+   "bet_id": "1798291860_ADA_short",
+   "by": "sim_exit",
+   "issued_at": 1798454500
+  },
+  {
+   "bet_id": "1798410600_ZRO_short",
+   "by": "sim_exit",
+   "issued_at": 1798456654
+  },
+  {
+   "bet_id": "1798442981_xyz:XYZ100_long",
+   "by": "sim_exit",
+   "issued_at": 1798460933
+  },
+  {
+   "bet_id": "1798442981_ENA_short",
+   "by": "sim_exit",
+   "issued_at": 1798464136
   }
  ]
 }
