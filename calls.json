@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798565464,
+ "published_at": 1798569019,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2612,6 +2612,26 @@
    "stop_pct": 3.0,
    "issued_at": 1798565340,
    "expires_at": 1798568940
+  },
+  {
+   "id": "1798568940_HYPE_short",
+   "market": "HYPE",
+   "side": "short",
+   "call": "skip",
+   "price": 64.475,
+   "stop_pct": 1.4,
+   "issued_at": 1798568940,
+   "expires_at": 1798572540
+  },
+  {
+   "id": "1798568940_GRASS_short",
+   "market": "GRASS",
+   "side": "short",
+   "call": "skip",
+   "price": 0.33268,
+   "stop_pct": 5.0,
+   "issued_at": 1798568940,
+   "expires_at": 1798572540
   }
  ],
  "closes": [
@@ -3734,6 +3754,31 @@
    "bet_id": "1798442981_LTC_short",
    "by": "sim_exit",
    "issued_at": 1798564801
+  },
+  {
+   "bet_id": "1798551000_xyz:ZHIPU_long",
+   "by": "sim_exit",
+   "issued_at": 1798565530
+  },
+  {
+   "bet_id": "1798561800_xyz:ANT_long",
+   "by": "sim_exit",
+   "issued_at": 1798566873
+  },
+  {
+   "bet_id": "1798529400_LTC_long",
+   "by": "sim_exit",
+   "issued_at": 1798567173
+  },
+  {
+   "bet_id": "1798507772_xyz:ANT_short",
+   "by": "sim_exit",
+   "issued_at": 1798567471
+  },
+  {
+   "bet_id": "1798558140_UNI_long",
+   "by": "sim_exit",
+   "issued_at": 1798568503
   }
  ]
 }
