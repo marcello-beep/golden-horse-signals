@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798555131,
+ "published_at": 1798558252,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2482,6 +2482,36 @@
    "stop_pct": 3,
    "issued_at": 1798554540,
    "expires_at": 1798558140
+  },
+  {
+   "id": "1798558140_UNI_long",
+   "market": "UNI",
+   "side": "long",
+   "call": "skip",
+   "price": 4.5898,
+   "stop_pct": 3.0,
+   "issued_at": 1798558140,
+   "expires_at": 1798561740
+  },
+  {
+   "id": "1798558140_ETH_short",
+   "market": "ETH",
+   "side": "short",
+   "call": "skip",
+   "price": 1538.5,
+   "stop_pct": 6.0,
+   "issued_at": 1798558140,
+   "expires_at": 1798561740
+  },
+  {
+   "id": "1798558140_ZEC_short",
+   "market": "ZEC",
+   "side": "short",
+   "call": "skip",
+   "price": 829.39,
+   "stop_pct": 6.0,
+   "issued_at": 1798558140,
+   "expires_at": 1798561740
   }
  ],
  "closes": [
@@ -3514,6 +3544,31 @@
    "bet_id": "1798551000_xyz:SKHX_long",
    "by": "sim_exit",
    "issued_at": 1798551807
+  },
+  {
+   "bet_id": "1798529400_DOGE_long",
+   "by": "sim_exit",
+   "issued_at": 1798557718
+  },
+  {
+   "bet_id": "1798551000_xyz:KORU_long",
+   "by": "sim_exit",
+   "issued_at": 1798557670
+  },
+  {
+   "bet_id": "1798551000_VVV_long",
+   "by": "sim_exit",
+   "issued_at": 1798555081
+  },
+  {
+   "bet_id": "1798551000_USELESS_short",
+   "by": "sim_exit",
+   "issued_at": 1798554705
+  },
+  {
+   "bet_id": "1798554540_xyz:SNDK_short",
+   "by": "sim_exit",
+   "issued_at": 1798554670
   }
  ]
 }
