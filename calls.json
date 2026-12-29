@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798572032,
+ "published_at": 1798572540,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -3779,6 +3779,21 @@
    "bet_id": "1798558140_UNI_long",
    "by": "sim_exit",
    "issued_at": 1798568503
+  },
+  {
+   "bet_id": "1798561800_xyz:SPCX_long",
+   "by": "sim_exit",
+   "issued_at": 1798572307
+  },
+  {
+   "bet_id": "1798507772_xyz:ASML_long",
+   "by": "sim_exit",
+   "issued_at": 1798571158
+  },
+  {
+   "bet_id": "1798554540_FARTCOIN_short",
+   "by": "sim_exit",
+   "issued_at": 1798569492
   }
  ]
 }
