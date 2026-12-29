@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798551168,
+ "published_at": 1798554573,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2452,6 +2452,36 @@
    "stop_pct": 3,
    "issued_at": 1798551000,
    "expires_at": 1798554600
+  },
+  {
+   "id": "1798554540_xyz:MU_short",
+   "market": "xyz:MU",
+   "side": "short",
+   "call": "skip",
+   "price": 739.78,
+   "stop_pct": 1.4,
+   "issued_at": 1798554540,
+   "expires_at": 1798558140
+  },
+  {
+   "id": "1798554540_xyz:SNDK_short",
+   "market": "xyz:SNDK",
+   "side": "short",
+   "call": "skip",
+   "price": 86.154,
+   "stop_pct": 1.4,
+   "issued_at": 1798554540,
+   "expires_at": 1798558140
+  },
+  {
+   "id": "1798554540_FARTCOIN_short",
+   "market": "FARTCOIN",
+   "side": "short",
+   "call": "skip",
+   "price": 0.06792,
+   "stop_pct": 3,
+   "issued_at": 1798554540,
+   "expires_at": 1798558140
   }
  ],
  "closes": [
@@ -3474,6 +3504,16 @@
    "bet_id": "1798529400_xyz:SNDK_long",
    "by": "judge",
    "issued_at": 1798551000
+  },
+  {
+   "bet_id": "1798529400_xyz:SNDK_long",
+   "by": "sim_exit",
+   "issued_at": 1798551595
+  },
+  {
+   "bet_id": "1798551000_xyz:SKHX_long",
+   "by": "sim_exit",
+   "issued_at": 1798551807
   }
  ]
 }
