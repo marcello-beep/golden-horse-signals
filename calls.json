@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798496928,
+ "published_at": 1798508011,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2092,6 +2092,126 @@
    "stop_pct": 3,
    "issued_at": 1798496824,
    "expires_at": 1798500424
+  },
+  {
+   "id": "1798507772_SKY_long",
+   "market": "SKY",
+   "side": "long",
+   "call": "skip",
+   "price": 0.04444,
+   "stop_pct": 5,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_xyz:ASML_long",
+   "market": "xyz:ASML",
+   "side": "long",
+   "call": "skip",
+   "price": 1400.4,
+   "stop_pct": 10,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_BTC_long",
+   "market": "BTC",
+   "side": "long",
+   "call": "half",
+   "price": 49013,
+   "stop_pct": 1.4,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_xyz:NATGAS_short",
+   "market": "xyz:NATGAS",
+   "side": "short",
+   "call": "skip",
+   "price": 2.7483,
+   "stop_pct": 3,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_xyz:USAR_long",
+   "market": "xyz:USAR",
+   "side": "long",
+   "call": "skip",
+   "price": 6.9581,
+   "stop_pct": 3,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_xyz:ANT_short",
+   "market": "xyz:ANT",
+   "side": "short",
+   "call": "skip",
+   "price": 154.85,
+   "stop_pct": 30,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_PUMP_short",
+   "market": "PUMP",
+   "side": "short",
+   "call": "skip",
+   "price": 0.003504,
+   "stop_pct": 6,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_LIT_short",
+   "market": "LIT",
+   "side": "short",
+   "call": "skip",
+   "price": 2.5099,
+   "stop_pct": 1.4,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_xyz:ARM_long",
+   "market": "xyz:ARM",
+   "side": "long",
+   "call": "skip",
+   "price": 187.59,
+   "stop_pct": 10,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_xyz:AMD_long",
+   "market": "xyz:AMD",
+   "side": "long",
+   "call": "skip",
+   "price": 484.29,
+   "stop_pct": 10,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_STRK_long",
+   "market": "STRK",
+   "side": "long",
+   "call": "skip",
+   "price": 0.05516,
+   "stop_pct": 5,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
+  },
+  {
+   "id": "1798507772_xyz:DRAM_long",
+   "market": "xyz:DRAM",
+   "side": "long",
+   "call": "skip",
+   "price": 40.219,
+   "stop_pct": 1.4,
+   "issued_at": 1798507772,
+   "expires_at": 1798511372
   }
  ],
  "closes": [
@@ -2884,6 +3004,81 @@
    "bet_id": "1798464660_AAVE_long",
    "by": "sim_exit",
    "issued_at": 1798494372
+  },
+  {
+   "bet_id": "1798486080_NEAR_long",
+   "by": "sim_exit",
+   "issued_at": 1798497100
+  },
+  {
+   "bet_id": "1798421346_BIGTIME_short",
+   "by": "sim_exit",
+   "issued_at": 1798497376
+  },
+  {
+   "bet_id": "1798248900_xyz:SPCX_long",
+   "by": "sim_exit",
+   "issued_at": 1798499003
+  },
+  {
+   "bet_id": "1798389000_ASTER_short",
+   "by": "sim_exit",
+   "issued_at": 1798500646
+  },
+  {
+   "bet_id": "1798442981_XRP_short",
+   "by": "sim_exit",
+   "issued_at": 1798500646
+  },
+  {
+   "bet_id": "1798493400_ONDO_short",
+   "by": "sim_exit",
+   "issued_at": 1798501245
+  },
+  {
+   "bet_id": "1798392780_SEI_short",
+   "by": "sim_exit",
+   "issued_at": 1798501365
+  },
+  {
+   "bet_id": "1798464660_ETH_short",
+   "by": "sim_exit",
+   "issued_at": 1798501590
+  },
+  {
+   "bet_id": "1798248900_xyz:PLTR_long",
+   "by": "sim_exit",
+   "issued_at": 1798502905
+  },
+  {
+   "bet_id": "1798421346_xyz:SKHX_long",
+   "by": "sim_exit",
+   "issued_at": 1798503148
+  },
+  {
+   "bet_id": "1798489740_ARB_long",
+   "by": "sim_exit",
+   "issued_at": 1798503994
+  },
+  {
+   "bet_id": "1798468080_xyz:GOLD_short",
+   "by": "sim_exit",
+   "issued_at": 1798505542
+  },
+  {
+   "bet_id": "1798472100_LINK_long",
+   "by": "sim_exit",
+   "issued_at": 1798505871
+  },
+  {
+   "bet_id": "1798472100_AVAX_long",
+   "by": "sim_exit",
+   "issued_at": 1798505929
+  },
+  {
+   "bet_id": "1798496824_JUP_long",
+   "by": "sim_exit",
+   "issued_at": 1798506148
   }
  ]
 }
