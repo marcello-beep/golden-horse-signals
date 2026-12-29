@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798508011,
+ "published_at": 1798529703,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2212,6 +2212,116 @@
    "stop_pct": 1.4,
    "issued_at": 1798507772,
    "expires_at": 1798511372
+  },
+  {
+   "id": "1798529400_DOGE_long",
+   "market": "DOGE",
+   "side": "long",
+   "call": "skip",
+   "price": 0.047293,
+   "stop_pct": 3,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
+  },
+  {
+   "id": "1798529400_xyz:SNDK_long",
+   "market": "xyz:SNDK",
+   "side": "long",
+   "call": "skip",
+   "price": 88.266,
+   "stop_pct": 2.4,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
+  },
+  {
+   "id": "1798529400_LTC_long",
+   "market": "LTC",
+   "side": "long",
+   "call": "skip",
+   "price": 39.712,
+   "stop_pct": 3,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
+  },
+  {
+   "id": "1798529400_GRAM_long",
+   "market": "GRAM",
+   "side": "long",
+   "call": "skip",
+   "price": 0.70415,
+   "stop_pct": 3,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
+  },
+  {
+   "id": "1798529400_ASTER_long",
+   "market": "ASTER",
+   "side": "long",
+   "call": "skip",
+   "price": 0.39211,
+   "stop_pct": 3,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
+  },
+  {
+   "id": "1798529400_WLFI_long",
+   "market": "WLFI",
+   "side": "long",
+   "call": "skip",
+   "price": 0.006333,
+   "stop_pct": 3,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
+  },
+  {
+   "id": "1798529400_PUMP_long",
+   "market": "PUMP",
+   "side": "long",
+   "call": "skip",
+   "price": 0.003456,
+   "stop_pct": 5,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
+  },
+  {
+   "id": "1798529400_SUI_long",
+   "market": "SUI",
+   "side": "long",
+   "call": "skip",
+   "price": 0.55959,
+   "stop_pct": 3,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
+  },
+  {
+   "id": "1798529400_GRAM_short",
+   "market": "GRAM",
+   "side": "short",
+   "call": "skip",
+   "price": 0.70415,
+   "stop_pct": 3,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
+  },
+  {
+   "id": "1798529400_DOGE_short",
+   "market": "DOGE",
+   "side": "short",
+   "call": "skip",
+   "price": 0.047293,
+   "stop_pct": 3,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
+  },
+  {
+   "id": "1798529400_xyz:SMSN_long",
+   "market": "xyz:SMSN",
+   "side": "long",
+   "call": "half",
+   "price": 135.83,
+   "stop_pct": 5,
+   "issued_at": 1798529400,
+   "expires_at": 1798533000
   }
  ],
  "closes": [
@@ -3079,6 +3189,81 @@
    "bet_id": "1798496824_JUP_long",
    "by": "sim_exit",
    "issued_at": 1798506148
+  },
+  {
+   "bet_id": "1798507772_BTC_long",
+   "by": "judge",
+   "issued_at": 1798529584
+  },
+  {
+   "bet_id": "1798507772_LIT_short",
+   "by": "sim_exit",
+   "issued_at": 1798509012
+  },
+  {
+   "bet_id": "1798464660_XRP_long",
+   "by": "sim_exit",
+   "issued_at": 1798509810
+  },
+  {
+   "bet_id": "1798478904_ZRO_long",
+   "by": "sim_exit",
+   "issued_at": 1798512087
+  },
+  {
+   "bet_id": "1798464660_XMR_short",
+   "by": "sim_exit",
+   "issued_at": 1798513075
+  },
+  {
+   "bet_id": "1798468080_CRV_short",
+   "by": "sim_exit",
+   "issued_at": 1798513444
+  },
+  {
+   "bet_id": "1798464660_SUI_short",
+   "by": "sim_exit",
+   "issued_at": 1798514293
+  },
+  {
+   "bet_id": "1798464660_ARB_short",
+   "by": "sim_exit",
+   "issued_at": 1798515624
+  },
+  {
+   "bet_id": "1798442981_AERO_short",
+   "by": "sim_exit",
+   "issued_at": 1798516065
+  },
+  {
+   "bet_id": "1798507772_xyz:NATGAS_short",
+   "by": "sim_exit",
+   "issued_at": 1798521484
+  },
+  {
+   "bet_id": "1798507772_STRK_long",
+   "by": "sim_exit",
+   "issued_at": 1798523283
+  },
+  {
+   "bet_id": "1798442981_ADA_long",
+   "by": "sim_exit",
+   "issued_at": 1798523685
+  },
+  {
+   "bet_id": "1798507772_PUMP_short",
+   "by": "sim_exit",
+   "issued_at": 1798526076
+  },
+  {
+   "bet_id": "1798496824_MORPHO_long",
+   "by": "sim_exit",
+   "issued_at": 1798526734
+  },
+  {
+   "bet_id": "1798475400_XPL_long",
+   "by": "sim_exit",
+   "issued_at": 1798527838
   }
  ]
 }
