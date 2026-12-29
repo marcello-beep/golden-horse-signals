@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798562194,
+ "published_at": 1798565464,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2572,6 +2572,46 @@
    "stop_pct": 1.4,
    "issued_at": 1798561800,
    "expires_at": 1798565400
+  },
+  {
+   "id": "1798565340_xyz:SILVER_short",
+   "market": "xyz:SILVER",
+   "side": "short",
+   "call": "half",
+   "price": 41.393,
+   "stop_pct": 2.4,
+   "issued_at": 1798565340,
+   "expires_at": 1798568940
+  },
+  {
+   "id": "1798565340_ASTER_short",
+   "market": "ASTER",
+   "side": "short",
+   "call": "skip",
+   "price": 0.39059,
+   "stop_pct": 3.0,
+   "issued_at": 1798565340,
+   "expires_at": 1798568940
+  },
+  {
+   "id": "1798565340_xyz:SKHY_short",
+   "market": "xyz:SKHY",
+   "side": "short",
+   "call": "half",
+   "price": 117.88,
+   "stop_pct": 2.4,
+   "issued_at": 1798565340,
+   "expires_at": 1798568940
+  },
+  {
+   "id": "1798565340_MON_short",
+   "market": "MON",
+   "side": "short",
+   "call": "skip",
+   "price": 0.008973,
+   "stop_pct": 3.0,
+   "issued_at": 1798565340,
+   "expires_at": 1798568940
   }
  ],
  "closes": [
@@ -3679,6 +3719,21 @@
    "bet_id": "1798551000_VVV_short",
    "by": "sim_exit",
    "issued_at": 1798561264
+  },
+  {
+   "bet_id": "1798561800_TAO_short",
+   "by": "sim_exit",
+   "issued_at": 1798563793
+  },
+  {
+   "bet_id": "1798464660_xyz:CL_long",
+   "by": "sim_exit",
+   "issued_at": 1798564609
+  },
+  {
+   "bet_id": "1798442981_LTC_short",
+   "by": "sim_exit",
+   "issued_at": 1798564801
   }
  ]
 }
