@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798579815,
+ "published_at": 1798583352,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2672,6 +2672,26 @@
    "stop_pct": 3.0,
    "issued_at": 1798579800,
    "expires_at": 1798583400
+  },
+  {
+   "id": "1798583340_NEAR_long",
+   "market": "NEAR",
+   "side": "long",
+   "call": "skip",
+   "price": 2.2954,
+   "stop_pct": 3.0,
+   "issued_at": 1798583340,
+   "expires_at": 1798586940
+  },
+  {
+   "id": "1798583340_xyz:XYZ100_long",
+   "market": "xyz:XYZ100",
+   "side": "long",
+   "call": "skip",
+   "price": 27735,
+   "stop_pct": 4.0,
+   "issued_at": 1798583340,
+   "expires_at": 1798586940
   }
  ],
  "closes": [
@@ -3854,6 +3874,11 @@
    "bet_id": "1798565340_ASTER_short",
    "by": "sim_exit",
    "issued_at": 1798578451
+  },
+  {
+   "bet_id": "1798565340_MON_short",
+   "by": "sim_exit",
+   "issued_at": 1798583106
   }
  ]
 }
