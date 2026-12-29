@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798573288,
+ "published_at": 1798576534,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2632,6 +2632,16 @@
    "stop_pct": 5.0,
    "issued_at": 1798568940,
    "expires_at": 1798572540
+  },
+  {
+   "id": "1798576500_MORPHO_short",
+   "market": "MORPHO",
+   "side": "short",
+   "call": "skip",
+   "price": 1.4542,
+   "stop_pct": 3.0,
+   "issued_at": 1798576500,
+   "expires_at": 1798580100
   }
  ],
  "closes": [
@@ -3794,6 +3804,16 @@
    "bet_id": "1798554540_FARTCOIN_short",
    "by": "sim_exit",
    "issued_at": 1798569492
+  },
+  {
+   "bet_id": "1798529400_PUMP_long",
+   "by": "sim_exit",
+   "issued_at": 1798573447
+  },
+  {
+   "bet_id": "1798568940_HYPE_short",
+   "by": "sim_exit",
+   "issued_at": 1798574122
   }
  ]
 }
