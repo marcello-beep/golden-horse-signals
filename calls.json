@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798649520,
+ "published_at": 1798651907,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -80,16 +80,6 @@
    "call": "half",
    "price": 27519,
    "stop_pct": 4,
-   "issued_at": 1798032780,
-   "expires_at": 1798036380
-  },
-  {
-   "id": "1798032780_LINK_short",
-   "market": "LINK",
-   "side": "short",
-   "call": "skip",
-   "price": 7.6566,
-   "stop_pct": 3,
    "issued_at": 1798032780,
    "expires_at": 1798036380
   },
@@ -2852,14 +2842,59 @@
    "stop_pct": 5.0,
    "issued_at": 1798648140,
    "expires_at": 1798651740
+  },
+  {
+   "id": "1798651800_ZRO_long",
+   "market": "ZRO",
+   "side": "long",
+   "call": "skip",
+   "price": 0.55807,
+   "stop_pct": 5.0,
+   "issued_at": 1798651800,
+   "expires_at": 1798655400
+  },
+  {
+   "id": "1798651800_xyz:DELL_long",
+   "market": "xyz:DELL",
+   "side": "long",
+   "call": "skip",
+   "price": 360.26,
+   "stop_pct": 2.0,
+   "issued_at": 1798651800,
+   "expires_at": 1798655400
+  },
+  {
+   "id": "1798651800_FET_short",
+   "market": "FET",
+   "side": "short",
+   "call": "skip",
+   "price": 0.071418,
+   "stop_pct": 3.0,
+   "issued_at": 1798651800,
+   "expires_at": 1798655400
+  },
+  {
+   "id": "1798651800_HBAR_short",
+   "market": "HBAR",
+   "side": "short",
+   "call": "skip",
+   "price": 0.044578,
+   "stop_pct": 3.0,
+   "issued_at": 1798651800,
+   "expires_at": 1798655400
+  },
+  {
+   "id": "1798651800_kSHIB_short",
+   "market": "kSHIB",
+   "side": "short",
+   "call": "skip",
+   "price": 0.003036,
+   "stop_pct": 3.0,
+   "issued_at": 1798651800,
+   "expires_at": 1798655400
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798032780_LINK_short",
-   "by": "sim_exit",
-   "issued_at": 1798044778
-  },
   {
    "bet_id": "1798032780_xyz:XYZ100_long",
    "by": "sim_exit",
@@ -4124,6 +4159,11 @@
    "bet_id": "1798640940_xyz:SNDK_long",
    "by": "sim_exit",
    "issued_at": 1798645039
+  },
+  {
+   "bet_id": "1798644600_AVAX_long",
+   "by": "sim_exit",
+   "issued_at": 1798649202
   }
  ]
 }
