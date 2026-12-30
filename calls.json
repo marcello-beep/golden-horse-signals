@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798655413,
+ "published_at": 1798657323,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -72,16 +72,6 @@
    "stop_pct": 2.0,
    "issued_at": 1798039620,
    "expires_at": 1798043220
-  },
-  {
-   "id": "1798050425_ENA_long",
-   "market": "ENA",
-   "side": "long",
-   "call": "skip",
-   "price": 0.13228,
-   "stop_pct": 1.4,
-   "issued_at": 1798050425,
-   "expires_at": 1798054025
   },
   {
    "id": "1798054020_VVV_long",
@@ -2885,11 +2875,6 @@
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798050425_ENA_long",
-   "by": "sim_exit",
-   "issued_at": 1798051015
-  },
   {
    "bet_id": "1798039620_xyz:SPCX_long",
    "by": "sim_exit",
