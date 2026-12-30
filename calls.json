@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798640980,
+ "published_at": 1798641321,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -70,16 +70,6 @@
    "call": "skip",
    "price": 352.69,
    "stop_pct": 1.4,
-   "issued_at": 1798032780,
-   "expires_at": 1798036380
-  },
-  {
-   "id": "1798032780_LIT_long",
-   "market": "LIT",
-   "side": "long",
-   "call": "skip",
-   "price": 2.2539,
-   "stop_pct": 3,
    "issued_at": 1798032780,
    "expires_at": 1798036380
   },
@@ -2825,11 +2815,6 @@
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798032780_LIT_long",
-   "by": "sim_exit",
-   "issued_at": 1798036510
-  },
   {
    "bet_id": "1798032780_XMR_short",
    "by": "sim_exit",
