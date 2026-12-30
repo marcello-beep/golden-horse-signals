@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798637580,
+ "published_at": 1798640980,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2802,6 +2802,26 @@
    "stop_pct": 3,
    "issued_at": 1798637400,
    "expires_at": 1798641000
+  },
+  {
+   "id": "1798640940_xyz:SNDK_long",
+   "market": "xyz:SNDK",
+   "side": "long",
+   "call": "skip",
+   "price": 88.005,
+   "stop_pct": 2.4,
+   "issued_at": 1798640940,
+   "expires_at": 1798644540
+  },
+  {
+   "id": "1798640940_xyz:PLATINUM_short",
+   "market": "xyz:PLATINUM",
+   "side": "short",
+   "call": "skip",
+   "price": 1386.7,
+   "stop_pct": 2.67,
+   "issued_at": 1798640940,
+   "expires_at": 1798644540
   }
  ],
  "closes": [
@@ -4054,6 +4074,11 @@
    "bet_id": "1798561800_MEGA_short",
    "by": "sim_exit",
    "issued_at": 1798637172
+  },
+  {
+   "bet_id": "1798615800_AVAX_short",
+   "by": "sim_exit",
+   "issued_at": 1798640191
   }
  ]
 }
