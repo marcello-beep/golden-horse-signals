@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798662540,
+ "published_at": 1798666237,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -62,16 +62,6 @@
    "stop_pct": 2.4,
    "issued_at": 1798032780,
    "expires_at": 1798036380
-  },
-  {
-   "id": "1798039620_xyz:SPCX_long",
-   "market": "xyz:SPCX",
-   "side": "long",
-   "call": "half",
-   "price": 157.43,
-   "stop_pct": 2.0,
-   "issued_at": 1798039620,
-   "expires_at": 1798043220
   },
   {
    "id": "1798054020_VVV_long",
@@ -2882,14 +2872,39 @@
    "stop_pct": 6.0,
    "issued_at": 1798662540,
    "expires_at": 1798666140
+  },
+  {
+   "id": "1798666200_XMR_short",
+   "market": "XMR",
+   "side": "short",
+   "call": "skip",
+   "price": 385.46,
+   "stop_pct": 3,
+   "issued_at": 1798666200,
+   "expires_at": 1798669800
+  },
+  {
+   "id": "1798666200_xyz:ANT_long",
+   "market": "xyz:ANT",
+   "side": "long",
+   "call": "skip",
+   "price": 153.36,
+   "stop_pct": 2.4,
+   "issued_at": 1798666200,
+   "expires_at": 1798669800
+  },
+  {
+   "id": "1798666200_CC_short",
+   "market": "CC",
+   "side": "short",
+   "call": "skip",
+   "price": 0.095653,
+   "stop_pct": 5,
+   "issued_at": 1798666200,
+   "expires_at": 1798669800
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798039620_xyz:SPCX_long",
-   "by": "sim_exit",
-   "issued_at": 1798059319
-  },
   {
    "bet_id": "1798057600_STRK_short",
    "by": "sim_exit",
@@ -4169,6 +4184,16 @@
    "bet_id": "1798644600_xyz:AMD_long",
    "by": "sim_exit",
    "issued_at": 1798658950
+  },
+  {
+   "bet_id": "1798655340_MON_short",
+   "by": "sim_exit",
+   "issued_at": 1798662763
+  },
+  {
+   "bet_id": "1798651800_FET_short",
+   "by": "sim_exit",
+   "issued_at": 1798663099
   }
  ]
 }
