@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798648245,
+ "published_at": 1798648762,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -102,16 +102,6 @@
    "stop_pct": 2.0,
    "issued_at": 1798039620,
    "expires_at": 1798043220
-  },
-  {
-   "id": "1798043190_ETHFI_short",
-   "market": "ETHFI",
-   "side": "short",
-   "call": "skip",
-   "price": 0.34097,
-   "stop_pct": 3.0,
-   "issued_at": 1798043190,
-   "expires_at": 1798046790
   },
   {
    "id": "1798050425_ENA_long",
@@ -2865,11 +2855,6 @@
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798043190_ETHFI_short",
-   "by": "sim_exit",
-   "issued_at": 1798043523
-  },
   {
    "bet_id": "1798032780_LINK_short",
    "by": "sim_exit",
