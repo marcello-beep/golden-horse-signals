@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798651907,
+ "published_at": 1798653394,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -70,16 +70,6 @@
    "call": "skip",
    "price": 291.49,
    "stop_pct": 2.4,
-   "issued_at": 1798032780,
-   "expires_at": 1798036380
-  },
-  {
-   "id": "1798032780_xyz:XYZ100_long",
-   "market": "xyz:XYZ100",
-   "side": "long",
-   "call": "half",
-   "price": 27519,
-   "stop_pct": 4,
    "issued_at": 1798032780,
    "expires_at": 1798036380
   },
@@ -2895,11 +2885,6 @@
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798032780_xyz:XYZ100_long",
-   "by": "sim_exit",
-   "issued_at": 1798047626
-  },
   {
    "bet_id": "1797989240_xyz:SNDK_short",
    "by": "sim_exit",
