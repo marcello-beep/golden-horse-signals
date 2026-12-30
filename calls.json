@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798659854,
+ "published_at": 1798662540,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -2872,6 +2872,16 @@
    "stop_pct": 2.0,
    "issued_at": 1798655340,
    "expires_at": 1798658940
+  },
+  {
+   "id": "1798662540_STRK_short",
+   "market": "STRK",
+   "side": "short",
+   "call": "skip",
+   "price": 0.07403,
+   "stop_pct": 6.0,
+   "issued_at": 1798662540,
+   "expires_at": 1798666140
   }
  ],
  "closes": [
@@ -4154,6 +4164,11 @@
    "bet_id": "1798551000_xyz:PLTR_long",
    "by": "sim_exit",
    "issued_at": 1798656430
+  },
+  {
+   "bet_id": "1798644600_xyz:AMD_long",
+   "by": "sim_exit",
+   "issued_at": 1798658950
   }
  ]
 }
