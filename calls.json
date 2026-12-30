@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798645712,
+ "published_at": 1798648245,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -62,16 +62,6 @@
    "stop_pct": 5,
    "issued_at": 1797989240,
    "expires_at": 1797992840
-  },
-  {
-   "id": "1798032780_XMR_short",
-   "market": "XMR",
-   "side": "short",
-   "call": "skip",
-   "price": 352.69,
-   "stop_pct": 1.4,
-   "issued_at": 1798032780,
-   "expires_at": 1798036380
   },
   {
    "id": "1798032780_xyz:GOOGL_long",
@@ -2842,14 +2832,39 @@
    "stop_pct": 3.0,
    "issued_at": 1798644600,
    "expires_at": 1798648200
+  },
+  {
+   "id": "1798648140_PAXG_short",
+   "market": "PAXG",
+   "side": "short",
+   "call": "skip",
+   "price": 3511.3,
+   "stop_pct": 3.0,
+   "issued_at": 1798648140,
+   "expires_at": 1798651740
+  },
+  {
+   "id": "1798648140_PENGU_short",
+   "market": "PENGU",
+   "side": "short",
+   "call": "skip",
+   "price": 0.003505,
+   "stop_pct": 5.0,
+   "issued_at": 1798648140,
+   "expires_at": 1798651740
+  },
+  {
+   "id": "1798648140_SAGA_short",
+   "market": "SAGA",
+   "side": "short",
+   "call": "skip",
+   "price": 0.01083,
+   "stop_pct": 5.0,
+   "issued_at": 1798648140,
+   "expires_at": 1798651740
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798032780_XMR_short",
-   "by": "sim_exit",
-   "issued_at": 1798042378
-  },
   {
    "bet_id": "1798043190_ETHFI_short",
    "by": "sim_exit",
@@ -4114,6 +4129,16 @@
    "bet_id": "1798637400_ALGO_short",
    "by": "sim_exit",
    "issued_at": 1798642239
+  },
+  {
+   "bet_id": "1798615800_BTC_long",
+   "by": "sim_exit",
+   "issued_at": 1798644910
+  },
+  {
+   "bet_id": "1798640940_xyz:SNDK_long",
+   "by": "sim_exit",
+   "issued_at": 1798645039
   }
  ]
 }
