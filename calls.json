@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798657816,
+ "published_at": 1798658906,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -4149,6 +4149,11 @@
    "bet_id": "1798529400_SUI_long",
    "by": "sim_exit",
    "issued_at": 1798654335
+  },
+  {
+   "bet_id": "1798551000_xyz:PLTR_long",
+   "by": "sim_exit",
+   "issued_at": 1798656430
   }
  ]
 }
