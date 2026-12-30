@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798644086,
+ "published_at": 1798644718,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -110,16 +110,6 @@
    "call": "half",
    "price": 157.43,
    "stop_pct": 2.0,
-   "issued_at": 1798039620,
-   "expires_at": 1798043220
-  },
-  {
-   "id": "1798039620_SPX_short",
-   "market": "SPX",
-   "side": "short",
-   "call": "skip",
-   "price": 0.24485,
-   "stop_pct": 3.0,
    "issued_at": 1798039620,
    "expires_at": 1798043220
   },
@@ -2812,6 +2802,46 @@
    "stop_pct": 2.67,
    "issued_at": 1798640940,
    "expires_at": 1798644540
+  },
+  {
+   "id": "1798644600_xyz:AMD_long",
+   "market": "xyz:AMD",
+   "side": "long",
+   "call": "skip",
+   "price": 482.57,
+   "stop_pct": 3.0,
+   "issued_at": 1798644600,
+   "expires_at": 1798648200
+  },
+  {
+   "id": "1798644600_ETH_long",
+   "market": "ETH",
+   "side": "long",
+   "call": "skip",
+   "price": 1582.5,
+   "stop_pct": 2.67,
+   "issued_at": 1798644600,
+   "expires_at": 1798648200
+  },
+  {
+   "id": "1798644600_AVAX_long",
+   "market": "AVAX",
+   "side": "long",
+   "call": "skip",
+   "price": 5.6103,
+   "stop_pct": 3.0,
+   "issued_at": 1798644600,
+   "expires_at": 1798648200
+  },
+  {
+   "id": "1798644600_NEAR_short",
+   "market": "NEAR",
+   "side": "short",
+   "call": "skip",
+   "price": 2.4421,
+   "stop_pct": 3.0,
+   "issued_at": 1798644600,
+   "expires_at": 1798648200
   }
  ],
  "closes": [
@@ -2819,11 +2849,6 @@
    "bet_id": "1798032780_XMR_short",
    "by": "sim_exit",
    "issued_at": 1798042378
-  },
-  {
-   "bet_id": "1798039620_SPX_short",
-   "by": "sim_exit",
-   "issued_at": 1798039705
   },
   {
    "bet_id": "1798043190_ETHFI_short",
@@ -4064,6 +4089,31 @@
    "bet_id": "1798615800_AVAX_short",
    "by": "sim_exit",
    "issued_at": 1798640191
+  },
+  {
+   "bet_id": "1798615800_xyz:IREN_long",
+   "by": "sim_exit",
+   "issued_at": 1798641013
+  },
+  {
+   "bet_id": "1798637400_ADA_long",
+   "by": "sim_exit",
+   "issued_at": 1798641583
+  },
+  {
+   "bet_id": "1798561800_xyz:SP500_short",
+   "by": "sim_exit",
+   "issued_at": 1798641657
+  },
+  {
+   "bet_id": "1798637400_SOL_short",
+   "by": "sim_exit",
+   "issued_at": 1798642164
+  },
+  {
+   "bet_id": "1798637400_ALGO_short",
+   "by": "sim_exit",
+   "issued_at": 1798642239
   }
  ]
 }
