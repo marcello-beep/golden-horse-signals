@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798666237,
+ "published_at": 1798669738,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -72,16 +72,6 @@
    "stop_pct": 2.3333,
    "issued_at": 1798054020,
    "expires_at": 1798057620
-  },
-  {
-   "id": "1798057600_STRK_short",
-   "market": "STRK",
-   "side": "short",
-   "call": "skip",
-   "price": 0.0552,
-   "stop_pct": 3.0,
-   "issued_at": 1798057600,
-   "expires_at": 1798061200
   },
   {
    "id": "1798057600_WLFI_short",
@@ -2902,14 +2892,29 @@
    "stop_pct": 5,
    "issued_at": 1798666200,
    "expires_at": 1798669800
+  },
+  {
+   "id": "1798669680_kPEPE_long",
+   "market": "kPEPE",
+   "side": "long",
+   "call": "skip",
+   "price": 0.003894,
+   "stop_pct": 2,
+   "issued_at": 1798669680,
+   "expires_at": 1798673280
+  },
+  {
+   "id": "1798669680_BNB_long",
+   "market": "BNB",
+   "side": "long",
+   "call": "skip",
+   "price": 463.06,
+   "stop_pct": 3,
+   "issued_at": 1798669680,
+   "expires_at": 1798673280
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798057600_STRK_short",
-   "by": "sim_exit",
-   "issued_at": 1798063477
-  },
   {
    "bet_id": "1798061280_MON_long",
    "by": "sim_exit",
@@ -4194,6 +4199,41 @@
    "bet_id": "1798651800_FET_short",
    "by": "sim_exit",
    "issued_at": 1798663099
+  },
+  {
+   "bet_id": "1798568940_GRASS_short",
+   "by": "sim_exit",
+   "issued_at": 1798668334
+  },
+  {
+   "bet_id": "1798637400_CASHCAT_short",
+   "by": "sim_exit",
+   "issued_at": 1798667388
+  },
+  {
+   "bet_id": "1798637400_XRP_short",
+   "by": "sim_exit",
+   "issued_at": 1798668664
+  },
+  {
+   "bet_id": "1798648140_SAGA_short",
+   "by": "sim_exit",
+   "issued_at": 1798668676
+  },
+  {
+   "bet_id": "1798651800_HBAR_short",
+   "by": "sim_exit",
+   "issued_at": 1798668367
+  },
+  {
+   "bet_id": "1798651800_kSHIB_short",
+   "by": "sim_exit",
+   "issued_at": 1798668673
+  },
+  {
+   "bet_id": "1798666200_XMR_short",
+   "by": "sim_exit",
+   "issued_at": 1798668688
   }
  ]
 }
