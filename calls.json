@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798594696,
+ "published_at": 1798615993,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -54,16 +54,6 @@
    "expires_at": 1797992840
   },
   {
-   "id": "1797989240_xyz:SMSN_long",
-   "market": "xyz:SMSN",
-   "side": "long",
-   "call": "skip",
-   "price": 136.31,
-   "stop_pct": 1.4,
-   "issued_at": 1797989240,
-   "expires_at": 1797992840
-  },
-  {
    "id": "1797989240_xyz:SPCX_short",
    "market": "xyz:SPCX",
    "side": "short",
@@ -84,71 +74,11 @@
    "expires_at": 1797992840
   },
   {
-   "id": "1797989240_xyz:SKHX_long",
-   "market": "xyz:SKHX",
-   "side": "long",
-   "call": "skip",
-   "price": 890.32,
-   "stop_pct": 1.4,
-   "issued_at": 1797989240,
-   "expires_at": 1797992840
-  },
-  {
-   "id": "1797989240_xyz:NVDA_short",
-   "market": "xyz:NVDA",
-   "side": "short",
-   "call": "skip",
-   "price": 134.91,
-   "stop_pct": 2.4,
-   "issued_at": 1797989240,
-   "expires_at": 1797992840
-  },
-  {
-   "id": "1797989240_xyz:MU_short",
-   "market": "xyz:MU",
-   "side": "short",
-   "call": "skip",
-   "price": 778.42,
-   "stop_pct": 30,
-   "issued_at": 1797989240,
-   "expires_at": 1797992840
-  },
-  {
-   "id": "1797989240_xyz:CL_short",
-   "market": "xyz:CL",
-   "side": "short",
-   "call": "skip",
-   "price": 84.166,
-   "stop_pct": 30,
-   "issued_at": 1797989240,
-   "expires_at": 1797992840
-  },
-  {
    "id": "1797989240_xyz:BRENTOIL_short",
    "market": "xyz:BRENTOIL",
    "side": "short",
    "call": "skip",
    "price": 91.052,
-   "stop_pct": 30,
-   "issued_at": 1797989240,
-   "expires_at": 1797992840
-  },
-  {
-   "id": "1797989240_xyz:SOXL_long",
-   "market": "xyz:SOXL",
-   "side": "long",
-   "call": "skip",
-   "price": 38.382,
-   "stop_pct": 5,
-   "issued_at": 1797989240,
-   "expires_at": 1797992840
-  },
-  {
-   "id": "1797989240_xyz:CRCL_short",
-   "market": "xyz:CRCL",
-   "side": "short",
-   "call": "skip",
-   "price": 46.936,
    "stop_pct": 30,
    "issued_at": 1797989240,
    "expires_at": 1797992840
@@ -170,16 +100,6 @@
    "call": "half",
    "price": 778.42,
    "stop_pct": 5,
-   "issued_at": 1797989240,
-   "expires_at": 1797992840
-  },
-  {
-   "id": "1797989240_XRP_short",
-   "market": "XRP",
-   "side": "short",
-   "call": "skip",
-   "price": 0.770913,
-   "stop_pct": 3,
    "issued_at": 1797989240,
    "expires_at": 1797992840
   },
@@ -2802,49 +2722,89 @@
    "stop_pct": 1.4,
    "issued_at": 1798594500,
    "expires_at": 1798598100
+  },
+  {
+   "id": "1798615800_STRK_long",
+   "market": "STRK",
+   "side": "long",
+   "call": "skip",
+   "price": 0.06303,
+   "stop_pct": 2.6667,
+   "issued_at": 1798615800,
+   "expires_at": 1798619400
+  },
+  {
+   "id": "1798615800_LINK_short",
+   "market": "LINK",
+   "side": "short",
+   "call": "skip",
+   "price": 7.4395,
+   "stop_pct": 3,
+   "issued_at": 1798615800,
+   "expires_at": 1798619400
+  },
+  {
+   "id": "1798615800_AVAX_short",
+   "market": "AVAX",
+   "side": "short",
+   "call": "skip",
+   "price": 5.5488,
+   "stop_pct": 3,
+   "issued_at": 1798615800,
+   "expires_at": 1798619400
+  },
+  {
+   "id": "1798615800_xyz:BRENTOIL_short",
+   "market": "xyz:BRENTOIL",
+   "side": "short",
+   "call": "half",
+   "price": 86.105,
+   "stop_pct": 5,
+   "issued_at": 1798615800,
+   "expires_at": 1798619400
+  },
+  {
+   "id": "1798615800_xyz:IREN_long",
+   "market": "xyz:IREN",
+   "side": "long",
+   "call": "skip",
+   "price": 14.222,
+   "stop_pct": 3,
+   "issued_at": 1798615800,
+   "expires_at": 1798619400
+  },
+  {
+   "id": "1798615800_XMR_long",
+   "market": "XMR",
+   "side": "long",
+   "call": "skip",
+   "price": 394.32,
+   "stop_pct": 3.3333,
+   "issued_at": 1798615800,
+   "expires_at": 1798619400
+  },
+  {
+   "id": "1798615800_xyz:KORU_short",
+   "market": "xyz:KORU",
+   "side": "short",
+   "call": "skip",
+   "price": 6.085,
+   "stop_pct": 2.4,
+   "issued_at": 1798615800,
+   "expires_at": 1798619400
+  },
+  {
+   "id": "1798615800_BTC_long",
+   "market": "BTC",
+   "side": "long",
+   "call": "skip",
+   "price": 48515,
+   "stop_pct": 3,
+   "issued_at": 1798615800,
+   "expires_at": 1798619400
   }
  ],
  "closes": [
-  {
-   "bet_id": "1797989240_xyz:SKHX_long",
-   "by": "sim_exit",
-   "issued_at": 1797990478
-  },
-  {
-   "bet_id": "1797989240_xyz:CRCL_short",
-   "by": "sim_exit",
-   "issued_at": 1797990721
-  },
-  {
-   "bet_id": "1797989240_xyz:SOXL_long",
-   "by": "sim_exit",
-   "issued_at": 1797991576
-  },
-  {
-   "bet_id": "1797989240_xyz:SMSN_long",
-   "by": "sim_exit",
-   "issued_at": 1797991798
-  },
-  {
-   "bet_id": "1797989240_xyz:MU_short",
-   "by": "sim_exit",
-   "issued_at": 1797992137
-  },
-  {
-   "bet_id": "1797989240_XRP_short",
-   "by": "sim_exit",
-   "issued_at": 1797994789
-  },
-  {
-   "bet_id": "1797989240_xyz:NVDA_short",
-   "by": "sim_exit",
-   "issued_at": 1798010698
-  },
-  {
-   "bet_id": "1797989240_xyz:CL_short",
-   "by": "sim_exit",
-   "issued_at": 1798011148
-  },
   {
    "bet_id": "1797989240_xyz:BRENTOIL_short",
    "by": "sim_exit",
@@ -3994,6 +3954,86 @@
    "bet_id": "1798583340_NEAR_long",
    "by": "sim_exit",
    "issued_at": 1798584024
+  },
+  {
+   "bet_id": "1798561800_xyz:SP500_short",
+   "by": "judge",
+   "issued_at": 1798615800
+  },
+  {
+   "bet_id": "1798594500_LIT_long",
+   "by": "judge",
+   "issued_at": 1798615800
+  },
+  {
+   "bet_id": "1798594500_HYPE_long",
+   "by": "sim_exit",
+   "issued_at": 1798607902
+  },
+  {
+   "bet_id": "1798551000_LDO_short",
+   "by": "sim_exit",
+   "issued_at": 1798605682
+  },
+  {
+   "bet_id": "1798551000_PURR_short",
+   "by": "sim_exit",
+   "issued_at": 1798607607
+  },
+  {
+   "bet_id": "1798464660_DOT_short",
+   "by": "sim_exit",
+   "issued_at": 1798607751
+  },
+  {
+   "bet_id": "1798594500_BTC_short",
+   "by": "sim_exit",
+   "issued_at": 1798611528
+  },
+  {
+   "bet_id": "1798594500_XRP_long",
+   "by": "sim_exit",
+   "issued_at": 1798610674
+  },
+  {
+   "bet_id": "1798594500_xyz:SOXL_short",
+   "by": "sim_exit",
+   "issued_at": 1798607566
+  },
+  {
+   "bet_id": "1798594500_xyz:SOXS_long",
+   "by": "sim_exit",
+   "issued_at": 1798607589
+  },
+  {
+   "bet_id": "1798594500_xyz:CRCL_long",
+   "by": "sim_exit",
+   "issued_at": 1798607794
+  },
+  {
+   "bet_id": "1798594500_ALGO_long",
+   "by": "sim_exit",
+   "issued_at": 1798608504
+  },
+  {
+   "bet_id": "1798594500_TAO_long",
+   "by": "sim_exit",
+   "issued_at": 1798595968
+  },
+  {
+   "bet_id": "1798464660_xyz:BRENTOIL_long",
+   "by": "sim_exit",
+   "issued_at": 1798596097
+  },
+  {
+   "bet_id": "1798583340_xyz:XYZ100_long",
+   "by": "sim_exit",
+   "issued_at": 1798603106
+  },
+  {
+   "bet_id": "1798579800_xyz:SKHX_short",
+   "by": "sim_exit",
+   "issued_at": 1798611591
   }
  ]
 }
