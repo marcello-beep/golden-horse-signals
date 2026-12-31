@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798669738,
+ "published_at": 1798680732,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -82,16 +82,6 @@
    "stop_pct": 3.0,
    "issued_at": 1798057600,
    "expires_at": 1798061200
-  },
-  {
-   "id": "1798061280_MON_long",
-   "market": "MON",
-   "side": "long",
-   "call": "skip",
-   "price": 0.008369,
-   "stop_pct": 3,
-   "issued_at": 1798061280,
-   "expires_at": 1798064880
   },
   {
    "id": "1798061280_xyz:CRWV_long",
@@ -2912,14 +2902,89 @@
    "stop_pct": 3,
    "issued_at": 1798669680,
    "expires_at": 1798673280
+  },
+  {
+   "id": "1798680660_xyz:PLTR_long",
+   "market": "xyz:PLTR",
+   "side": "long",
+   "call": "skip",
+   "price": 213.78,
+   "stop_pct": 2,
+   "issued_at": 1798680660,
+   "expires_at": 1798684260
+  },
+  {
+   "id": "1798680660_xyz:PURRDAT_long",
+   "market": "xyz:PURRDAT",
+   "side": "long",
+   "call": "skip",
+   "price": 8.1086,
+   "stop_pct": 2.1429,
+   "issued_at": 1798680660,
+   "expires_at": 1798684260
+  },
+  {
+   "id": "1798680660_ZEC_short",
+   "market": "ZEC",
+   "side": "short",
+   "call": "skip",
+   "price": 1000,
+   "stop_pct": 30,
+   "issued_at": 1798680660,
+   "expires_at": 1798684260
+  },
+  {
+   "id": "1798680660_ETH_short",
+   "market": "ETH",
+   "side": "short",
+   "call": "skip",
+   "price": 1652.96,
+   "stop_pct": 30,
+   "issued_at": 1798680660,
+   "expires_at": 1798684260
+  },
+  {
+   "id": "1798680660_PUMP_short",
+   "market": "PUMP",
+   "side": "short",
+   "call": "skip",
+   "price": 0.003645,
+   "stop_pct": 30,
+   "issued_at": 1798680660,
+   "expires_at": 1798684260
+  },
+  {
+   "id": "1798680660_VVV_short",
+   "market": "VVV",
+   "side": "short",
+   "call": "skip",
+   "price": 36.803,
+   "stop_pct": 30,
+   "issued_at": 1798680660,
+   "expires_at": 1798684260
+  },
+  {
+   "id": "1798680660_xyz:DRAM_long",
+   "market": "xyz:DRAM",
+   "side": "long",
+   "call": "skip",
+   "price": 37.77,
+   "stop_pct": 30,
+   "issued_at": 1798680660,
+   "expires_at": 1798684260
+  },
+  {
+   "id": "1798680660_xyz:SKHX_long",
+   "market": "xyz:SKHX",
+   "side": "long",
+   "call": "skip",
+   "price": 826.03,
+   "stop_pct": 30,
+   "issued_at": 1798680660,
+   "expires_at": 1798684260
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798061280_MON_long",
-   "by": "sim_exit",
-   "issued_at": 1798071044
-  },
   {
    "bet_id": "1798075680_PUMP_short",
    "by": "sim_exit",
@@ -4234,6 +4299,26 @@
    "bet_id": "1798666200_XMR_short",
    "by": "sim_exit",
    "issued_at": 1798668688
+  },
+  {
+   "bet_id": "1798464660_BNB_short",
+   "by": "sim_exit",
+   "issued_at": 1798677421
+  },
+  {
+   "bet_id": "1798615800_xyz:BRENTOIL_short",
+   "by": "sim_exit",
+   "issued_at": 1798679425
+  },
+  {
+   "bet_id": "1798662540_STRK_short",
+   "by": "sim_exit",
+   "issued_at": 1798676764
+  },
+  {
+   "bet_id": "1798666200_CC_short",
+   "by": "sim_exit",
+   "issued_at": 1798678602
   }
  ]
 }
