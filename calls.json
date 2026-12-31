@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798741703,
+ "published_at": 1798745391,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -94,16 +94,6 @@
    "expires_at": 1798079280
   },
   {
-   "id": "1798097280_XRP_long",
-   "market": "XRP",
-   "side": "long",
-   "call": "half",
-   "price": 0.78662,
-   "stop_pct": 1.4,
-   "issued_at": 1798097280,
-   "expires_at": 1798100880
-  },
-  {
    "id": "1798097280_ONDO_long",
    "market": "ONDO",
    "side": "long",
@@ -142,16 +132,6 @@
    "stop_pct": 5,
    "issued_at": 1798129680,
    "expires_at": 1798133280
-  },
-  {
-   "id": "1798136880_WLD_long",
-   "market": "WLD",
-   "side": "long",
-   "call": "skip",
-   "price": 0.26029,
-   "stop_pct": 3,
-   "issued_at": 1798136880,
-   "expires_at": 1798140480
   },
   {
    "id": "1798136880_xyz:NVDA_long",
@@ -3242,19 +3222,19 @@
    "stop_pct": 1.6,
    "issued_at": 1798734540,
    "expires_at": 1798738140
+  },
+  {
+   "id": "1798745340_xyz:SOXL_long",
+   "market": "xyz:SOXL",
+   "side": "long",
+   "call": "skip",
+   "price": 33.021,
+   "stop_pct": 30,
+   "issued_at": 1798745340,
+   "expires_at": 1798748940
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798097280_XRP_long",
-   "by": "sim_exit",
-   "issued_at": 1798138024
-  },
-  {
-   "bet_id": "1798136880_WLD_long",
-   "by": "sim_exit",
-   "issued_at": 1798138033
-  },
   {
    "bet_id": "1797989240_xyz:MU_long",
    "by": "judge",
@@ -4719,6 +4699,11 @@
    "bet_id": "1798442981_xyz:AAPL_long",
    "by": "sim_exit",
    "issued_at": 1798739014
+  },
+  {
+   "bet_id": "1798723860_JUP_short",
+   "by": "sim_exit",
+   "issued_at": 1798745190
   }
  ]
 }
