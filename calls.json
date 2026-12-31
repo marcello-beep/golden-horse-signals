@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798730981,
+ "published_at": 1798731026,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -3262,6 +3262,26 @@
    "stop_pct": 3.0,
    "issued_at": 1798727340,
    "expires_at": 1798730940
+  },
+  {
+   "id": "1798731000_xyz:BRENTOIL_long",
+   "market": "xyz:BRENTOIL",
+   "side": "long",
+   "call": "skip",
+   "price": 89.83,
+   "stop_pct": 2.4,
+   "issued_at": 1798731000,
+   "expires_at": 1798734600
+  },
+  {
+   "id": "1798731000_ENA_long",
+   "market": "ENA",
+   "side": "long",
+   "call": "skip",
+   "price": 0.12666,
+   "stop_pct": 3.0,
+   "issued_at": 1798731000,
+   "expires_at": 1798734600
   }
  ],
  "closes": [
@@ -4669,6 +4689,31 @@
    "bet_id": "1798723860_WLFI_short",
    "by": "sim_exit",
    "issued_at": 1798726375
+  },
+  {
+   "bet_id": "1798723860_xyz:SOXL_short",
+   "by": "sim_exit",
+   "issued_at": 1798727419
+  },
+  {
+   "bet_id": "1798727340_xyz:KORU_short",
+   "by": "sim_exit",
+   "issued_at": 1798727405
+  },
+  {
+   "bet_id": "1798702260_xyz:NET_long",
+   "by": "sim_exit",
+   "issued_at": 1798727498
+  },
+  {
+   "bet_id": "1798723860_xyz:IREN_short",
+   "by": "sim_exit",
+   "issued_at": 1798729435
+  },
+  {
+   "bet_id": "1798727340_SOL_long",
+   "by": "sim_exit",
+   "issued_at": 1798729757
   }
  ]
 }
