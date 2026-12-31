@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798729281,
+ "published_at": 1798730981,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -102,16 +102,6 @@
    "stop_pct": 1.4,
    "issued_at": 1798075680,
    "expires_at": 1798079280
-  },
-  {
-   "id": "1798097280_ASTER_short",
-   "market": "ASTER",
-   "side": "short",
-   "call": "skip",
-   "price": 0.402806,
-   "stop_pct": 3,
-   "issued_at": 1798097280,
-   "expires_at": 1798100880
   },
   {
    "id": "1798097280_XRP_long",
@@ -3275,11 +3265,6 @@
   }
  ],
  "closes": [
-  {
-   "bet_id": "1798097280_ASTER_short",
-   "by": "sim_exit",
-   "issued_at": 1798125043
-  },
   {
    "bet_id": "1798097280_HYPE_long",
    "by": "sim_exit",
