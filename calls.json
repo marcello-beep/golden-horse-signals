@@ -1,18 +1,8 @@
 {
  "schema": 2,
- "published_at": 1798702452,
+ "published_at": 1798723935,
  "pair_start": 1797981289,
  "bets": [
-  {
-   "id": "1797989240_SOL_short",
-   "market": "SOL",
-   "side": "short",
-   "call": "skip",
-   "price": 59.201,
-   "stop_pct": 6,
-   "issued_at": 1797989240,
-   "expires_at": 1797992840
-  },
   {
    "id": "1797989240_xyz:XYZ100_short",
    "market": "xyz:XYZ100",
@@ -74,16 +64,6 @@
    "expires_at": 1798057620
   },
   {
-   "id": "1798057600_WLFI_short",
-   "market": "WLFI",
-   "side": "short",
-   "call": "skip",
-   "price": 0.006547,
-   "stop_pct": 3.0,
-   "issued_at": 1798057600,
-   "expires_at": 1798061200
-  },
-  {
    "id": "1798061280_xyz:CRWV_long",
    "market": "xyz:CRWV",
    "side": "long",
@@ -92,36 +72,6 @@
    "stop_pct": 2,
    "issued_at": 1798061280,
    "expires_at": 1798064880
-  },
-  {
-   "id": "1798075680_ZEC_short",
-   "market": "ZEC",
-   "side": "short",
-   "call": "skip",
-   "price": 705.69,
-   "stop_pct": 3.3333,
-   "issued_at": 1798075680,
-   "expires_at": 1798079280
-  },
-  {
-   "id": "1798075680_xyz:ANT_long",
-   "market": "xyz:ANT",
-   "side": "long",
-   "call": "skip",
-   "price": 153.93,
-   "stop_pct": 2.4,
-   "issued_at": 1798075680,
-   "expires_at": 1798079280
-  },
-  {
-   "id": "1798075680_SOL_long",
-   "market": "SOL",
-   "side": "long",
-   "call": "skip",
-   "price": 59.1,
-   "stop_pct": 2,
-   "issued_at": 1798075680,
-   "expires_at": 1798079280
   },
   {
    "id": "1798075680_xyz:PLATINUM_long",
@@ -184,32 +134,12 @@
    "expires_at": 1798100880
   },
   {
-   "id": "1798097280_xyz:XYZ100_short",
-   "market": "xyz:XYZ100",
-   "side": "short",
-   "call": "skip",
-   "price": 27853,
-   "stop_pct": 4,
-   "issued_at": 1798097280,
-   "expires_at": 1798100880
-  },
-  {
    "id": "1798097280_HYPE_long",
    "market": "HYPE",
    "side": "long",
    "call": "skip",
    "price": 69.365,
    "stop_pct": 2.6667,
-   "issued_at": 1798097280,
-   "expires_at": 1798100880
-  },
-  {
-   "id": "1798097280_BTC_short",
-   "market": "BTC",
-   "side": "short",
-   "call": "skip",
-   "price": 47806,
-   "stop_pct": 3.3333,
    "issued_at": 1798097280,
    "expires_at": 1798100880
   },
@@ -3152,44 +3082,169 @@
    "stop_pct": 3,
    "issued_at": 1798702380,
    "expires_at": 1798705980
+  },
+  {
+   "id": "1798723860_LTC_long",
+   "market": "LTC",
+   "side": "long",
+   "call": "half",
+   "price": 41.574,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_ARB_short",
+   "market": "ARB",
+   "side": "short",
+   "call": "skip",
+   "price": 0.09829,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_xyz:DRAM_short",
+   "market": "xyz:DRAM",
+   "side": "short",
+   "call": "skip",
+   "price": 37.375,
+   "stop_pct": 2.4,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_FARTCOIN_short",
+   "market": "FARTCOIN",
+   "side": "short",
+   "call": "skip",
+   "price": 0.06409,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_JUP_short",
+   "market": "JUP",
+   "side": "short",
+   "call": "skip",
+   "price": 0.20017,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_xyz:SOXL_short",
+   "market": "xyz:SOXL",
+   "side": "short",
+   "call": "skip",
+   "price": 33.952,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_UNI_short",
+   "market": "UNI",
+   "side": "short",
+   "call": "skip",
+   "price": 4.9888,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_HYPE_long",
+   "market": "HYPE",
+   "side": "long",
+   "call": "skip",
+   "price": 70.915,
+   "stop_pct": 1.6,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_WLFI_short",
+   "market": "WLFI",
+   "side": "short",
+   "call": "skip",
+   "price": 0.006425,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_xyz:IREN_short",
+   "market": "xyz:IREN",
+   "side": "short",
+   "call": "skip",
+   "price": 12.834,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_BTC_long",
+   "market": "BTC",
+   "side": "long",
+   "call": "skip",
+   "price": 50897,
+   "stop_pct": 2.6667,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_TRX_long",
+   "market": "TRX",
+   "side": "long",
+   "call": "skip",
+   "price": 0.28629,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_ASTER_short",
+   "market": "ASTER",
+   "side": "short",
+   "call": "skip",
+   "price": 0.4013,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_ATOM_short",
+   "market": "ATOM",
+   "side": "short",
+   "call": "skip",
+   "price": 0.9943,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_XRP_short",
+   "market": "XRP",
+   "side": "short",
+   "call": "skip",
+   "price": 0.75774,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
+  },
+  {
+   "id": "1798723860_SOL_short",
+   "market": "SOL",
+   "side": "short",
+   "call": "skip",
+   "price": 62.499,
+   "stop_pct": 3,
+   "issued_at": 1798723860,
+   "expires_at": 1798727460
   }
  ],
  "closes": [
-  {
-   "bet_id": "1797989240_SOL_short",
-   "by": "sim_exit",
-   "issued_at": 1798101163
-  },
-  {
-   "bet_id": "1798057600_WLFI_short",
-   "by": "sim_exit",
-   "issued_at": 1798101130
-  },
-  {
-   "bet_id": "1798075680_ZEC_short",
-   "by": "sim_exit",
-   "issued_at": 1798100569
-  },
-  {
-   "bet_id": "1798075680_xyz:ANT_long",
-   "by": "sim_exit",
-   "issued_at": 1798103574
-  },
-  {
-   "bet_id": "1798075680_SOL_long",
-   "by": "sim_exit",
-   "issued_at": 1798100022
-  },
-  {
-   "bet_id": "1798097280_xyz:XYZ100_short",
-   "by": "sim_exit",
-   "issued_at": 1798109015
-  },
-  {
-   "bet_id": "1798097280_BTC_short",
-   "by": "sim_exit",
-   "issued_at": 1798105261
-  },
   {
    "bet_id": "1798097280_ASTER_short",
    "by": "sim_exit",
@@ -4524,6 +4579,71 @@
    "bet_id": "1798680660_ZEC_short",
    "by": "sim_exit",
    "issued_at": 1798698907
+  },
+  {
+   "bet_id": "1798702380_xyz:COPPER_long",
+   "by": "sim_exit",
+   "issued_at": 1798703823
+  },
+  {
+   "bet_id": "1798680660_xyz:PURRDAT_long",
+   "by": "sim_exit",
+   "issued_at": 1798704409
+  },
+  {
+   "bet_id": "1798702260_TAO_short",
+   "by": "sim_exit",
+   "issued_at": 1798710180
+  },
+  {
+   "bet_id": "1798702260_ENA_short",
+   "by": "sim_exit",
+   "issued_at": 1798717563
+  },
+  {
+   "bet_id": "1798702260_APT_short",
+   "by": "sim_exit",
+   "issued_at": 1798702297
+  },
+  {
+   "bet_id": "1798702260_SUI_short",
+   "by": "sim_exit",
+   "issued_at": 1798717743
+  },
+  {
+   "bet_id": "1798702380_xyz:XYZ100_long",
+   "by": "sim_exit",
+   "issued_at": 1798720710
+  },
+  {
+   "bet_id": "1798702380_XPL_long",
+   "by": "sim_exit",
+   "issued_at": 1798704490
+  },
+  {
+   "bet_id": "1798702380_OP_short",
+   "by": "sim_exit",
+   "issued_at": 1798720783
+  },
+  {
+   "bet_id": "1798702380_AVAX_short",
+   "by": "sim_exit",
+   "issued_at": 1798720642
+  },
+  {
+   "bet_id": "1798579800_xyz:AMZN_long",
+   "by": "sim_exit",
+   "issued_at": 1798708166
+  },
+  {
+   "bet_id": "1798651800_xyz:DELL_long",
+   "by": "sim_exit",
+   "issued_at": 1798723514
+  },
+  {
+   "bet_id": "1798666200_xyz:ANT_long",
+   "by": "sim_exit",
+   "issued_at": 1798720140
   }
  ]
 }
