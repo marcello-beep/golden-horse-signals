@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798738116,
+ "published_at": 1798741703,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -94,16 +94,6 @@
    "expires_at": 1798079280
   },
   {
-   "id": "1798075680_AAVE_long",
-   "market": "AAVE",
-   "side": "long",
-   "call": "skip",
-   "price": 92.475,
-   "stop_pct": 1.4,
-   "issued_at": 1798075680,
-   "expires_at": 1798079280
-  },
-  {
    "id": "1798097280_XRP_long",
    "market": "XRP",
    "side": "long",
@@ -124,41 +114,11 @@
    "expires_at": 1798100880
   },
   {
-   "id": "1798118880_ASTER_long",
-   "market": "ASTER",
-   "side": "long",
-   "call": "skip",
-   "price": 0.40604,
-   "stop_pct": 3.0,
-   "issued_at": 1798118880,
-   "expires_at": 1798122480
-  },
-  {
-   "id": "1798118880_WLD_short",
-   "market": "WLD",
-   "side": "short",
-   "call": "skip",
-   "price": 0.26842,
-   "stop_pct": 6.0,
-   "issued_at": 1798118880,
-   "expires_at": 1798122480
-  },
-  {
    "id": "1798126080_GRAM_short",
    "market": "GRAM",
    "side": "short",
    "call": "skip",
    "price": 0.73961,
-   "stop_pct": 3,
-   "issued_at": 1798126080,
-   "expires_at": 1798129680
-  },
-  {
-   "id": "1798126080_NEAR_long",
-   "market": "NEAR",
-   "side": "long",
-   "call": "skip",
-   "price": 2.2734,
    "stop_pct": 3,
    "issued_at": 1798126080,
    "expires_at": 1798129680
@@ -3286,29 +3246,9 @@
  ],
  "closes": [
   {
-   "bet_id": "1798118880_ASTER_long",
-   "by": "sim_exit",
-   "issued_at": 1798134609
-  },
-  {
-   "bet_id": "1798118880_WLD_short",
-   "by": "sim_exit",
-   "issued_at": 1798135448
-  },
-  {
-   "bet_id": "1798075680_AAVE_long",
-   "by": "sim_exit",
-   "issued_at": 1798136239
-  },
-  {
    "bet_id": "1798097280_XRP_long",
    "by": "sim_exit",
    "issued_at": 1798138024
-  },
-  {
-   "bet_id": "1798126080_NEAR_long",
-   "by": "sim_exit",
-   "issued_at": 1798136878
   },
   {
    "bet_id": "1798136880_WLD_long",
@@ -4769,6 +4709,16 @@
    "bet_id": "1798727340_TRUMP_short",
    "by": "sim_exit",
    "issued_at": 1798736407
+  },
+  {
+   "bet_id": "1798551000_xyz:NBIS_long",
+   "by": "sim_exit",
+   "issued_at": 1798738933
+  },
+  {
+   "bet_id": "1798442981_xyz:AAPL_long",
+   "by": "sim_exit",
+   "issued_at": 1798739014
   }
  ]
 }
