@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798748954,
+ "published_at": 1798749013,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -3222,6 +3222,56 @@
    "stop_pct": 30,
    "issued_at": 1798745340,
    "expires_at": 1798748940
+  },
+  {
+   "id": "1798748940_STRK_short",
+   "market": "STRK",
+   "side": "short",
+   "call": "half",
+   "price": 0.0753,
+   "stop_pct": 6,
+   "issued_at": 1798748940,
+   "expires_at": 1798752540
+  },
+  {
+   "id": "1798748940_ZEC_long",
+   "market": "ZEC",
+   "side": "long",
+   "call": "skip",
+   "price": 1030.8,
+   "stop_pct": 2.6667,
+   "issued_at": 1798748940,
+   "expires_at": 1798752540
+  },
+  {
+   "id": "1798748940_WLD_long",
+   "market": "WLD",
+   "side": "long",
+   "call": "skip",
+   "price": 0.22791,
+   "stop_pct": 3,
+   "issued_at": 1798748940,
+   "expires_at": 1798752540
+  },
+  {
+   "id": "1798748940_xyz:GOOGL_short",
+   "market": "xyz:GOOGL",
+   "side": "short",
+   "call": "skip",
+   "price": 280.77,
+   "stop_pct": 4,
+   "issued_at": 1798748940,
+   "expires_at": 1798752540
+  },
+  {
+   "id": "1798748940_LINK_long",
+   "market": "LINK",
+   "side": "long",
+   "call": "skip",
+   "price": 7.4066,
+   "stop_pct": 3,
+   "issued_at": 1798748940,
+   "expires_at": 1798752540
   }
  ],
  "closes": [
@@ -4689,6 +4739,11 @@
    "bet_id": "1798723860_JUP_short",
    "by": "sim_exit",
    "issued_at": 1798745190
+  },
+  {
+   "bet_id": "1798745340_xyz:SOXL_long",
+   "by": "sim_exit",
+   "issued_at": 1798748063
   }
  ]
 }
