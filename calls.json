@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798734756,
+ "published_at": 1798738116,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -124,16 +124,6 @@
    "expires_at": 1798100880
   },
   {
-   "id": "1798097280_HYPE_long",
-   "market": "HYPE",
-   "side": "long",
-   "call": "skip",
-   "price": 69.365,
-   "stop_pct": 2.6667,
-   "issued_at": 1798097280,
-   "expires_at": 1798100880
-  },
-  {
    "id": "1798118880_ASTER_long",
    "market": "ASTER",
    "side": "long",
@@ -169,16 +159,6 @@
    "side": "long",
    "call": "skip",
    "price": 2.2734,
-   "stop_pct": 3,
-   "issued_at": 1798126080,
-   "expires_at": 1798129680
-  },
-  {
-   "id": "1798126080_ETH_long",
-   "market": "ETH",
-   "side": "long",
-   "call": "skip",
-   "price": 1587.4,
    "stop_pct": 3,
    "issued_at": 1798126080,
    "expires_at": 1798129680
@@ -3306,16 +3286,6 @@
  ],
  "closes": [
   {
-   "bet_id": "1798097280_HYPE_long",
-   "by": "sim_exit",
-   "issued_at": 1798132145
-  },
-  {
-   "bet_id": "1798126080_ETH_long",
-   "by": "sim_exit",
-   "issued_at": 1798132419
-  },
-  {
    "bet_id": "1798118880_ASTER_long",
    "by": "sim_exit",
    "issued_at": 1798134609
@@ -4784,6 +4754,21 @@
    "bet_id": "1798731000_ENA_long",
    "by": "sim_exit",
    "issued_at": 1798732374
+  },
+  {
+   "bet_id": "1798680660_xyz:PLTR_long",
+   "by": "sim_exit",
+   "issued_at": 1798735042
+  },
+  {
+   "bet_id": "1798478904_xyz:MSFT_long",
+   "by": "sim_exit",
+   "issued_at": 1798735840
+  },
+  {
+   "bet_id": "1798727340_TRUMP_short",
+   "by": "sim_exit",
+   "issued_at": 1798736407
   }
  ]
 }
