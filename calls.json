@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798745391,
+ "published_at": 1798748954,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -102,16 +102,6 @@
    "stop_pct": 6,
    "issued_at": 1798097280,
    "expires_at": 1798100880
-  },
-  {
-   "id": "1798126080_GRAM_short",
-   "market": "GRAM",
-   "side": "short",
-   "call": "skip",
-   "price": 0.73961,
-   "stop_pct": 3,
-   "issued_at": 1798126080,
-   "expires_at": 1798129680
   },
   {
    "id": "1798129680_ETH_short",
@@ -3239,11 +3229,6 @@
    "bet_id": "1797989240_xyz:MU_long",
    "by": "judge",
    "issued_at": 1798144380
-  },
-  {
-   "bet_id": "1798126080_GRAM_short",
-   "by": "sim_exit",
-   "issued_at": 1798141012
   },
   {
    "bet_id": "1798129680_CASHCAT_long",
