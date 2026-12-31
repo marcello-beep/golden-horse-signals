@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798749013,
+ "published_at": 1798752544,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -3272,6 +3272,16 @@
    "stop_pct": 3,
    "issued_at": 1798748940,
    "expires_at": 1798752540
+  },
+  {
+   "id": "1798752493_CASHCAT_long",
+   "market": "CASHCAT",
+   "side": "long",
+   "call": "skip",
+   "price": 0.045969,
+   "stop_pct": 5,
+   "issued_at": 1798752493,
+   "expires_at": 1798756093
   }
  ],
  "closes": [
@@ -4744,6 +4754,16 @@
    "bet_id": "1798745340_xyz:SOXL_long",
    "by": "sim_exit",
    "issued_at": 1798748063
+  },
+  {
+   "bet_id": "1798493400_xyz:MRVL_long",
+   "by": "sim_exit",
+   "issued_at": 1798749228
+  },
+  {
+   "bet_id": "1798493400_xyz:LITE_long",
+   "by": "sim_exit",
+   "issued_at": 1798749233
   }
  ]
 }
