@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798725795,
+ "published_at": 1798727414,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -3242,6 +3242,36 @@
    "stop_pct": 3,
    "issued_at": 1798723860,
    "expires_at": 1798727460
+  },
+  {
+   "id": "1798727340_SOL_long",
+   "market": "SOL",
+   "side": "long",
+   "call": "half",
+   "price": 62.586,
+   "stop_pct": 2.0,
+   "issued_at": 1798727340,
+   "expires_at": 1798730940
+  },
+  {
+   "id": "1798727340_xyz:KORU_short",
+   "market": "xyz:KORU",
+   "side": "short",
+   "call": "skip",
+   "price": 5.845,
+   "stop_pct": 1.6,
+   "issued_at": 1798727340,
+   "expires_at": 1798730940
+  },
+  {
+   "id": "1798727340_TRUMP_short",
+   "market": "TRUMP",
+   "side": "short",
+   "call": "skip",
+   "price": 0.75994,
+   "stop_pct": 3.0,
+   "issued_at": 1798727340,
+   "expires_at": 1798730940
   }
  ],
  "closes": [
@@ -4644,6 +4674,16 @@
    "bet_id": "1798666200_xyz:ANT_long",
    "by": "sim_exit",
    "issued_at": 1798720140
+  },
+  {
+   "bet_id": "1798554540_xyz:MU_short",
+   "by": "sim_exit",
+   "issued_at": 1798724614
+  },
+  {
+   "bet_id": "1798723860_WLFI_short",
+   "by": "sim_exit",
+   "issued_at": 1798726375
   }
  ]
 }
