@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798731863,
+ "published_at": 1798734627,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -3282,6 +3282,26 @@
    "stop_pct": 3.0,
    "issued_at": 1798731000,
    "expires_at": 1798734600
+  },
+  {
+   "id": "1798734540_xyz:XYZ100_short",
+   "market": "xyz:XYZ100",
+   "side": "short",
+   "call": "half",
+   "price": 27117,
+   "stop_pct": 1.4,
+   "issued_at": 1798734540,
+   "expires_at": 1798738140
+  },
+  {
+   "id": "1798734540_STRK_long",
+   "market": "STRK",
+   "side": "long",
+   "call": "skip",
+   "price": 0.07674,
+   "stop_pct": 1.6,
+   "issued_at": 1798734540,
+   "expires_at": 1798738140
   }
  ],
  "closes": [
@@ -4714,6 +4734,56 @@
    "bet_id": "1798727340_SOL_long",
    "by": "sim_exit",
    "issued_at": 1798729757
+  },
+  {
+   "bet_id": "1798529400_ASTER_long",
+   "by": "sim_exit",
+   "issued_at": 1798731487
+  },
+  {
+   "bet_id": "1798475400_xyz:INTC_long",
+   "by": "sim_exit",
+   "issued_at": 1798733578
+  },
+  {
+   "bet_id": "1798669680_BNB_long",
+   "by": "sim_exit",
+   "issued_at": 1798731765
+  },
+  {
+   "bet_id": "1798702260_AAVE_long",
+   "by": "sim_exit",
+   "issued_at": 1798731450
+  },
+  {
+   "bet_id": "1798723860_LTC_long",
+   "by": "sim_exit",
+   "issued_at": 1798732866
+  },
+  {
+   "bet_id": "1798723860_FARTCOIN_short",
+   "by": "sim_exit",
+   "issued_at": 1798733214
+  },
+  {
+   "bet_id": "1798723860_HYPE_long",
+   "by": "sim_exit",
+   "issued_at": 1798732908
+  },
+  {
+   "bet_id": "1798723860_BTC_long",
+   "by": "sim_exit",
+   "issued_at": 1798733177
+  },
+  {
+   "bet_id": "1798644600_ETH_long",
+   "by": "sim_exit",
+   "issued_at": 1798734262
+  },
+  {
+   "bet_id": "1798731000_ENA_long",
+   "by": "sim_exit",
+   "issued_at": 1798732374
   }
  ]
 }
