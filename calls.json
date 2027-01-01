@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798820915,
+ "published_at": 1798824506,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -3412,6 +3412,16 @@
    "stop_pct": 6.0,
    "issued_at": 1798817340,
    "expires_at": 1798820940
+  },
+  {
+   "id": "1798824480_ENA_long",
+   "market": "ENA",
+   "side": "long",
+   "call": "skip",
+   "price": 0.13087,
+   "stop_pct": 1.6,
+   "issued_at": 1798824480,
+   "expires_at": 1798828080
   }
  ],
  "closes": [
