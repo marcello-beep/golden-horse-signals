@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798831698,
+ "published_at": 1798835324,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -4999,6 +4999,11 @@
    "bet_id": "1798828140_FARTCOIN_short",
    "by": "sim_exit",
    "issued_at": 1798831245
+  },
+  {
+   "bet_id": "1798810140_TRUMP_long",
+   "by": "sim_exit",
+   "issued_at": 1798834335
   }
  ]
 }
