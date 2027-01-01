@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798810244,
+ "published_at": 1798813750,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -3412,6 +3412,26 @@
    "stop_pct": 6.0,
    "issued_at": 1798810140,
    "expires_at": 1798813740
+  },
+  {
+   "id": "1798813680_AAVE_long",
+   "market": "AAVE",
+   "side": "long",
+   "call": "skip",
+   "price": 96.107,
+   "stop_pct": 3.0,
+   "issued_at": 1798813680,
+   "expires_at": 1798817280
+  },
+  {
+   "id": "1798813680_WLD_short",
+   "market": "WLD",
+   "side": "short",
+   "call": "skip",
+   "price": 0.23511,
+   "stop_pct": 3.0,
+   "issued_at": 1798813680,
+   "expires_at": 1798817280
   }
  ],
  "closes": [
@@ -4979,6 +4999,16 @@
    "bet_id": "1798702380_HYPE_short",
    "by": "sim_exit",
    "issued_at": 1798809204
+  },
+  {
+   "bet_id": "1798752493_CASHCAT_long",
+   "by": "sim_exit",
+   "issued_at": 1798811515
+  },
+  {
+   "bet_id": "1798767060_xyz:CRCL_long",
+   "by": "sim_exit",
+   "issued_at": 1798811590
   }
  ]
 }
