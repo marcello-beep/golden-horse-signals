@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798824506,
+ "published_at": 1798828228,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -222,16 +222,6 @@
    "stop_pct": 3,
    "issued_at": 1798205700,
    "expires_at": 1798209300
-  },
-  {
-   "id": "1798209240_xyz:KORU_short",
-   "market": "xyz:KORU",
-   "side": "short",
-   "call": "skip",
-   "price": 6.482,
-   "stop_pct": 1.4,
-   "issued_at": 1798209240,
-   "expires_at": 1798212840
   },
   {
    "id": "1798212780_xyz:SP500_short",
@@ -3422,6 +3412,46 @@
    "stop_pct": 1.6,
    "issued_at": 1798824480,
    "expires_at": 1798828080
+  },
+  {
+   "id": "1798828140_ZEC_short",
+   "market": "ZEC",
+   "side": "short",
+   "call": "skip",
+   "price": 1037.8,
+   "stop_pct": 6,
+   "issued_at": 1798828140,
+   "expires_at": 1798831740
+  },
+  {
+   "id": "1798828140_xyz:BRENTOIL_short",
+   "market": "xyz:BRENTOIL",
+   "side": "short",
+   "call": "skip",
+   "price": 90.571,
+   "stop_pct": 4,
+   "issued_at": 1798828140,
+   "expires_at": 1798831740
+  },
+  {
+   "id": "1798828140_FARTCOIN_short",
+   "market": "FARTCOIN",
+   "side": "short",
+   "call": "skip",
+   "price": 0.07246,
+   "stop_pct": 2,
+   "issued_at": 1798828140,
+   "expires_at": 1798831740
+  },
+  {
+   "id": "1798828140_BNB_short",
+   "market": "BNB",
+   "side": "short",
+   "call": "skip",
+   "price": 464.03,
+   "stop_pct": 3,
+   "issued_at": 1798828140,
+   "expires_at": 1798831740
   }
  ],
  "closes": [
@@ -3434,11 +3464,6 @@
    "bet_id": "1798140780_xyz:GOOGL_long",
    "by": "judge",
    "issued_at": 1798162080
-  },
-  {
-   "bet_id": "1798209240_xyz:KORU_short",
-   "by": "sim_exit",
-   "issued_at": 1798222374
   },
   {
    "bet_id": "1798205700_XRP_long",
@@ -4999,6 +5024,21 @@
    "bet_id": "1798788540_xyz:SPCX_long",
    "by": "sim_exit",
    "issued_at": 1798820628
+  },
+  {
+   "bet_id": "1798810140_HYPE_short",
+   "by": "sim_exit",
+   "issued_at": 1798824519
+  },
+  {
+   "bet_id": "1798817340_xyz:SP500_short",
+   "by": "sim_exit",
+   "issued_at": 1798824960
+  },
+  {
+   "bet_id": "1798813680_AAVE_long",
+   "by": "sim_exit",
+   "issued_at": 1798826068
   }
  ]
 }
