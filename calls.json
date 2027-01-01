@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798813750,
+ "published_at": 1798817397,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -180,16 +180,6 @@
    "call": "skip",
    "price": 87.558,
    "stop_pct": 2,
-   "issued_at": 1798205700,
-   "expires_at": 1798209300
-  },
-  {
-   "id": "1798205700_BTC_long",
-   "market": "BTC",
-   "side": "long",
-   "call": "skip",
-   "price": 49617,
-   "stop_pct": 1.4,
    "issued_at": 1798205700,
    "expires_at": 1798209300
   },
@@ -3432,6 +3422,26 @@
    "stop_pct": 3.0,
    "issued_at": 1798813680,
    "expires_at": 1798817280
+  },
+  {
+   "id": "1798817340_xyz:SP500_short",
+   "market": "xyz:SP500",
+   "side": "short",
+   "call": "skip",
+   "price": 7250.8,
+   "stop_pct": 0.4,
+   "issued_at": 1798817340,
+   "expires_at": 1798820940
+  },
+  {
+   "id": "1798817340_SOL_long",
+   "market": "SOL",
+   "side": "long",
+   "call": "skip",
+   "price": 60.628,
+   "stop_pct": 6.0,
+   "issued_at": 1798817340,
+   "expires_at": 1798820940
   }
  ],
  "closes": [
@@ -3449,11 +3459,6 @@
    "bet_id": "1798140780_xyz:GOOGL_long",
    "by": "judge",
    "issued_at": 1798162080
-  },
-  {
-   "bet_id": "1798205700_BTC_long",
-   "by": "sim_exit",
-   "issued_at": 1798209463
   },
   {
    "bet_id": "1798162080_STRK_short",
@@ -5009,6 +5014,16 @@
    "bet_id": "1798767060_xyz:CRCL_long",
    "by": "sim_exit",
    "issued_at": 1798811590
+  },
+  {
+   "bet_id": "1798767060_ARB_long",
+   "by": "sim_exit",
+   "issued_at": 1798814010
+  },
+  {
+   "bet_id": "1798788540_JUP_long",
+   "by": "sim_exit",
+   "issued_at": 1798814062
   }
  ]
 }
