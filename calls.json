@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798839006,
+ "published_at": 1798842608,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -104,16 +104,6 @@
    "expires_at": 1798144380
   },
   {
-   "id": "1798140780_xyz:SOXL_short",
-   "market": "xyz:SOXL",
-   "side": "short",
-   "call": "skip",
-   "price": 38.387,
-   "stop_pct": 2.67,
-   "issued_at": 1798140780,
-   "expires_at": 1798144380
-  },
-  {
    "id": "1798162080_xyz:ANT_short",
    "market": "xyz:ANT",
    "side": "short",
@@ -180,16 +170,6 @@
    "call": "skip",
    "price": 13.634,
    "stop_pct": 2.14,
-   "issued_at": 1798205700,
-   "expires_at": 1798209300
-  },
-  {
-   "id": "1798205700_SOL_short",
-   "market": "SOL",
-   "side": "short",
-   "call": "skip",
-   "price": 61.364,
-   "stop_pct": 3,
    "issued_at": 1798205700,
    "expires_at": 1798209300
   },
@@ -3442,6 +3422,26 @@
    "stop_pct": 2.67,
    "issued_at": 1798838940,
    "expires_at": 1798842540
+  },
+  {
+   "id": "1798842540_NEAR_long",
+   "market": "NEAR",
+   "side": "long",
+   "call": "skip",
+   "price": 2.59,
+   "stop_pct": 2.67,
+   "issued_at": 1798842540,
+   "expires_at": 1798846140
+  },
+  {
+   "id": "1798842540_xyz:ANT_short",
+   "market": "xyz:ANT",
+   "side": "short",
+   "call": "skip",
+   "price": 141.93,
+   "stop_pct": 3,
+   "issued_at": 1798842540,
+   "expires_at": 1798846140
   }
  ],
  "closes": [
@@ -3449,16 +3449,6 @@
    "bet_id": "1798140780_xyz:GOOGL_long",
    "by": "judge",
    "issued_at": 1798162080
-  },
-  {
-   "bet_id": "1798140780_xyz:SOXL_short",
-   "by": "sim_exit",
-   "issued_at": 1798234680
-  },
-  {
-   "bet_id": "1798205700_SOL_short",
-   "by": "sim_exit",
-   "issued_at": 1798236205
   },
   {
    "bet_id": "1798230540_AAVE_long",
