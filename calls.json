@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798828228,
+ "published_at": 1798831698,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -84,16 +84,6 @@
    "expires_at": 1798100880
   },
   {
-   "id": "1798129680_CASHCAT_long",
-   "market": "CASHCAT",
-   "side": "long",
-   "call": "skip",
-   "price": 0.049058,
-   "stop_pct": 5,
-   "issued_at": 1798129680,
-   "expires_at": 1798133280
-  },
-  {
    "id": "1798136880_xyz:NVDA_long",
    "market": "xyz:NVDA",
    "side": "long",
@@ -144,16 +134,6 @@
    "expires_at": 1798187580
   },
   {
-   "id": "1798183980_xyz:SPCX_short",
-   "market": "xyz:SPCX",
-   "side": "short",
-   "call": "skip",
-   "price": 154.09,
-   "stop_pct": 2.6667,
-   "issued_at": 1798183980,
-   "expires_at": 1798187580
-  },
-  {
    "id": "1798205700_xyz:SNDK_long",
    "market": "xyz:SNDK",
    "side": "long",
@@ -180,16 +160,6 @@
    "call": "skip",
    "price": 49617,
    "stop_pct": 16.67,
-   "issued_at": 1798205700,
-   "expires_at": 1798209300
-  },
-  {
-   "id": "1798205700_XRP_long",
-   "market": "XRP",
-   "side": "long",
-   "call": "half",
-   "price": 0.81661,
-   "stop_pct": 3.5,
    "issued_at": 1798205700,
    "expires_at": 1798209300
   },
@@ -3456,29 +3426,9 @@
  ],
  "closes": [
   {
-   "bet_id": "1798129680_CASHCAT_long",
-   "by": "judge",
-   "issued_at": 1798147680
-  },
-  {
    "bet_id": "1798140780_xyz:GOOGL_long",
    "by": "judge",
    "issued_at": 1798162080
-  },
-  {
-   "bet_id": "1798205700_XRP_long",
-   "by": "sim_exit",
-   "issued_at": 1798224124
-  },
-  {
-   "bet_id": "1798129680_CASHCAT_long",
-   "by": "sim_exit",
-   "issued_at": 1798224288
-  },
-  {
-   "bet_id": "1798183980_xyz:SPCX_short",
-   "by": "sim_exit",
-   "issued_at": 1798226357
   },
   {
    "bet_id": "1798212780_xyz:SP500_short",
@@ -5039,6 +4989,16 @@
    "bet_id": "1798813680_AAVE_long",
    "by": "sim_exit",
    "issued_at": 1798826068
+  },
+  {
+   "bet_id": "1798788540_xyz:TSLA_long",
+   "by": "sim_exit",
+   "issued_at": 1798828030
+  },
+  {
+   "bet_id": "1798828140_FARTCOIN_short",
+   "by": "sim_exit",
+   "issued_at": 1798831245
   }
  ]
 }
