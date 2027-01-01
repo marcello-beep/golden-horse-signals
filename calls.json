@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798817397,
+ "published_at": 1798820915,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -29,16 +29,6 @@
    "side": "long",
    "call": "skip",
    "price": 134.91,
-   "stop_pct": 5,
-   "issued_at": 1797989240,
-   "expires_at": 1797992840
-  },
-  {
-   "id": "1797989240_xyz:MU_long",
-   "market": "xyz:MU",
-   "side": "long",
-   "call": "half",
-   "price": 778.42,
    "stop_pct": 5,
    "issued_at": 1797989240,
    "expires_at": 1797992840
@@ -134,16 +124,6 @@
    "expires_at": 1798144380
   },
   {
-   "id": "1798162080_STRK_short",
-   "market": "STRK",
-   "side": "short",
-   "call": "skip",
-   "price": 0.06525,
-   "stop_pct": 6,
-   "issued_at": 1798162080,
-   "expires_at": 1798165680
-  },
-  {
    "id": "1798162080_xyz:ANT_short",
    "market": "xyz:ANT",
    "side": "short",
@@ -200,16 +180,6 @@
    "call": "skip",
    "price": 49617,
    "stop_pct": 16.67,
-   "issued_at": 1798205700,
-   "expires_at": 1798209300
-  },
-  {
-   "id": "1798205700_xyz:USAR_short",
-   "market": "xyz:USAR",
-   "side": "short",
-   "call": "skip",
-   "price": 6.4948,
-   "stop_pct": 6,
    "issued_at": 1798205700,
    "expires_at": 1798209300
   },
@@ -3446,11 +3416,6 @@
  ],
  "closes": [
   {
-   "bet_id": "1797989240_xyz:MU_long",
-   "by": "judge",
-   "issued_at": 1798144380
-  },
-  {
    "bet_id": "1798129680_CASHCAT_long",
    "by": "judge",
    "issued_at": 1798147680
@@ -3459,21 +3424,6 @@
    "bet_id": "1798140780_xyz:GOOGL_long",
    "by": "judge",
    "issued_at": 1798162080
-  },
-  {
-   "bet_id": "1798162080_STRK_short",
-   "by": "sim_exit",
-   "issued_at": 1798215058
-  },
-  {
-   "bet_id": "1798205700_xyz:USAR_short",
-   "by": "sim_exit",
-   "issued_at": 1798214051
-  },
-  {
-   "bet_id": "1797989240_xyz:MU_long",
-   "by": "sim_exit",
-   "issued_at": 1798214575
   },
   {
    "bet_id": "1798209240_xyz:KORU_short",
@@ -5024,6 +4974,21 @@
    "bet_id": "1798788540_JUP_long",
    "by": "sim_exit",
    "issued_at": 1798814062
+  },
+  {
+   "bet_id": "1798723860_TRX_long",
+   "by": "judge",
+   "issued_at": 1798820940
+  },
+  {
+   "bet_id": "1798813680_WLD_short",
+   "by": "sim_exit",
+   "issued_at": 1798817473
+  },
+  {
+   "bet_id": "1798788540_xyz:SPCX_long",
+   "by": "sim_exit",
+   "issued_at": 1798820628
   }
  ]
 }
