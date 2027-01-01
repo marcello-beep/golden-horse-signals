@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798835324,
+ "published_at": 1798839006,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -194,16 +194,6 @@
    "expires_at": 1798209300
   },
   {
-   "id": "1798212780_xyz:SP500_short",
-   "market": "xyz:SP500",
-   "side": "short",
-   "call": "skip",
-   "price": 7404,
-   "stop_pct": 0.4,
-   "issued_at": 1798212780,
-   "expires_at": 1798216380
-  },
-  {
    "id": "1798212780_ONDO_short",
    "market": "ONDO",
    "side": "short",
@@ -240,16 +230,6 @@
    "call": "half",
    "price": 94.273,
    "stop_pct": 2.0,
-   "issued_at": 1798230540,
-   "expires_at": 1798234140
-  },
-  {
-   "id": "1798230540_xyz:CL_short",
-   "market": "xyz:CL",
-   "side": "short",
-   "call": "skip",
-   "price": 81.025,
-   "stop_pct": 5.0,
    "issued_at": 1798230540,
    "expires_at": 1798234140
   },
@@ -3422,6 +3402,46 @@
    "stop_pct": 3,
    "issued_at": 1798828140,
    "expires_at": 1798831740
+  },
+  {
+   "id": "1798838940_CASHCAT_short",
+   "market": "CASHCAT",
+   "side": "short",
+   "call": "skip",
+   "price": 0.04894,
+   "stop_pct": 3.33,
+   "issued_at": 1798838940,
+   "expires_at": 1798842540
+  },
+  {
+   "id": "1798838940_PURR_short",
+   "market": "PURR",
+   "side": "short",
+   "call": "skip",
+   "price": 0.078563,
+   "stop_pct": 5,
+   "issued_at": 1798838940,
+   "expires_at": 1798842540
+  },
+  {
+   "id": "1798838940_POPCAT_short",
+   "market": "POPCAT",
+   "side": "short",
+   "call": "skip",
+   "price": 0.031168,
+   "stop_pct": 6,
+   "issued_at": 1798838940,
+   "expires_at": 1798842540
+  },
+  {
+   "id": "1798838940_VVV_long",
+   "market": "VVV",
+   "side": "long",
+   "call": "skip",
+   "price": 37.415,
+   "stop_pct": 2.67,
+   "issued_at": 1798838940,
+   "expires_at": 1798842540
   }
  ],
  "closes": [
@@ -3429,16 +3449,6 @@
    "bet_id": "1798140780_xyz:GOOGL_long",
    "by": "judge",
    "issued_at": 1798162080
-  },
-  {
-   "bet_id": "1798212780_xyz:SP500_short",
-   "by": "sim_exit",
-   "issued_at": 1798232152
-  },
-  {
-   "bet_id": "1798230540_xyz:CL_short",
-   "by": "sim_exit",
-   "issued_at": 1798233474
   },
   {
    "bet_id": "1798140780_xyz:SOXL_short",
@@ -5004,6 +5014,26 @@
    "bet_id": "1798810140_TRUMP_long",
    "by": "sim_exit",
    "issued_at": 1798834335
+  },
+  {
+   "bet_id": "1798788540_PUMP_long",
+   "by": "sim_exit",
+   "issued_at": 1798836307
+  },
+  {
+   "bet_id": "1798817340_SOL_long",
+   "by": "sim_exit",
+   "issued_at": 1798837115
+  },
+  {
+   "bet_id": "1798824480_ENA_long",
+   "by": "sim_exit",
+   "issued_at": 1798837725
+  },
+  {
+   "bet_id": "1798756140_SKY_long",
+   "by": "sim_exit",
+   "issued_at": 1798838698
   }
  ]
 }
