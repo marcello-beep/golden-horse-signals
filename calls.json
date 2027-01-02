@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798900276,
+ "published_at": 1798903757,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -319,16 +319,6 @@
    "side": "short",
    "call": "skip",
    "price": 0.12692,
-   "stop_pct": 4,
-   "issued_at": 1798291860,
-   "expires_at": 1798295460
-  },
-  {
-   "id": "1798291860_MON_short",
-   "market": "MON",
-   "side": "short",
-   "call": "skip",
-   "price": 0.008723,
    "stop_pct": 4,
    "issued_at": 1798291860,
    "expires_at": 1798295460
@@ -3792,6 +3782,26 @@
    "stop_pct": 2.14,
    "issued_at": 1798900140,
    "expires_at": 1798903740
+  },
+  {
+   "id": "1798903740_ETH_long",
+   "market": "ETH",
+   "side": "long",
+   "call": "skip",
+   "price": 1488.7,
+   "stop_pct": 6,
+   "issued_at": 1798903740,
+   "expires_at": 1798907340
+  },
+  {
+   "id": "1798903740_TRX_short",
+   "market": "TRX",
+   "side": "short",
+   "call": "skip",
+   "price": 0.28339,
+   "stop_pct": 3,
+   "issued_at": 1798903740,
+   "expires_at": 1798907340
   }
  ],
  "closes": [
@@ -3804,11 +3814,6 @@
    "bet_id": "1798248900_xyz:SPCX_long",
    "by": "judge",
    "issued_at": 1798270140
-  },
-  {
-   "bet_id": "1798291860_MON_short",
-   "by": "sim_exit",
-   "issued_at": 1798297236
   },
   {
    "bet_id": "1798205700_BTC_short",
