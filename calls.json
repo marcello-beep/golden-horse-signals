@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798853600,
+ "published_at": 1798875256,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -72,16 +72,6 @@
    "stop_pct": 2.6667,
    "issued_at": 1798075680,
    "expires_at": 1798079280
-  },
-  {
-   "id": "1798097280_ONDO_long",
-   "market": "ONDO",
-   "side": "long",
-   "call": "half",
-   "price": 0.16571,
-   "stop_pct": 6,
-   "issued_at": 1798097280,
-   "expires_at": 1798100880
   },
   {
    "id": "1798136880_xyz:NVDA_long",
@@ -254,42 +244,12 @@
    "expires_at": 1798252500
   },
   {
-   "id": "1798248900_ZEC_short",
-   "market": "ZEC",
-   "side": "short",
-   "call": "skip",
-   "price": 817.22,
-   "stop_pct": 3.3333,
-   "issued_at": 1798248900,
-   "expires_at": 1798252500
-  },
-  {
    "id": "1798248900_NEAR_long",
    "market": "NEAR",
    "side": "long",
    "call": "skip",
    "price": 2.283,
    "stop_pct": 3.3333,
-   "issued_at": 1798248900,
-   "expires_at": 1798252500
-  },
-  {
-   "id": "1798248900_PUMP_short",
-   "market": "PUMP",
-   "side": "short",
-   "call": "skip",
-   "price": 0.00318,
-   "stop_pct": 30,
-   "issued_at": 1798248900,
-   "expires_at": 1798252500
-  },
-  {
-   "id": "1798248900_LIT_short",
-   "market": "LIT",
-   "side": "short",
-   "call": "skip",
-   "price": 2.6497,
-   "stop_pct": 30,
    "issued_at": 1798248900,
    "expires_at": 1798252500
   },
@@ -310,16 +270,6 @@
    "call": "half",
    "price": 1591.3,
    "stop_pct": 5,
-   "issued_at": 1798248900,
-   "expires_at": 1798252500
-  },
-  {
-   "id": "1798248900_TAO_long",
-   "market": "TAO",
-   "side": "long",
-   "call": "skip",
-   "price": 179.82,
-   "stop_pct": 1.4,
    "issued_at": 1798248900,
    "expires_at": 1798252500
   },
@@ -3552,6 +3502,136 @@
    "stop_pct": 5,
    "issued_at": 1798853477,
    "expires_at": 1798857077
+  },
+  {
+   "id": "1798875120_xyz:GOLD_short",
+   "market": "xyz:GOLD",
+   "side": "short",
+   "call": "half",
+   "price": 3558.5,
+   "stop_pct": 1.4,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_LINK_short",
+   "market": "LINK",
+   "side": "short",
+   "call": "skip",
+   "price": 7.08579,
+   "stop_pct": 3,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_kPEPE_long",
+   "market": "kPEPE",
+   "side": "long",
+   "call": "skip",
+   "price": 0.003422,
+   "stop_pct": 6,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_WLD_long",
+   "market": "WLD",
+   "side": "long",
+   "call": "skip",
+   "price": 0.2132,
+   "stop_pct": 6,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_HBAR_long",
+   "market": "HBAR",
+   "side": "long",
+   "call": "skip",
+   "price": 0.041137,
+   "stop_pct": 3,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_LINK_long",
+   "market": "LINK",
+   "side": "long",
+   "call": "skip",
+   "price": 7.08579,
+   "stop_pct": 3,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_AAVE_short",
+   "market": "AAVE",
+   "side": "short",
+   "call": "skip",
+   "price": 91.204,
+   "stop_pct": 3,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_ICP_short",
+   "market": "ICP",
+   "side": "short",
+   "call": "skip",
+   "price": 1.3115,
+   "stop_pct": 3,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_FIL_short",
+   "market": "FIL",
+   "side": "short",
+   "call": "skip",
+   "price": 0.42481,
+   "stop_pct": 3,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_xyz:CRCL_short",
+   "market": "xyz:CRCL",
+   "side": "short",
+   "call": "skip",
+   "price": 42.101,
+   "stop_pct": 6,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_GRASS_short",
+   "market": "GRASS",
+   "side": "short",
+   "call": "skip",
+   "price": 0.34242,
+   "stop_pct": 3.33,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_xyz:NVDA_long",
+   "market": "xyz:NVDA",
+   "side": "long",
+   "call": "skip",
+   "price": 130.88,
+   "stop_pct": 4,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
+  },
+  {
+   "id": "1798875120_TAO_short",
+   "market": "TAO",
+   "side": "short",
+   "call": "skip",
+   "price": 146.64,
+   "stop_pct": 3,
+   "issued_at": 1798875120,
+   "expires_at": 1798878720
   }
  ],
  "closes": [
@@ -3569,31 +3649,6 @@
    "bet_id": "1798248900_xyz:SPCX_long",
    "by": "judge",
    "issued_at": 1798270140
-  },
-  {
-   "bet_id": "1798248900_TAO_long",
-   "by": "sim_exit",
-   "issued_at": 1798250698
-  },
-  {
-   "bet_id": "1798248900_LIT_short",
-   "by": "sim_exit",
-   "issued_at": 1798253770
-  },
-  {
-   "bet_id": "1798248900_ZEC_short",
-   "by": "sim_exit",
-   "issued_at": 1798254778
-  },
-  {
-   "bet_id": "1798248900_PUMP_short",
-   "by": "sim_exit",
-   "issued_at": 1798254994
-  },
-  {
-   "bet_id": "1798097280_ONDO_long",
-   "by": "sim_exit",
-   "issued_at": 1798258930
   },
   {
    "bet_id": "1798234440_xyz:CL_long",
@@ -5164,6 +5219,51 @@
    "bet_id": "1798767060_xyz:ANT_long",
    "by": "judge",
    "issued_at": 1798853477
+  },
+  {
+   "bet_id": "1798788540_xyz:META_long",
+   "by": "sim_exit",
+   "issued_at": 1798866052
+  },
+  {
+   "bet_id": "1798788540_xyz:GOOGL_long",
+   "by": "sim_exit",
+   "issued_at": 1798871089
+  },
+  {
+   "bet_id": "1798838940_CASHCAT_short",
+   "by": "sim_exit",
+   "issued_at": 1798869913
+  },
+  {
+   "bet_id": "1798842540_NEAR_long",
+   "by": "sim_exit",
+   "issued_at": 1798865125
+  },
+  {
+   "bet_id": "1798853378_xyz:CL_short",
+   "by": "sim_exit",
+   "issued_at": 1798869518
+  },
+  {
+   "bet_id": "1798853378_xyz:SP500_long",
+   "by": "sim_exit",
+   "issued_at": 1798870126
+  },
+  {
+   "bet_id": "1798853378_ZEC_long",
+   "by": "sim_exit",
+   "issued_at": 1798867233
+  },
+  {
+   "bet_id": "1798838940_PURR_short",
+   "by": "judge",
+   "issued_at": 1798875030
+  },
+  {
+   "bet_id": "1798853378_LIT_long",
+   "by": "judge",
+   "issued_at": 1798875030
   }
  ]
 }
