@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "published_at": 1798896879,
+ "published_at": 1798900276,
  "pair_start": 1797981289,
  "bets": [
   {
@@ -3752,6 +3752,46 @@
    "stop_pct": 3,
    "issued_at": 1798896660,
    "expires_at": 1798900260
+  },
+  {
+   "id": "1798900140_xyz:IREN_long",
+   "market": "xyz:IREN",
+   "side": "long",
+   "call": "skip",
+   "price": 11.811,
+   "stop_pct": 6,
+   "issued_at": 1798900140,
+   "expires_at": 1798903740
+  },
+  {
+   "id": "1798900140_xyz:SPCX_short",
+   "market": "xyz:SPCX",
+   "side": "short",
+   "call": "skip",
+   "price": 149.51,
+   "stop_pct": 1.4,
+   "issued_at": 1798900140,
+   "expires_at": 1798903740
+  },
+  {
+   "id": "1798900140_GRASS_long",
+   "market": "GRASS",
+   "side": "long",
+   "call": "skip",
+   "price": 0.36191,
+   "stop_pct": 3.33,
+   "issued_at": 1798900140,
+   "expires_at": 1798903740
+  },
+  {
+   "id": "1798900140_xyz:NATGAS_long",
+   "market": "xyz:NATGAS",
+   "side": "long",
+   "call": "skip",
+   "price": 2.7936,
+   "stop_pct": 2.14,
+   "issued_at": 1798900140,
+   "expires_at": 1798903740
   }
  ],
  "closes": [
@@ -5409,6 +5449,26 @@
    "bet_id": "1798853378_LIT_long",
    "by": "sim_exit",
    "issued_at": 1798889793
+  },
+  {
+   "bet_id": "1798896660_TAO_long",
+   "by": "sim_exit",
+   "issued_at": 1798898914
+  },
+  {
+   "bet_id": "1798853378_xyz:CL_long",
+   "by": "sim_exit",
+   "issued_at": 1798899244
+  },
+  {
+   "bet_id": "1798702260_xyz:NVDA_short",
+   "by": "sim_exit",
+   "issued_at": 1798897725
+  },
+  {
+   "bet_id": "1798731000_xyz:BRENTOIL_long",
+   "by": "sim_exit",
+   "issued_at": 1798840075
   }
  ]
 }
